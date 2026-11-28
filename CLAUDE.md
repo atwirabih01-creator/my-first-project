@@ -41,3 +41,6 @@ this file or into the relevant agent's file, so the team remembers it next time.
 - Ideas explored so far: AI shade/ingredient beauty tool (owner felt it largely exists),
   "Ready for the Occasion" booking service for Doha (no full competitor found), women's
   fitness/sports gaps. Summer/winter climate advice is NOT a selling point.
+- Owner's insight: a product or logo alone is not enough. The idea must create an
+  **experience and a sense of belonging/community**, so customers feel involved and part of
+  something bigger. Plain activewear/gym-set brands were rejected (too many big players).
