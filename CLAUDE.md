@@ -53,3 +53,5 @@ this file or into the relevant agent's file, so the team remembers it next time.
   The owner doesn't yet know her strengths and wants to discover them by picking a niche.
 - Language: do NOT make ideas Arabic-first. Most women in Doha/GCC are expats, and locals
   are also comfortable with English. Default to English.
+- Rejected: loneliness/friendship/community-matching ideas (owner doesn't see them as a strong
+  problem, and associates them with crowded dating-style apps). Don't re-suggest.
