@@ -49,3 +49,5 @@ this file or into the relevant agent's file, so the team remembers it next time.
 - Doha alone is too small. Ideas must be able to sell online beyond Doha (GCC / Arabic-
   speaking world / global). Doha already has many women-only gyms, pilates and yoga classes,
   so in-person fitness clubs were rejected.
+- Budget: almost nothing (under about QR 2,000). Time: 5-15 hours a week at the start.
+  The owner doesn't yet know her strengths and wants to discover them by picking a niche.
