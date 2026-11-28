@@ -32,8 +32,12 @@ Ask the owner before anything that spends money, posts or sends anything publicl
 When the owner corrects an agent or says they prefer something, write that rule into
 this file or into the relevant agent's file, so the team remembers it next time.
 
-## Project focus (owner's decision)
-The business idea is an AI beauty tool for women in the GCC. The owner decided the focus is
-**shade/colour matching and ingredients** (which ingredients suit her skin). Summer/winter
-and climate advice is NOT a main selling point; women mostly already know what to use per
-season. Treat climate as a small extra at most.
+## Project focus (owner's decisions)
+- The owner wants to start something **low risk**: an **online app or online store**, with
+  **no large inventory** (no buying stock up front) and little money at risk. Always check
+  new ideas against this rule first.
+- Audience: women, based in Doha / the GCC. The owner wants something that can start cheaply
+  (even on Instagram/WhatsApp) and could later grow big enough to attract investors.
+- Ideas explored so far: AI shade/ingredient beauty tool (owner felt it largely exists),
+  "Ready for the Occasion" booking service for Doha (no full competitor found), women's
+  fitness/sports gaps. Summer/winter climate advice is NOT a selling point.
