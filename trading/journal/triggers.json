@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.37e-06,
-   "note": "28 Nov 16:15: refill after call scored; 3.39 inside range after wick to 0.00000338; just below 24h low (-0.6 pct); (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.35e-06,
+   "note": "28 Nov 20:15: 3.37 inside range after wick to 0.00000336; just below 24h low (-1.2 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.52e-06,
-   "note": "28 Nov 12:15: 6h level. 3.68 sat 7 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000351 (+2.3 pct); PEPE down call open -> opposite fire is a shadow; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.51e-06,
+   "note": "28 Nov 20:15: 3.52 sat 3.8 pct away; 24h top +6 pct, so just above 12h top 0.0000035 (+3.5 pct); (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -1517,6 +1517,20 @@
    "dir": "down",
    "level": 3.39e-06,
    "note": "28 Nov 08:15: 3.48 inside range after wick to 0.00000343; 24h low 0.0000034 now within 4 pct (-2.6), so just below it; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-28 20:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.37e-06,
+   "note": "28 Nov 16:15: refill after call scored; 3.39 inside range after wick to 0.00000338; just below 24h low (-0.6 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-28 20:15",
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.52e-06,
+   "note": "28 Nov 12:15: 6h level. 3.68 sat 7 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000351 (+2.3 pct); PEPE down call open -> opposite fire is a shadow; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
