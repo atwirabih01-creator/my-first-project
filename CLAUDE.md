@@ -44,3 +44,8 @@ this file or into the relevant agent's file, so the team remembers it next time.
 - Owner's insight: a product or logo alone is not enough. The idea must create an
   **experience and a sense of belonging/community**, so customers feel involved and part of
   something bigger. Plain activewear/gym-set brands were rejected (too many big players).
+- The owner does NOT want something that needs her personally involved all the time (no
+  running events or classes herself). Prefer things that can run mostly on their own online.
+- Doha alone is too small. Ideas must be able to sell online beyond Doha (GCC / Arabic-
+  speaking world / global). Doha already has many women-only gyms, pilates and yoga classes,
+  so in-person fitness clubs were rejected.
