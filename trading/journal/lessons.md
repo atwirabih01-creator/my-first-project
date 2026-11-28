@@ -283,3 +283,13 @@ changes until they are scored.
   - thin breaks otherwise: **3 of 4**
   - That supports candidate rule (b), "no call within 6h of a major event or news spike", more than rule (a), the margin rule. Sage to rule on 29 Nov.
 - Calls overall: 23 scored, 14 right (**61%**), back above the 60% line.
+
+## Review — PEPE DOWN call scored 28 Nov 16:00 (from 0.00000350 → 0.00000339, −3.14%): RIGHT
+- **Expected:** down. The 0.00000356 trigger fired after the 14:00 long-liquidation flush on 27 Nov. It was a CLEAR break (−1.7%) with no retest, and Atlas found no reason against.
+- **What happened:** price bounced only briefly, to 0.00000358, then slid steadily through the weekend.
+- **Verdict:** a good call. It was tagged "within 6h of a >4% one-hour move", so candidate rule (b) would have **skipped** it and missed a winner.
+- **Evidence for Sage:**
+  - Calls within 6h of a big one-hour move are now **1 of 5**. The 4 losers followed news or a scheduled release (Nvidia, PCE). The 1 winner followed a news-free liquidation flush, with a CLEAR break.
+  - CLEAR breaks are now 2 of 2.
+  - So rule (b) may need to be "news or scheduled event only", or it may be the thin margin that matters.
+- Calls overall: 24 scored, 15 right (**62.5%**).

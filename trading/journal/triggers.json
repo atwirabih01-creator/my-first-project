@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.39e-06,
-   "note": "28 Nov 08:15: 3.48 inside range after wick to 0.00000343; 24h low 0.0000034 now within 4 pct (-2.6), so just below it; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.37e-06,
+   "note": "28 Nov 16:15: refill after call scored; 3.39 inside range after wick to 0.00000338; just below 24h low (-0.6 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -1510,6 +1510,13 @@
    "dir": "up",
    "level": 3.68e-06,
    "note": "27 Nov 12:15: 3.64 inside range after wick to 0.00000367 (closes 3.65 then 3.64 = one close beyond); just above 24h top (+1.1 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-28 16:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.39e-06,
+   "note": "28 Nov 08:15: 3.48 inside range after wick to 0.00000343; 24h low 0.0000034 now within 4 pct (-2.6), so just below it; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
