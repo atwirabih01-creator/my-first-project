@@ -51,3 +51,5 @@ this file or into the relevant agent's file, so the team remembers it next time.
   so in-person fitness clubs were rejected.
 - Budget: almost nothing (under about QR 2,000). Time: 5-15 hours a week at the start.
   The owner doesn't yet know her strengths and wants to discover them by picking a niche.
+- Language: do NOT make ideas Arabic-first. Most women in Doha/GCC are expats, and locals
+  are also comfortable with English. Default to English.
