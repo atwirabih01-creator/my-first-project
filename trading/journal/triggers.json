@@ -13,8 +13,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 60300,
-   "note": "28 Nov 12:15: 62,300 sat 5.2 pct away; 24h top 61,707 +4.2 pct, so just above 12h top 60,266 (+1.8 pct); (leader applied Hawk's method; Hawk to confirm)"
+   "level": 61050,
+   "note": "29 Nov 20:15: refill after margin-shadow use: just above 24h top 61,000 (+1.0 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -26,8 +26,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1674,
-   "note": "28 Nov 12:15: 1,690 sat 2.5 pct away; 24h top +4.9 pct, so just above 12h top 1,672.8 (+1.5 pct); (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1683,
+   "note": "29 Nov 20:15: 1,674 inside range after wick to 1,681.43 (one close 1,672 below); just above 24h top (+0.8 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -1590,6 +1590,21 @@
    "dir": "up",
    "level": 3.43e-06,
    "note": "29 Nov 04:15: 3.47 sat 3.6 pct away; 24h top +6 pct, so just above 12h top 0.00000342 (+2.4 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-29 20:15",
+   "used": "fired -> margin shadow",
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 60300,
+   "note": "28 Nov 12:15: 62,300 sat 5.2 pct away; 24h top 61,707 +4.2 pct, so just above 12h top 60,266 (+1.8 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-29 20:15",
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1674,
+   "note": "28 Nov 12:15: 1,690 sat 2.5 pct away; 24h top +4.9 pct, so just above 12h top 1,672.8 (+1.5 pct); (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
@@ -1680,6 +1695,15 @@
    "end": 1664.44,
    "result_pct": -1.89,
    "right": true
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "start": 60459.82,
+   "start_utc": "2026-11-29 20:15",
+   "score_utc": "2026-11-30 20:15",
+   "type": "margin shadow",
+   "note": "up 60,300 fired (closes 60,635.26/60,459.82), +0.27 pct < 0.5 pct margin; margin rule (Sage 29 Nov, from 30 Nov) applied a few hours early by leader -> margin shadow, no call; no retest"
   }
  ]
 }
