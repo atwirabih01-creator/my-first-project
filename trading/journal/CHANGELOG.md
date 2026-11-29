@@ -106,3 +106,10 @@
 ## 22 Nov 2026 — weekly card 4 (Sage)
 - desk-training SKILL.md: refill rule gets a 6h fallback when the 12h edge is also more than 4% from price. In force from 23 Nov; check on 29 Nov, and drop it if 6h-level calls and shadows are under 50% right after 4 or more.
 - Rejected after review: the 0.3% margin rule and "no down call after a −3% day". The break-plus-retest tag is no longer called "proven".
+
+## 29 Nov 2026 — weekly card 5 (Sage, journal/2026-11-29-week.md)
+- **Week:** no trades (account $493.77); 7 calls scored, 3 right; all calls 24 scored, 15 right (62.5%); trigger calls 23 scored, 15 right.
+- **Changed (from 30 Nov):** desk-training SKILL.md section 1 — a trigger call needs price at least 0.5% beyond the level at recording time. A thin fire becomes a "margin shadow" (scored after 24h). Evidence: margin 0.5%+ calls 10/12 right, under 0.5% 5/11. Every call and shadow is also tagged "news/release within 6h" (count only). Checked on 6 Dec, with drop conditions written in SKILL.md.
+- **Rejected:** candidate rule (b) "no call within 6h of a >4% hour" (it would have skipped the 27 Nov PEPE winner); narrowed (b) "news or scheduled event only" is kept as a tag (0/4 from two events, mostly covered by the margin rule); closing a call early on a CLEAR opposite fire (1 case).
+- **Kept:** the 6h refill fallback (4% check not met but improved, 3 sessions against 5; 6h levels 1 call, right). Re-checked 6 Dec.
+- (leader, 29 Nov) desk-training SKILL.md: the real-money line now says the current goal is 70/100, matching CLAUDE.md (it still said 80). The trial counts in the 27 and 28 Nov notes are corrected per Sage.

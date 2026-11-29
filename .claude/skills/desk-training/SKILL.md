@@ -9,7 +9,7 @@ Owner's decision (27 Oct 2026): before any real money, the three agents must be 
 - **Phase 1 (now): team training.** Atlas, Hawk and Sage study the market and paper trade together
   on a **$500 paper account** (`python3 trading/account.py`).
 - **Phase 2: individual work.** Only after Phase 1 graduates do the agents also work on their own.
-- **Real money:** never without the owner's explicit OK, and only after the locked 80-wins-out-of-100 goal
+- **Real money:** never without the owner's explicit OK, and only after the current goal (70 wins out of 100, profit after fees, drop of 10% or less)
   in CLAUDE.md is met.
 
 Paper only. Never call any Co-Invest order or enable tool. Never invent a headline, number or source.
@@ -53,6 +53,16 @@ Run it even when the scanner has no candidate. This is the practice that builds 
 - **Recording a call:** if a trigger has fired AND price is still beyond the level at the next session
   (a break that has already failed does not count; see the 1 Nov false break), record a 24h call in
   that direction at medium confidence. Use `calls.py add`, with "trigger" in the reason.
+- **Minimum margin at recording (from 30 Nov, Sage's card of 29 Nov):** record a trigger call only if,
+  at recording time, price is at least 0.5% beyond the level (up: price at or above level × 1.005;
+  down: price at or below level × 0.995). This applies to break-plus-retest calls too. A fired trigger
+  that is still beyond the level but by less than 0.5% is not a call: write a "margin shadow" in
+  triggers.json (start price and time, scored after 24h), mark the trigger used and refill it. Tag every
+  call and shadow "news/release within 6h" when a scheduled major event, or a news-driven move of more
+  than 4% in one hour, came in the 6h before the fire (count only, not a rule).
+  - Check on Sun 6 Dec: tally margin shadows and calls apart. Drop the margin rule if margin shadows
+    are 60% or more right after 6 or more, or if calls with a margin of 0.5% or more are under 60% right
+    after 6 or more.
 - **Exceptions:** skip the call when Atlas gives a sourced, dated reason against it, or when a major
   scheduled event falls inside the 24h.
 - **Trigger set:** frozen in `journal/triggers.json` (set "trial-1", 1 Nov).
@@ -72,7 +82,9 @@ Run it even when the scanner has no candidate. This is the practice that builds 
   levels "6h" in the note. Refill even while a call on that coin is open; a trigger that fires then is a
   shadow under the one-call-per-coin rule.
   - Check on Sun 22 Nov (done, not met: up levels sat 4-10% away for 5 sessions after the 20 Nov flush).
-  - Check on Sun 29 Nov: count sessions with a BTC or ETH direction more than 4% from a live trigger
+  - Check on Sun 29 Nov (done, not met but improved: 3 sessions, 2 fixed by the next run, 1 missed
+    refill; 6h levels 1 call, right). The 6h fallback is kept; the same check runs again on Sun 6 Dec:
+    count sessions with a BTC or ETH direction more than 4% from a live trigger
     (target: none); tally calls and shadows from 6h levels separately (right vs wrong). If 6h-level
     calls and shadows are under 50% right after 4 or more, drop the 6h fallback.
   - Review on Sun 15 Nov (done): see journal/2026-11-15-week.md.
