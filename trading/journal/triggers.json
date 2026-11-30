@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.48e-06,
-   "note": "30 Nov 08:15: 6h level. 3.37 sat 4.3 pct away; 24h/12h lows >4 pct, so just below 6h low 0.00000349 (-1.1 pct); PEPE up call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.41e-06,
+   "note": "30 Nov 16:15: refill after margin-shadow use: just below 12h low 0.00000342 (-1.7 pct; 24h low -2.6 pct also ok, nearest edge used); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -1647,6 +1647,14 @@
    "dir": "up",
    "level": 1686,
    "note": "30 Nov 04:15: 1,683 inside range after wick to 1,684.31; just above 24h top (+0.6 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-30 16:15",
+   "used": "fired -> margin shadow",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.48e-06,
+   "note": "30 Nov 08:15: 6h level. 3.37 sat 4.3 pct away; 24h/12h lows >4 pct, so just below 6h low 0.00000349 (-1.1 pct); PEPE up call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
@@ -1746,6 +1754,15 @@
    "score_utc": "2026-11-30 20:15",
    "type": "margin shadow",
    "note": "up 60,300 fired (closes 60,635.26/60,459.82), +0.27 pct < 0.5 pct margin; margin rule (Sage 29 Nov, from 30 Nov) applied a few hours early by leader -> margin shadow, no call; no retest"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.47e-06,
+   "start_utc": "2026-11-30 16:15",
+   "score_utc": "2026-12-01 16:15",
+   "type": "margin shadow",
+   "note": "down 0.00000348 fired (closes 0.00000346/0.00000345, -0.9 pct) but live price at recording 0.00000347 = -0.29 pct < 0.5 pct margin -> margin shadow, no call. Rule ambiguity for Sage: last close vs live price at recording"
   }
  ]
 }
