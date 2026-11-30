@@ -1,18 +1,7 @@
 {
- "scanned_utc": "2026-11-30 16:14:00+00:00",
+ "scanned_utc": "2026-11-30 20:12:00+00:00",
  "candidates": [],
  "hottest": [
-  {
-   "coin": "NEIRO",
-   "venue": "OKX",
-   "yearly_last9": 0.1165,
-   "last3_per8h": [
-    -0.000282,
-    0.0001,
-    3.2e-05
-   ],
-   "versions": []
-  },
   {
    "coin": "FET",
    "venue": "OKX",
@@ -27,18 +16,18 @@
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.1026,
+   "yearly_last9": 0.1087,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "OKX",
-   "yearly_last9": 0.1006,
+   "yearly_last9": 0.1072,
    "last3_per8h": [
     0.0001,
     0.0001,
@@ -49,22 +38,44 @@
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "HBAR",
    "venue": "HL",
-   "yearly_last9": 0.0983,
+   "yearly_last9": 0.1044,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PENGU",
+   "venue": "OKX",
+   "yearly_last9": 0.0855,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    0.0001
+   ],
+   "versions": []
+  },
+  {
+   "coin": "NEAR",
+   "venue": "HL",
+   "yearly_last9": 0.0854,
+   "last3_per8h": [
+    9.5e-05,
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   },
@@ -76,17 +87,6 @@
     9.5e-05,
     0.0001,
     0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BNB",
-   "venue": "OKX",
-   "yearly_last9": 0.0829,
-   "last3_per8h": [
-    6.2e-05,
-    9.3e-05,
-    7.9e-05
    ],
    "versions": []
   }
