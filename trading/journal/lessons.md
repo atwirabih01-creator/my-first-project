@@ -293,3 +293,9 @@ changes until they are scored.
   - CLEAR breaks are now 2 of 2.
   - So rule (b) may need to be "news or scheduled event only", or it may be the thin margin that matters.
 - Calls overall: 24 scored, 15 right (**62.5%**).
+
+## Review — PEPE UP call scored 30 Nov 16:00 (from 0.00000349 → 0.00000345, −1.15%): WRONG
+- **Expected:** up. The 0.00000343 trigger fired as a CLEAR break (+1.7%) after a weekend bounce with no news behind it. Atlas found no reason against, but also no PEPE news at all.
+- **What happened:** PEPE reached 0.00000359 overnight (+2.9% at best), then slid with the market as BTC fell from 61,000 to 58,500.
+- **Verdict:** a reasonable call with an unlucky result. It was right for about 12 hours, then a market-wide slide took it under. It was the first CLEAR-break loss.
+- **What this teaches:** CLEAR breaks are now 2 right out of 3. Calls with a margin of 0.5% or more are now 10 right out of 13 (Sage's base was 10 of 12). Weekend bounces with no news are a thin basis; tag them "no-news weekend" so Sage can check them on 6 Dec.
