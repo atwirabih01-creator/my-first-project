@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.27e-06,
-   "note": "29 Nov 16:15: 6h level. 3.25 sat 6.9 pct away; 24h/12h/6h lows all >4 pct, nearest edge stands: just below 6h low 0.00000328 (-6.3 pct); PEPE up call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.35e-06,
+   "note": "30 Nov 00:15: 3.27 sat 5.8 pct away; 24h low -6 pct, so just below 12h low 0.00000336 (-3.5 pct); PEPE up call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -1605,6 +1605,13 @@
    "dir": "up",
    "level": 1674,
    "note": "28 Nov 12:15: 1,690 sat 2.5 pct away; 24h top +4.9 pct, so just above 12h top 1,672.8 (+1.5 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-11-30 00:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.27e-06,
+   "note": "29 Nov 16:15: 6h level. 3.25 sat 6.9 pct away; 24h/12h/6h lows all >4 pct, nearest edge stands: just below 6h low 0.00000328 (-6.3 pct); PEPE up call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
