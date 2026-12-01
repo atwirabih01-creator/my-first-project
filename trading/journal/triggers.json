@@ -7,14 +7,14 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.56e-06,
-   "note": "1 Dec 08:15: 6h level. 3.44 sat 6.5 pct away; 24h/12h lows >4 pct, so just below 6h low 0.00000357 (-3.3 pct); PEPE up call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.54e-06,
+   "note": "1 Dec 12:15: 3.56 sat above 12h low 0.00000355 (inside range); just below it (-2.7 pct; 24h low -6 pct >4); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 60800,
-   "note": "1 Dec 08:15: 60,700 inside range after wick to 60,760; just above 24h top; BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 61550,
+   "note": "1 Dec 12:15: refill after shadow use: just above 24h top 61,500 (+0.5 pct); BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -25,8 +25,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1712,
-   "note": "1 Dec 04:15: refill after use: just above 24h top 1,709.06 (+0.6 pct); ETH call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1722,
+   "note": "1 Dec 12:15: 1,712 inside range after wick to 1,720.37; just above 24h top; ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.88e-06,
-   "note": "1 Dec 04:15: refill after use: just above 24h top 0.00000387 (+1.6 pct); PEPE call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.76e-06,
+   "note": "1 Dec 12:15: 6h level. 3.88 sat 6.6 pct away; 24h/12h top 0.00000387 >4 pct, so just above 6h top 0.00000375 (+3.3 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -1758,6 +1758,34 @@
    "level": 1615,
    "note": "1 Dec 00:15: 1,600 sat 3.9 pct away; just below 24h low 1,618.21 (-3.0 pct); needs_retest kept; (leader applied Hawk's method; Hawk to confirm)",
    "needs_retest": true
+  },
+  {
+   "retired_utc": "2026-12-01 12:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.56e-06,
+   "note": "1 Dec 08:15: 6h level. 3.44 sat 6.5 pct away; 24h/12h lows >4 pct, so just below 6h low 0.00000357 (-3.3 pct); PEPE up call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-01 12:15",
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 60800,
+   "note": "1 Dec 08:15: 60,700 inside range after wick to 60,760; just above 24h top; BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-01 12:15",
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1712,
+   "note": "1 Dec 04:15: refill after use: just above 24h top 1,709.06 (+0.6 pct); ETH call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-01 12:15",
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.88e-06,
+   "note": "1 Dec 04:15: refill after use: just above 24h top 0.00000387 (+1.6 pct); PEPE call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
@@ -1869,6 +1897,14 @@
    "score_utc": "2026-12-01 16:15",
    "type": "margin shadow",
    "note": "down 0.00000348 fired (closes 0.00000346/0.00000345, -0.9 pct) but live price at recording 0.00000347 = -0.29 pct < 0.5 pct margin -> margin shadow, no call. Rule ambiguity for Sage: last close vs live price at recording"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "start": 61222.53,
+   "start_utc": "2026-12-01 12:15",
+   "score_utc": "2026-12-02 12:15",
+   "note": "up 60,800 fired (closes 61,300.59/61,222.53, +0.7 pct) while same-direction BTC up call open -> same-direction shadow (note only)"
   }
  ]
 }
