@@ -1,5 +1,5 @@
 {
- "scanned_utc": "2026-12-01 04:13:00+00:00",
+ "scanned_utc": "2026-12-01 08:13:00+00:00",
  "candidates": [],
  "hottest": [
   {
@@ -10,17 +10,6 @@
     0.0001,
     0.0001,
     0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "FET",
-   "venue": "HL",
-   "yearly_last9": 0.1087,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
    ],
    "versions": []
   },
@@ -36,28 +25,6 @@
    "versions": []
   },
   {
-   "coin": "HBAR",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "TURBO",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
    "coin": "PNUT",
    "venue": "OKX",
    "yearly_last9": 0.1029,
@@ -69,13 +36,46 @@
    "versions": []
   },
   {
-   "coin": "PENGU",
-   "venue": "OKX",
-   "yearly_last9": 0.0971,
+   "coin": "FET",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    0.0001
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "HBAR",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "TURBO",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PENGU",
+   "venue": "OKX",
+   "yearly_last9": 0.0984,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    3.4e-05
    ],
    "versions": []
   },

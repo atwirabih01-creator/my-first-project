@@ -1,21 +1,6 @@
 {
- "scanned_utc": "2026-12-01 04:11:00+00:00",
+ "scanned_utc": "2026-12-01 08:12:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-01 04:11:00+00:00",
-   "bar_utc": "2026-12-01 03:00:00+00:00",
-   "symbol": "PEPEUSDT",
-   "meme": true,
-   "side": "long",
-   "situation": "spike",
-   "price": 3.82e-06,
-   "atr4h_pct": 3.3,
-   "rsi4h": 69.7,
-   "buy_share_24h": 0.542,
-   "vol24h_musd": 34.6,
-   "versions_allowed": "D05 D10"
-  }
- ]
+ "candidates": []
 }
