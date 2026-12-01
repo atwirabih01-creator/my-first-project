@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.54e-06,
-   "note": "1 Dec 12:15: 3.56 sat above 12h low 0.00000355 (inside range); just below it (-2.7 pct; 24h low -6 pct >4); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.49e-06,
+   "note": "1 Dec 16:15: 3.54 inside range after wick to 0.0000035; just below 12h low (-1.7 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -25,8 +25,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1722,
-   "note": "1 Dec 12:15: 1,712 inside range after wick to 1,720.37; just above 24h top; ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1728,
+   "note": "1 Dec 16:15: 1,722 inside range after wick to 1,726; just above 24h top (+1.7 pct); ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -1786,6 +1786,20 @@
    "dir": "up",
    "level": 3.88e-06,
    "note": "1 Dec 04:15: refill after use: just above 24h top 0.00000387 (+1.6 pct); PEPE call open -> fires are shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-01 16:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.54e-06,
+   "note": "1 Dec 12:15: 3.56 sat above 12h low 0.00000355 (inside range); just below it (-2.7 pct; 24h low -6 pct >4); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-01 16:15",
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1722,
+   "note": "1 Dec 12:15: 1,712 inside range after wick to 1,720.37; just above 24h top; ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
@@ -1896,7 +1910,10 @@
    "start_utc": "2026-11-30 16:15",
    "score_utc": "2026-12-01 16:15",
    "type": "margin shadow",
-   "note": "down 0.00000348 fired (closes 0.00000346/0.00000345, -0.9 pct) but live price at recording 0.00000347 = -0.29 pct < 0.5 pct margin -> margin shadow, no call. Rule ambiguity for Sage: last close vs live price at recording"
+   "note": "down 0.00000348 fired (closes 0.00000346/0.00000345, -0.9 pct) but live price at recording 0.00000347 = -0.29 pct < 0.5 pct margin -> margin shadow, no call. Rule ambiguity for Sage: last close vs live price at recording",
+   "end": 3.55e-06,
+   "result_pct": 2.31,
+   "right": false
   },
   {
    "symbol": "BTCUSDT",
