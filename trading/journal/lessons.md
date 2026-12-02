@@ -299,3 +299,14 @@ changes until they are scored.
 - **What happened:** PEPE reached 0.00000359 overnight (+2.9% at best), then slid with the market as BTC fell from 61,000 to 58,500.
 - **Verdict:** a reasonable call with an unlucky result. It was right for about 12 hours, then a market-wide slide took it under. It was the first CLEAR-break loss.
 - **What this teaches:** CLEAR breaks are now 2 right out of 3. Calls with a margin of 0.5% or more are now 10 right out of 13 (Sage's base was 10 of 12). Weekend bounces with no news are a thin basis; tag them "no-news weekend" so Sage can check them on 6 Dec.
+
+## Review — BTC, ETH and PEPE UP calls scored 2 Dec 04:00 (one bet): all WRONG
+- **Calls:** BTC 60,567 → 59,860 (−1.17%); ETH 1,706 → 1,665 (−2.41%); PEPE 0.00000382 → 0.00000344 (−9.95%).
+- **Expected:** up. All three triggers fired with a 1.0–4.9% margin, so they passed the new 0.5% rule, on an Asian-hours rally from 02:00. Atlas found no news either way.
+- **What happened:** the rally peaked within hours (BTC 61,500, PEPE 0.00000387) and slid back all day.
+- **Verdict:** a bad decision on PEPE, and an unlucky-but-thin one on BTC and ETH.
+  - **Process flaw:** in the SAME session, Atlas rejected the PEPE *long trade* because "the pump is already stalling" (flat bar at 0.5x volume, long upper wick, buy share 0.46, falling 15m volume). Yet we recorded a PEPE *up call*, because his flow reading did not count as a sourced, dated "reason against".
+  - The research step saw the problem; the rule ignored it.
+- **Lesson (candidate rule for Sage, 6 Dec):** if Atlas rejects a trade on exhaustion or flow grounds in the same direction as a trigger call in that session, skip the call and record a shadow instead.
+- **Second lesson:** rallies with no news found are now 1 right out of 5 as calls (the 29 Nov PEPE up and these three). Tag "no news found" on every call for the 6 Dec review.
+- **Scoreboard:** all calls are now 28 scored, 15 right (**54%**), below the 60% line. Calls with a margin of 0.5% or more are 10 right out of 16. Margin shadows are 0 right out of 2.
