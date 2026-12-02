@@ -13,20 +13,20 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 61450,
-   "note": "2 Dec 12:15: 61,550 sat 2.5 pct away; just above 24h top 61,402.57 (+2.4 pct); (leader applied Hawk's method; Hawk to confirm)"
+   "level": 61200,
+   "note": "2 Dec 16:15: 61,450 sat 2.9 pct away; just above 24h top 61,142 (+2.5 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 59300,
-   "note": "1 Dec 08:15: 6h level. 57,850 sat 4.7 pct away; 24h/12h low 57,873 >4 pct, so just below 6h low 59,353 (-2.3 pct); new level, retest flag cleared; BTC up call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 59200,
+   "note": "2 Dec 16:15: 59,300 inside range after wick to 59,224; just below 24h low (-0.9 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1728,
-   "note": "1 Dec 16:15: 1,722 inside range after wick to 1,726; just above 24h top (+1.7 pct); ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1706,
+   "note": "2 Dec 16:15: 1,728 sat 3.6 pct away; just above 24h top 1,703.87 (+2.3 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -1849,6 +1849,27 @@
    "dir": "up",
    "level": 61550,
    "note": "1 Dec 12:15: refill after shadow use: just above 24h top 61,500 (+0.5 pct); BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 16:15",
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 61450,
+   "note": "2 Dec 12:15: 61,550 sat 2.5 pct away; just above 24h top 61,402.57 (+2.4 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 16:15",
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 59300,
+   "note": "1 Dec 08:15: 6h level. 57,850 sat 4.7 pct away; 24h/12h low 57,873 >4 pct, so just below 6h low 59,353 (-2.3 pct); new level, retest flag cleared; BTC up call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 16:15",
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1728,
+   "note": "1 Dec 16:15: 1,722 inside range after wick to 1,726; just above 24h top (+1.7 pct); ETH call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
