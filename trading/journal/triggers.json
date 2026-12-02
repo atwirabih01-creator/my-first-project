@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.49e-06,
-   "note": "1 Dec 16:15: 3.54 inside range after wick to 0.0000035; just below 12h low (-1.7 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.42e-06,
+   "note": "2 Dec 00:15: refill after shadow use: just below 24h low 0.00000343 (-1.2 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.62e-06,
-   "note": "1 Dec 20:15: 6h level. 3.76 sat 5.9 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000361 (+2.0 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.59e-06,
+   "note": "2 Dec 00:15: 6h level. 3.62 sat 4.6 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000358 (+3.8 pct); (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -1807,6 +1807,20 @@
    "dir": "up",
    "level": 3.76e-06,
    "note": "1 Dec 12:15: 6h level. 3.88 sat 6.6 pct away; 24h/12h top 0.00000387 >4 pct, so just above 6h top 0.00000375 (+3.3 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 00:15",
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.49e-06,
+   "note": "1 Dec 16:15: 3.54 inside range after wick to 0.0000035; just below 12h low (-1.7 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 00:15",
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.62e-06,
+   "note": "1 Dec 20:15: 6h level. 3.76 sat 5.9 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000361 (+2.0 pct); PEPE call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
@@ -1929,6 +1943,14 @@
    "start_utc": "2026-12-01 12:15",
    "score_utc": "2026-12-02 12:15",
    "note": "up 60,800 fired (closes 61,300.59/61,222.53, +0.7 pct) while same-direction BTC up call open -> same-direction shadow (note only)"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.46e-06,
+   "start_utc": "2026-12-02 00:15",
+   "score_utc": "2026-12-03 00:15",
+   "note": "down 0.00000349 fired (closes 0.00000345/0.00000346, -0.9 pct) while opposite PEPE up call open -> shadow (one call per coin)"
   }
  ]
 }
