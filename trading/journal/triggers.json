@@ -13,8 +13,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 61550,
-   "note": "1 Dec 12:15: refill after shadow use: just above 24h top 61,500 (+0.5 pct); BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
+   "level": 61450,
+   "note": "2 Dec 12:15: 61,550 sat 2.5 pct away; just above 24h top 61,402.57 (+2.4 pct); (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -1842,6 +1842,13 @@
    "dir": "up",
    "level": 3.59e-06,
    "note": "2 Dec 00:15: 6h level. 3.62 sat 4.6 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000358 (+3.8 pct); (leader applied Hawk's method; Hawk to confirm)"
+  },
+  {
+   "retired_utc": "2026-12-02 12:15",
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 61550,
+   "note": "1 Dec 12:15: refill after shadow use: just above 24h top 61,500 (+0.5 pct); BTC call open -> shadows; (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "shadow": [
