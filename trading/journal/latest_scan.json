@@ -1,49 +1,6 @@
 {
- "scanned_utc": "2026-12-02 04:12:00+00:00",
+ "scanned_utc": "2026-12-02 08:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-02 04:12:00+00:00",
-   "bar_utc": "2026-12-02 00:00:00+00:00",
-   "symbol": "PEPEUSDT",
-   "meme": true,
-   "side": "short",
-   "situation": "hold",
-   "price": 3.44e-06,
-   "atr4h_pct": 3.6,
-   "rsi4h": 45.0,
-   "buy_share_24h": 0.465,
-   "vol24h_musd": 35.5,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-02 04:12:00+00:00",
-   "bar_utc": "2026-12-02 00:00:00+00:00",
-   "symbol": "TRUMPUSDT",
-   "meme": true,
-   "side": "short",
-   "situation": "dip",
-   "price": 0.816,
-   "atr4h_pct": 8.01,
-   "rsi4h": 51.5,
-   "buy_share_24h": 0.509,
-   "vol24h_musd": 59.7,
-   "versions_allowed": "D01 D02 D03 D04 D05 D06 D08 D09 D10 D12 D13"
-  },
-  {
-   "scanned_utc": "2026-12-02 04:12:00+00:00",
-   "bar_utc": "2026-12-02 00:00:00+00:00",
-   "symbol": "NEARUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "dip",
-   "price": 3.104,
-   "atr4h_pct": 3.46,
-   "rsi4h": 51.4,
-   "buy_share_24h": 0.467,
-   "vol24h_musd": 66.7,
-   "versions_allowed": "D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14"
-  }
- ]
+ "candidates": []
 }
