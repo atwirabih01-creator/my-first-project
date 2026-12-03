@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.57e-06,
-   "note": "2 Dec 20:15: 3.53 sat 2.6 pct away; 24h top 0.00000356 now within 4 pct, so just above it (+3.8 pct; still >2 pct, so it may be refilled again next run - noted for Sage's 6 Dec check); (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.48e-06,
+   "note": "3 Dec 00:15: 6h level. 3.57 sat 6.6 pct away; 24h/12h tops 3.51 >4 pct, so just above 6h top 0.00000347 (+3.9 pct); (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -1884,6 +1884,13 @@
    "level": 3.53e-06,
    "note": "2 Dec 04:15: 6h level. 3.59 sat 4.4 pct away; 24h/12h tops >4 pct, so just above 6h top 0.00000352 (+2.6 pct); (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-02 20:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.57e-06,
+   "note": "2 Dec 20:15: 3.53 sat 2.6 pct away; 24h top 0.00000356 now within 4 pct, so just above it (+3.8 pct; still >2 pct, so it may be refilled again next run - noted for Sage's 6 Dec check); (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-03 00:15"
   }
  ],
  "shadow": [
@@ -2013,7 +2020,10 @@
    "start": 3.46e-06,
    "start_utc": "2026-12-02 00:15",
    "score_utc": "2026-12-03 00:15",
-   "note": "down 0.00000349 fired (closes 0.00000345/0.00000346, -0.9 pct) while opposite PEPE up call open -> shadow (one call per coin)"
+   "note": "down 0.00000349 fired (closes 0.00000345/0.00000346, -0.9 pct) while opposite PEPE up call open -> shadow (one call per coin)",
+   "end": 3.35e-06,
+   "result_pct": -3.18,
+   "right": true
   }
  ]
 }
