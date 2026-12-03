@@ -1,77 +1,66 @@
 {
- "scanned_utc": "2026-12-03 16:13:00+00:00",
+ "scanned_utc": "2026-12-03 20:15:00+00:00",
  "candidates": [],
  "hottest": [
   {
-   "coin": "FET",
-   "venue": "HL",
-   "yearly_last9": 0.0989,
+   "coin": "WIF",
+   "venue": "OKX",
+   "yearly_last9": 0.1095,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    0.0001
+   ],
+   "versions": []
+  },
+  {
+   "coin": "FET",
+   "venue": "HL",
+   "yearly_last9": 0.1049,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "FET",
-   "venue": "OKX",
-   "yearly_last9": 0.0982,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "WIF",
-   "venue": "OKX",
-   "yearly_last9": 0.0947,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "PENGU",
-   "venue": "OKX",
-   "yearly_last9": 0.0854,
-   "last3_per8h": [
-    0.0001,
-    2.8e-05,
-    0.0001
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "SEI",
    "venue": "OKX",
-   "yearly_last9": 0.0845,
+   "yearly_last9": 0.103,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    0.0001
+   ],
+   "versions": []
+  },
+  {
+   "coin": "FET",
+   "venue": "OKX",
+   "yearly_last9": 0.1029,
    "last3_per8h": [
     0.0001,
     0.0001,
@@ -82,11 +71,22 @@
   {
    "coin": "ORDI",
    "venue": "HL",
-   "yearly_last9": 0.0819,
+   "yearly_last9": 0.088,
    "last3_per8h": [
     3e-05,
     3.1e-05,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "SHIB",
+   "venue": "HL",
+   "yearly_last9": 0.0868,
+   "last3_per8h": [
+    9.3e-05,
+    -8e-06,
+    5.8e-05
    ],
    "versions": []
   }
