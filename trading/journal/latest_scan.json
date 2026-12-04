@@ -1,34 +1,34 @@
 {
- "scanned_utc": "2026-12-04 08:11:00+00:00",
+ "scanned_utc": "2026-12-04 12:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
  "candidates": [
   {
-   "scanned_utc": "2026-12-04 08:11:00+00:00",
-   "bar_utc": "2026-12-04 04:00:00+00:00",
+   "scanned_utc": "2026-12-04 12:11:00+00:00",
+   "bar_utc": "2026-12-04 08:00:00+00:00",
    "symbol": "DOGEUSDT",
    "meme": true,
    "side": "short",
    "situation": "hold",
-   "price": 0.05543,
-   "atr4h_pct": 3.18,
-   "rsi4h": 42.5,
-   "buy_share_24h": 0.48,
-   "vol24h_musd": 80.8,
+   "price": 0.05519,
+   "atr4h_pct": 3.16,
+   "rsi4h": 41.6,
+   "buy_share_24h": 0.486,
+   "vol24h_musd": 70.4,
    "versions_allowed": "D08"
   },
   {
-   "scanned_utc": "2026-12-04 08:11:00+00:00",
-   "bar_utc": "2026-12-04 04:00:00+00:00",
+   "scanned_utc": "2026-12-04 12:11:00+00:00",
+   "bar_utc": "2026-12-04 08:00:00+00:00",
    "symbol": "PEPEUSDT",
    "meme": true,
    "side": "short",
    "situation": "hold",
-   "price": 3.26e-06,
-   "atr4h_pct": 4.39,
-   "rsi4h": 42.2,
+   "price": 3.22e-06,
+   "atr4h_pct": 4.32,
+   "rsi4h": 40.5,
    "buy_share_24h": 0.489,
-   "vol24h_musd": 83.9,
+   "vol24h_musd": 76.3,
    "versions_allowed": "D08"
   }
  ]
