@@ -310,3 +310,22 @@ changes until they are scored.
 - **Lesson (candidate rule for Sage, 6 Dec):** if Atlas rejects a trade on exhaustion or flow grounds in the same direction as a trigger call in that session, skip the call and record a shadow instead.
 - **Second lesson:** rallies with no news found are now 1 right out of 5 as calls (the 29 Nov PEPE up and these three). Tag "no news found" on every call for the 6 Dec review.
 - **Scoreboard:** all calls are now 28 scored, 15 right (**54%**), below the 60% line. Calls with a margin of 0.5% or more are 10 right out of 16. Margin shadows are 0 right out of 2.
+
+## Review — 3 Dec down calls (scored Fri 4 Dec 08:00)
+
+| Coin | From | To | Result | Verdict |
+|---|---|---|---|---|
+| BTC down | 56,173.55 | 50,624.86 | −9.9% | ✅ right |
+| ETH down | 1,577.72 | 1,547.51 | −1.9% | ✅ right |
+| PEPE down | 0.00000326 | 0.00000326 | 0.0% | ❌ not right (flat) |
+
+**Score:** 2 of 3. Trial total 17/31 (55%).
+
+**What went right (Atlas):** these were news-backed breaks (Fed hike odds, a strong dollar, ETF outflows, a liquidation cascade). A clear, dated story behind a break stands in contrast to the no-news up calls on 1–2 Dec, which went 0/3. The "no news found" tag idea gains support: news-backed calls are 2/3 this time, no-news rallies 1/5 earlier.
+
+**What nearly went wrong (Hawk):** the calls were recorded after price was already 1.5–4.3% past the levels, in the middle of a liquidation flush. Within 8 hours a 7–10% relief bounce put ETH and PEPE into the wrong for most of the window; ETH only came back right in the last hours. Being right on ETH was partly luck of timing.
+
+**Process check (Sage):**
+- The two-close and 0.5% margin rules worked: the 3 Dec 00:10 one-close breaks failed and were correctly not recorded.
+- Draft rule for card 6 (6 Dec): **skip a call when price is more than ~3% past the level at recording time after a >4% move in under 6h** (too extended, bounce risk). Under that rule BTC (4.3% past) would have been skipped, and BTC was the biggest winner, so the rule costs winners too. Sage wants to test it on the full trial history before deciding. Not adopted.
+- PEPE scored flat (0.000) and counts as wrong. Meme coins rebounded harder than BTC in the relief bounce, consistent with their higher beta.
