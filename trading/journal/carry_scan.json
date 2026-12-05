@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-05 04:12:00+00:00",
+ "scanned_utc": "2026-12-05 08:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.1034,
+   "yearly_last9": 0.0964,
    "last3_per8h": [
-    0.0001,
     8.7e-05,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "WIF",
-   "venue": "OKX",
-   "yearly_last9": 0.0945,
-   "last3_per8h": [
-    0.0001,
-    1.5e-05,
-    6.2e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "SEI",
-   "venue": "OKX",
-   "yearly_last9": 0.09,
-   "last3_per8h": [
-    0.0001,
-    2.8e-05,
-    2.3e-05
+    9.8e-05,
+    8e-06
    ],
    "versions": []
   },
   {
    "coin": "ETH",
    "venue": "HL",
-   "yearly_last9": 0.0882,
+   "yearly_last9": 0.088,
    "last3_per8h": [
-    0.0001,
     8.8e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
-   "coin": "APT",
+   "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0862,
+   "yearly_last9": 0.0792,
    "last3_per8h": [
     0.0001,
-    8.1e-05,
-    -6.5e-05
+    9.2e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0842,
+   "yearly_last9": 0.0782,
    "last3_per8h": [
-    9.4e-05,
     0.0001,
-    6.3e-05
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ORDI",
+   "venue": "HL",
+   "yearly_last9": 0.0708,
+   "last3_per8h": [
+    0.0001,
+    5.1e-05,
+    -2.7e-05
    ],
    "versions": []
   },
   {
    "coin": "ARB",
    "venue": "OKX",
-   "yearly_last9": 0.0841,
+   "yearly_last9": 0.0677,
    "last3_per8h": [
     0.0001,
-    0.0001,
-    2.3e-05
+    2.3e-05,
+    -4.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "APT",
+   "venue": "HL",
+   "yearly_last9": 0.0644,
+   "last3_per8h": [
+    8.1e-05,
+    -0.000129,
+    -2.3e-05
    ],
    "versions": []
   }
