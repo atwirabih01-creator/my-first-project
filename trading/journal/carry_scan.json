@@ -1,59 +1,81 @@
 {
- "scanned_utc": "2026-12-05 00:12:00+00:00",
+ "scanned_utc": "2026-12-05 04:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
-   "coin": "SEI",
-   "venue": "OKX",
-   "yearly_last9": 0.0994,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    2.8e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "WIF",
-   "venue": "OKX",
-   "yearly_last9": 0.0991,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    1.5e-05
-   ],
-   "versions": []
-  },
-  {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.0973,
+   "yearly_last9": 0.1034,
    "last3_per8h": [
     0.0001,
     8.7e-05,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "WIF",
+   "venue": "OKX",
+   "yearly_last9": 0.0945,
+   "last3_per8h": [
+    0.0001,
+    1.5e-05,
+    6.2e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "SEI",
+   "venue": "OKX",
+   "yearly_last9": 0.09,
+   "last3_per8h": [
+    0.0001,
+    2.8e-05,
+    2.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ETH",
+   "venue": "HL",
+   "yearly_last9": 0.0882,
+   "last3_per8h": [
+    0.0001,
+    8.8e-05,
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "APT",
    "venue": "HL",
-   "yearly_last9": 0.0932,
+   "yearly_last9": 0.0862,
    "last3_per8h": [
     0.0001,
     8.1e-05,
-    -8e-06
+    -6.5e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "BTC",
+   "venue": "HL",
+   "yearly_last9": 0.0842,
+   "last3_per8h": [
+    9.4e-05,
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   },
@@ -65,28 +87,6 @@
     0.0001,
     0.0001,
     2.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "NEAR",
-   "venue": "HL",
-   "yearly_last9": 0.0835,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    -3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ETH",
-   "venue": "HL",
-   "yearly_last9": 0.0821,
-   "last3_per8h": [
-    0.0001,
-    8.8e-05,
-    1.3e-05
    ],
    "versions": []
   }
