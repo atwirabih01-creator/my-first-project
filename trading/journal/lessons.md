@@ -329,3 +329,9 @@ changes until they are scored.
 - The two-close and 0.5% margin rules worked: the 3 Dec 00:10 one-close breaks failed and were correctly not recorded.
 - Draft rule for card 6 (6 Dec): **skip a call when price is more than ~3% past the level at recording time after a >4% move in under 6h** (too extended, bounce risk). Under that rule BTC (4.3% past) would have been skipped, and BTC was the biggest winner, so the rule costs winners too. Sage wants to test it on the full trial history before deciding. Not adopted.
 - PEPE scored flat (0.000) and counts as wrong. Meme coins rebounded harder than BTC in the relief bounce, consistent with their higher beta.
+
+## Review — 4 Dec 20:00 down calls (scored 5 Dec 20:00): 2/2 right
+- **BTC down** from 48,786.33 → 43,205.8 (**-11.4%, right**). **PEPE down** from 3.14e-06 → 2.97e-06 (**-5.4%, right**).
+- What worked: both were news-backed (BTC under 50k, quantum/encryption fears, ETF outflows, big liquidations), had no event in their 24h window, and were taken after the 3 Dec bounce had already played out. Unlike 3 Dec, the crash kept going: a second flush (5 Dec 00:00) and a third (5 Dec ~16:00).
+- What to watch: PEPE gave back half its gain into the score time (it was about -12% at 16:00 and only -5.4% at 20:00). Meme coins bounce faster than BTC. This feeds the "close early?" question on card 6.
+- Running tally: 33 scored, 19 right (58%). News-backed down calls in this crash: 4 of 5 right.
