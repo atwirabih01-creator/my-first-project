@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-05 12:12:00+00:00",
+ "scanned_utc": "2026-12-05 16:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.1019,
+   "yearly_last9": 0.0958,
    "last3_per8h": [
-    8.7e-05,
     9.8e-05,
-    5.2e-05
+    9e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ETH",
    "venue": "HL",
-   "yearly_last9": 0.0941,
+   "yearly_last9": 0.0946,
    "last3_per8h": [
-    8.8e-05,
     0.0001,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0853,
+   "yearly_last9": 0.0891,
    "last3_per8h": [
-    0.0001,
     9.2e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0842,
+   "yearly_last9": 0.0788,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "LINK",
    "venue": "HL",
-   "yearly_last9": 0.0696,
+   "yearly_last9": 0.0624,
    "last3_per8h": [
-    -5e-05,
     2e-05,
-    6e-05
+    9.5e-05,
+    3e-06
    ],
    "versions": []
   },
   {
-   "coin": "ARB",
+   "coin": "LINK",
    "venue": "OKX",
-   "yearly_last9": 0.0677,
+   "yearly_last9": 0.0603,
    "last3_per8h": [
-    0.0001,
-    2.3e-05,
-    -4.3e-05
+    -3.3e-05,
+    4.7e-05,
+    5.1e-05
    ],
    "versions": []
   },
   {
-   "coin": "ORDI",
-   "venue": "HL",
-   "yearly_last9": 0.0601,
+   "coin": "BNB",
+   "venue": "OKX",
+   "yearly_last9": 0.0514,
    "last3_per8h": [
-    0.0001,
-    5.1e-05,
-    -0.000114
+    6.3e-05,
+    -3.9e-05,
+    4.3e-05
    ],
    "versions": []
   }
