@@ -7,26 +7,26 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 2.64e-06,
-   "note": "5 Dec 08:15: 2.50 sat 11 pct away; all lows >4 pct, nearest (6h low 2.65, -6.0 pct) stands (leader applied Hawk's method; Hawk to confirm)"
+   "level": 2.69e-06,
+   "note": "5 Dec 12:15: 2.64 sat 5 pct away; 24h/12h lows >4 pct, 6h low 2.70 (-2.9 pct) -> just below (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 45400,
-   "note": "5 Dec 08:15: 48,800 sat 8.9 pct away; 24h/12h tops >4 pct, 6h top 45,335 (+1.1 pct) -> just above (leader applied Hawk's method; Hawk to confirm)"
+   "level": 45450,
+   "note": "5 Dec 12:15: 45,400 sat 6 pct away; all tops >4 pct, nearest (6h top 45,428) stands (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 43100,
-   "note": "5 Dec 08:15: 41,950 sat 6.4 pct away; 24h/12h low 42,000 >4 pct, 6h low 43,132 (-3.8 pct) -> just below (leader applied Hawk's method; Hawk to confirm)"
+   "level": 41950,
+   "note": "5 Dec 12:15: 43,100 wicked (live 42,798, no close below); 24h low 42,000 (-1.9 pct) within 4 -> just below (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1422,
-   "note": "5 Dec 08:15: 1,517 sat 8.0 pct away; 6h top 1,419.6 (+1.0 pct) -> just above (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1426,
+   "note": "5 Dec 12:15: 1,422 sat 4.2 pct away; all tops >4 pct, nearest (6h top 1,424.1) stands (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -2360,6 +2360,34 @@
    "level": 3.11e-06,
    "note": "5 Dec 04:15: 3.21 sat 16 pct away; all tops >4 pct, nearest (6h top 3.10) stands (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-05 08:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 2.64e-06,
+   "note": "5 Dec 08:15: 2.50 sat 11 pct away; all lows >4 pct, nearest (6h low 2.65, -6.0 pct) stands (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-05 12:15"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 45400,
+   "note": "5 Dec 08:15: 48,800 sat 8.9 pct away; 24h/12h tops >4 pct, 6h top 45,335 (+1.1 pct) -> just above (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-05 12:15"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 43100,
+   "note": "5 Dec 08:15: 41,950 sat 6.4 pct away; 24h/12h low 42,000 >4 pct, 6h low 43,132 (-3.8 pct) -> just below (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-05 12:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1422,
+   "note": "5 Dec 08:15: 1,517 sat 8.0 pct away; 6h top 1,419.6 (+1.0 pct) -> just above (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-05 12:15"
   }
  ],
  "shadow": [
