@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-06 16:12:00+00:00",
+ "scanned_utc": "2026-12-06 20:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0971,
+   "yearly_last9": 0.1032,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ETH",
-   "venue": "HL",
-   "yearly_last9": 0.0952,
-   "last3_per8h": [
-    9.1e-05,
-    9.1e-05,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ARB",
    "venue": "HL",
-   "yearly_last9": 0.0929,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "FLOKI",
-   "venue": "HL",
-   "yearly_last9": 0.0919,
-   "last3_per8h": [
-    0.0001,
-    6.8e-05,
-    1.3e-05
+    6.2e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0914,
+   "yearly_last9": 0.0975,
    "last3_per8h": [
     8.3e-05,
     6.7e-05,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ETH",
+   "venue": "HL",
+   "yearly_last9": 0.0966,
+   "last3_per8h": [
+    9.1e-05,
+    9.1e-05,
+    2.4e-05
    ],
    "versions": []
   },
   {
    "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0885,
+   "yearly_last9": 0.0928,
    "last3_per8h": [
     8.9e-05,
     8.2e-05,
-    1.3e-05
+    4.8e-05
    ],
    "versions": []
   },
   {
-   "coin": "SOL",
+   "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.0624,
+   "yearly_last9": 0.0813,
    "last3_per8h": [
-    1.5e-05,
-    5.5e-05,
-    9e-06
+    0.0001,
+    6.8e-05,
+    -7.5e-05
    ],
    "versions": []
   },
   {
    "coin": "ORDI",
    "venue": "HL",
-   "yearly_last9": 0.0577,
+   "yearly_last9": 0.0638,
    "last3_per8h": [
     0.0001,
     3.9e-05,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "SOL",
+   "venue": "HL",
+   "yearly_last9": 0.0633,
+   "last3_per8h": [
+    1.5e-05,
+    5.5e-05,
+    1.7e-05
    ],
    "versions": []
   }

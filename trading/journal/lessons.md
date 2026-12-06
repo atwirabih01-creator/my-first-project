@@ -341,3 +341,9 @@ changes until they are scored.
 - The key test: this is the call the draft **"too extended" rule** (skip when >3% past the level after a >4% move in under 6h) would have **skipped**. It was 7.7% past the level and still right. Together with BTC on 3 Dec (4.3% past, the biggest winner), the draft rule has now cost two right calls and saved one (3 Dec ETH/PEPE pattern). Recommendation for card 6: **do not adopt it**.
 - Again a big give-back before scoring (from -12% to -6%). Second data point this week for the "close early / take part profit" question.
 - Running tally: 34 scored, 20 right (59%). One more right call reaches the 60% line (but 60+ calls are also needed).
+
+## Review — 5 Dec 20:00 PEPE up call (scored 6 Dec 20:00): right
+- **PEPE up** from 2.97e-06 → 3.50e-06 (**+17.8%, right**). Tag: no-news, counter-trend bounce.
+- It went against the week's pattern: no-news up calls had been 1 of 9. The tally is now **2 of 10**. This was a bounce from a crash low after three flushes, not a rally out of a quiet market, which may be the difference. Sage to split "no-news after a crash low" from "no-news in a calm market" when the count is big enough.
+- PEPE moved first and furthest (meme coins bounce harder), as Hawk said on 5 Dec.
+- Running tally: **35 scored, 21 right (60%)** — on the 60% graduation line for the first time since 29 Nov; 25 more scored calls are needed for the 60-call condition.
