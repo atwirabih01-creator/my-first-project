@@ -335,3 +335,9 @@ changes until they are scored.
 - What worked: both were news-backed (BTC under 50k, quantum/encryption fears, ETF outflows, big liquidations), had no event in their 24h window, and were taken after the 3 Dec bounce had already played out. Unlike 3 Dec, the crash kept going: a second flush (5 Dec 00:00) and a third (5 Dec ~16:00).
 - What to watch: PEPE gave back half its gain into the score time (it was about -12% at 16:00 and only -5.4% at 20:00). Meme coins bounce faster than BTC. This feeds the "close early?" question on card 6.
 - Running tally: 33 scored, 19 right (58%). News-backed down calls in this crash: 4 of 5 right.
+
+## Review — 5 Dec 00:00 ETH down call (scored 6 Dec 00:00): right
+- **ETH down** from 1,414.43 → 1,329.78 (**-6.0%, right**). It went as low as 1,243 (-12%) on 5 Dec ~16:00, then bounced about 7%.
+- The key test: this is the call the draft **"too extended" rule** (skip when >3% past the level after a >4% move in under 6h) would have **skipped**. It was 7.7% past the level and still right. Together with BTC on 3 Dec (4.3% past, the biggest winner), the draft rule has now cost two right calls and saved one (3 Dec ETH/PEPE pattern). Recommendation for card 6: **do not adopt it**.
+- Again a big give-back before scoring (from -12% to -6%). Second data point this week for the "close early / take part profit" question.
+- Running tally: 34 scored, 20 right (59%). One more right call reaches the 60% line (but 60+ calls are also needed).
