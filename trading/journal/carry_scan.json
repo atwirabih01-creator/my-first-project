@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-06 04:12:00+00:00",
+ "scanned_utc": "2026-12-06 08:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
-   "coin": "TURBO",
-   "venue": "HL",
-   "yearly_last9": 0.1036,
-   "last3_per8h": [
-    0.0001,
-    8.9e-05,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
    "coin": "ETH",
    "venue": "HL",
-   "yearly_last9": 0.1028,
+   "yearly_last9": 0.0964,
    "last3_per8h": [
     0.0001,
-    0.0001,
-    5.7e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "FLOKI",
-   "venue": "HL",
-   "yearly_last9": 0.1019,
-   "last3_per8h": [
-    9e-05,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
-   "venue": "HL",
-   "yearly_last9": 0.0946,
-   "last3_per8h": [
-    0.0001,
-    5.1e-05,
-    5.2e-05
+    9.1e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0912,
+   "yearly_last9": 0.0963,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "FLOKI",
+   "venue": "HL",
+   "yearly_last9": 0.0958,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "TURBO",
+   "venue": "HL",
+   "yearly_last9": 0.0914,
+   "last3_per8h": [
+    8.9e-05,
+    8.3e-05,
+    -2.1e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "BOME",
+   "venue": "HL",
+   "yearly_last9": 0.09,
+   "last3_per8h": [
+    5.1e-05,
+    8.9e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ARB",
    "venue": "HL",
-   "yearly_last9": 0.0721,
+   "yearly_last9": 0.0878,
    "last3_per8h": [
-    6.9e-05,
     8.3e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
-   "coin": "LINK",
-   "venue": "OKX",
-   "yearly_last9": 0.0632,
+   "coin": "SOL",
+   "venue": "HL",
+   "yearly_last9": 0.0683,
    "last3_per8h": [
-    4.7e-05,
-    5.1e-05,
-    7.2e-05
+    8.9e-05,
+    1.5e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ORDI",
    "venue": "HL",
-   "yearly_last9": 0.0628,
+   "yearly_last9": 0.0651,
    "last3_per8h": [
-    -0.000112,
     8.6e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   }
