@@ -60,9 +60,14 @@ Run it even when the scanner has no candidate. This is the practice that builds 
   triggers.json (start price and time, scored after 24h), mark the trigger used and refill it. Tag every
   call and shadow "news/release within 6h" when a scheduled major event, or a news-driven move of more
   than 4% in one hour, came in the 6h before the fire (count only, not a rule).
-  - Check on Sun 6 Dec: tally margin shadows and calls apart. Drop the margin rule if margin shadows
-    are 60% or more right after 6 or more, or if calls with a margin of 0.5% or more are under 60% right
-    after 6 or more.
+  - Check on Sun 6 Dec (done): the old test ("drop if passing calls are under 60% after 6") was met
+    (5 of 9), but it tested overall call quality, not the filter; thin shadows were 0 of 2. Rule kept.
+  - Test from 6 Dec (Sage's card of 6 Dec): keep the rule unless, after 6 or more margin shadows, the
+    shadows are right as often as or more often than the calls that passed over the same weeks.
+    Check again on Sun 13 Dec.
+  - Tag every call and shadow "news-backed" (a sourced, dated story for the move) or "no-news"
+    (count only, from 6 Dec). If no-news calls are under 40% after 10 more, Sage proposes a rule on the
+    next card.
 - **Exceptions:** skip the call when Atlas gives a sourced, dated reason against it, or when a major
   scheduled event falls inside the 24h.
 - **Trigger set:** frozen in `journal/triggers.json` (set "trial-1", 1 Nov).

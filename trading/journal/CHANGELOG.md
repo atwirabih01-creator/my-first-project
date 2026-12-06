@@ -113,3 +113,9 @@
 - **Rejected:** candidate rule (b) "no call within 6h of a >4% hour" (it would have skipped the 27 Nov PEPE winner); narrowed (b) "news or scheduled event only" is kept as a tag (0/4 from two events, mostly covered by the margin rule); closing a call early on a CLEAR opposite fire (1 case).
 - **Kept:** the 6h refill fallback (4% check not met but improved, 3 sessions against 5; 6h levels 1 call, right). Re-checked 6 Dec.
 - (leader, 29 Nov) desk-training SKILL.md: the real-money line now says the current goal is 70/100, matching CLAUDE.md (it still said 80). The trial counts in the 27 and 28 Nov notes are corrected per Sage.
+
+## 6 Dec 2026 — Sage's card 6 (journal/2026-12-06-week.md)
+- **Week:** no trades (account $493.77); 10 calls scored, 6 right; all calls 34 scored, 20 right (59%).
+- **Changed:** desk-training SKILL.md section 1 — the margin rule's drop test is replaced (the 29 Nov test was met, 5 of 9 passing calls, but it measured overall call quality; thin shadows were 0 of 2, so the rule is kept). New test: keep unless margin shadows are right as often as the passing calls after 6+ shadows. Every call and shadow is now tagged "news-backed" or "no-news" (count only; evidence so far news-backed 7/9, no-news up moves 1/9).
+- **Rejected:** the draft "too extended" rule (it would have skipped two right crash calls and saved none).
+- **Kept:** the event-skip rule (1 case against, 4 for); the 6h refill fallback (no 6h-level calls scored this week; re-check 13 Dec); one call per coin (opposite shadows 3 of 5 right).
