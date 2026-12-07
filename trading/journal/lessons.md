@@ -354,3 +354,9 @@ changes until they are scored.
 - News-backed calls stay at 7 of 9 decided.
 - Unlike the last two down calls, this one did not give back much before scoring: it closed near its best level.
 - Running tally: **36 scored, 22 right (61%)**, above the 60% line; 24 more scored calls are needed for the 60-call condition.
+
+## Review — 6 Dec 12:00 BTC up call (scored 7 Dec 12:00): right
+- **BTC up** from 44,983.76 → 47,599.32 (**+5.8%, right**). Tag: no-news, counter-trend bounce after the 5 Dec crash low 40,833.
+- This completes the first leg of the bounce bet: PEPE, ETH and BTC up calls were all right. As one bet, it counts once in our judgment, even though the scoreboard counts three calls.
+- No-news tally: **4 of 12**, and all 4 rights are "bounce after a crash low". Calm-market no-news rallies stay weak. This is the split Sage will test on card 7.
+- Running tally: **37 scored, 23 right (62%)**; 23 more scored calls are needed for the 60-call condition.
