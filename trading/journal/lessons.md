@@ -347,3 +347,10 @@ changes until they are scored.
 - It went against the week's pattern: no-news up calls had been 1 of 9. The tally is now **2 of 10**. This was a bounce from a crash low after three flushes, not a rally out of a quiet market, which may be the difference. Sage to split "no-news after a crash low" from "no-news in a calm market" when the count is big enough.
 - PEPE moved first and furthest (meme coins bounce harder), as Hawk said on 5 Dec.
 - Running tally: **35 scored, 21 right (60%)** — on the 60% graduation line for the first time since 29 Nov; 25 more scored calls are needed for the 60-call condition.
+
+## Review — 6 Dec 08:00 ETH up call (scored 7 Dec 08:00): right
+- **ETH up** from 1,401.95 → 1,489.59 (**+6.25%, right**). Tag: no-news, counter-trend bounce after the 5 Dec crash low.
+- Second no-news bounce call in a row to come right after a crash low (PEPE +17.8%, now ETH +6.25%). No-news tally: **3 of 11** (all 3 rights are "bounce after a crash low"; the misses were mostly rallies in calm markets). This supports Sage's plan to split the two kinds at card 7.
+- News-backed calls stay at 7 of 9 decided.
+- Unlike the last two down calls, this one did not give back much before scoring: it closed near its best level.
+- Running tally: **36 scored, 22 right (61%)**, above the 60% line; 24 more scored calls are needed for the 60-call condition.
