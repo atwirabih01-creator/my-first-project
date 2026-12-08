@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-08 16:12:00+00:00",
+ "scanned_utc": "2026-12-08 20:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "ENA",
    "venue": "HL",
-   "yearly_last9": 0.0983,
+   "yearly_last9": 0.1044,
    "last3_per8h": [
     9.5e-05,
     0.0001,
-    1.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ARB",
-   "venue": "HL",
-   "yearly_last9": 0.0954,
-   "last3_per8h": [
-    9.5e-05,
-    0.0001,
-    5e-06
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "NEAR",
    "venue": "HL",
-   "yearly_last9": 0.0947,
+   "yearly_last9": 0.1008,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ARB",
+   "venue": "HL",
+   "yearly_last9": 0.0969,
+   "last3_per8h": [
+    9.5e-05,
+    0.0001,
+    1.8e-05
    ],
    "versions": []
   },
   {
    "coin": "JUP",
    "venue": "HL",
-   "yearly_last9": 0.0938,
+   "yearly_last9": 0.0965,
    "last3_per8h": [
     0.0001,
     7.4e-05,
-    -3e-06
+    1.9e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0914,
+   "yearly_last9": 0.0965,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    5.5e-05
    ],
    "versions": []
   },
   {
    "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0842,
+   "yearly_last9": 0.0892,
    "last3_per8h": [
     8.3e-05,
     9.2e-05,
-    1.3e-05
+    5.4e-05
    ],
    "versions": []
   },
   {
    "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0825,
+   "yearly_last9": 0.0885,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.2e-05
    ],
    "versions": []
   },
   {
    "coin": "HBAR",
    "venue": "HL",
-   "yearly_last9": 0.0799,
+   "yearly_last9": 0.086,
    "last3_per8h": [
     9.6e-05,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   }
