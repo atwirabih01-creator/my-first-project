@@ -360,3 +360,11 @@ changes until they are scored.
 - This completes the first leg of the bounce bet: PEPE, ETH and BTC up calls were all right. As one bet, it counts once in our judgment, even though the scoreboard counts three calls.
 - No-news tally: **4 of 12**, and all 4 rights are "bounce after a crash low". Calm-market no-news rallies stay weak. This is the split Sage will test on card 7.
 - Running tally: **37 scored, 23 right (62%)**; 23 more scored calls are needed for the 60-call condition.
+
+## Review — 7 Dec 08:00 ETH up and PEPE up calls (scored 8 Dec 08:00): 1 right, 1 wrong
+- **ETH up** from 1,489.59 → 1,442.07 (**-3.2%, wrong**). **PEPE up** from 3.65e-06 → 3.67e-06 (**+0.5%, right, but only just**).
+- These were the second leg of the bounce bet. They were recorded near the top: ETH's 24h high came about 2h later (1,518), then prices faded for a full day before the Fed meeting. As one bet, this leg was a draw at best.
+- Lesson: the bounce's first leg (calls made 5–6 Dec near the crash lows) was strongly right. The second leg (calls made 7 Dec after a +15–20% bounce) was flat to wrong. A "chase" call late in a bounce is weaker than an early one. Sage to check this at card 7: how far had the coin already moved from its recent low when the call was made?
+- The quiet before a big event (FOMC 9 Dec) may also have capped the move. This fits the event-skip rule, which is kept.
+- No-news tally: **5 of 14** (all 5 rights are bounce calls after a crash low; this ETH miss was a later-bounce call).
+- Running tally: **39 scored, 24 right (62%)**. 21 more scored calls are needed for the 60-call condition.

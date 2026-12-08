@@ -1,37 +1,48 @@
 {
- "scanned_utc": "2026-12-08 04:12:00+00:00",
+ "scanned_utc": "2026-12-08 08:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
+   "coin": "NEAR",
+   "venue": "HL",
+   "yearly_last9": 0.0947,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
    "coin": "ARB",
    "venue": "HL",
-   "yearly_last9": 0.0964,
+   "yearly_last9": 0.0941,
    "last3_per8h": [
-    9.5e-05,
     8.9e-05,
-    5.7e-05
+    9.5e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0961,
+   "yearly_last9": 0.0901,
    "last3_per8h": [
-    0.0001,
     8.9e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
-   "coin": "BTC",
+   "coin": "ENA",
    "venue": "HL",
-   "yearly_last9": 0.0913,
+   "yearly_last9": 0.0895,
    "last3_per8h": [
-    2.1e-05,
-    9.1e-05,
-    4.5e-05
+    0.0001,
+    9.5e-05,
+    1.3e-05
    ],
    "versions": []
   },
@@ -40,53 +51,42 @@
    "venue": "OKX",
    "yearly_last9": 0.086,
    "last3_per8h": [
-    2.9e-05,
+    0.0001,
     0.0001,
     0.0001
    ],
    "versions": []
   },
   {
+   "coin": "BTC",
+   "venue": "HL",
+   "yearly_last9": 0.0846,
+   "last3_per8h": [
+    9.1e-05,
+    8.3e-05,
+    8e-06
+   ],
+   "versions": []
+  },
+  {
+   "coin": "JUP",
+   "venue": "HL",
+   "yearly_last9": 0.081,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
    "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0826,
+   "yearly_last9": 0.0766,
    "last3_per8h": [
-    3.6e-05,
     9e-05,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "NEAR",
-   "venue": "HL",
-   "yearly_last9": 0.0765,
-   "last3_per8h": [
     0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "FLOKI",
-   "venue": "HL",
-   "yearly_last9": 0.0722,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ENA",
-   "venue": "HL",
-   "yearly_last9": 0.0674,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.1e-05
+    1.3e-05
    ],
    "versions": []
   }
