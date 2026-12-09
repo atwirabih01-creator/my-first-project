@@ -1,6 +1,21 @@
 {
- "scanned_utc": "2026-12-09 16:11:00+00:00",
+ "scanned_utc": "2026-12-09 20:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": []
+ "candidates": [
+  {
+   "scanned_utc": "2026-12-09 20:11:00+00:00",
+   "bar_utc": "2026-12-09 16:00:00+00:00",
+   "symbol": "DOGEUSDT",
+   "meme": true,
+   "side": "short",
+   "situation": "hold",
+   "price": 0.04879,
+   "atr4h_pct": 3.21,
+   "rsi4h": 47.3,
+   "buy_share_24h": 0.522,
+   "vol24h_musd": 29.8,
+   "versions_allowed": "D08"
+  }
+ ]
 }
