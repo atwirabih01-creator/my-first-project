@@ -368,3 +368,8 @@ changes until they are scored.
 - The quiet before a big event (FOMC 9 Dec) may also have capped the move. This fits the event-skip rule, which is kept.
 - No-news tally: **5 of 14** (all 5 rights are bounce calls after a crash low; this ETH miss was a later-bounce call).
 - Running tally: **39 scored, 24 right (62%)**. 21 more scored calls are needed for the 60-call condition.
+
+## Review — 8 Dec 16:15 ETH down margin shadow (scored 9 Dec 16:15): wrong
+- **ETH down** shadow from 1,415.23 → 1,527.06 (**+7.9%, wrong**). It was a margin shadow: the price was only 0.4% past the level, so it was not recorded as a call.
+- The margin rule **saved a wrong call** here. This is one data point for keeping it, toward the card-7 test (6+ margin shadows).
+- The breakdown was a fake-out: ETH dipped under its 24h low, bounced the next hour, then rallied hard into the Fed day. A break that does not follow through is a warning sign.
