@@ -1,92 +1,92 @@
 {
- "scanned_utc": "2026-12-09 20:12:00+00:00",
+ "scanned_utc": "2026-12-10 00:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "ENA",
    "venue": "HL",
-   "yearly_last9": 0.1044,
+   "yearly_last9": 0.0983,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.1027,
+   "yearly_last9": 0.0966,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "HBAR",
    "venue": "HL",
-   "yearly_last9": 0.095,
+   "yearly_last9": 0.0946,
    "last3_per8h": [
-    0.0001,
     7.1e-05,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ADA",
-   "venue": "OKX",
-   "yearly_last9": 0.0915,
-   "last3_per8h": [
     0.0001,
-    6.2e-05,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
-   "venue": "HL",
-   "yearly_last9": 0.0889,
-   "last3_per8h": [
-    4.3e-05,
-    0.0001,
-    6.2e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.0836,
+   "yearly_last9": 0.0833,
    "last3_per8h": [
-    0.0001,
     4.6e-05,
-    6e-06
+    2.6e-05,
+    1.2e-05
    ],
    "versions": []
   },
   {
    "coin": "LTC",
    "venue": "HL",
-   "yearly_last9": 0.0797,
+   "yearly_last9": 0.0832,
    "last3_per8h": [
-    7.5e-05,
     0.0001,
-    5.2e-05
+    5.9e-05,
+    3e-06
    ],
    "versions": []
   },
   {
-   "coin": "NEAR",
+   "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.079,
+   "yearly_last9": 0.0828,
    "last3_per8h": [
-    -9e-06,
-    5.5e-05,
-    3.7e-05
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ADA",
+   "venue": "OKX",
+   "yearly_last9": 0.0821,
+   "last3_per8h": [
+    6.2e-05,
+    0.0001,
+    -3e-06
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PEOPLE",
+   "venue": "HL",
+   "yearly_last9": 0.0791,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   }
