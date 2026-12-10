@@ -373,3 +373,20 @@ changes until they are scored.
 - **ETH down** shadow from 1,415.23 → 1,527.06 (**+7.9%, wrong**). It was a margin shadow: the price was only 0.4% past the level, so it was not recorded as a call.
 - The margin rule **saved a wrong call** here. This is one data point for keeping it, toward the card-7 test (6+ margin shadows).
 - The breakdown was a fake-out: ETH dipped under its 24h low, bounced the next hour, then rallied hard into the Fed day. A break that does not follow through is a warning sign.
+
+## Review — event-skip shadows scored (10 Dec 20:10 UTC)
+
+**What happened:** two up signals fired on 9 Dec at 16:15, about three hours before the Fed decision. The event rule said "skip" and recorded them as shadows only.
+
+| Shadow | Start | Price 10 Dec 16:15 | Result |
+|---|---|---|---|
+| BTC up | 50,727.25 | 47,477.91 | −6.41%, would have been wrong |
+| ETH up | 1,526.68 | 1,465.95 | −3.98%, would have been wrong |
+
+**Why:** the Fed raised rates by 0.25 point and signalled more rises. Sources: [Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026), [CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html). The rally into the decision was given back in full.
+
+**Lesson:** the event-skip rule saved two losing calls. Our 39-call record (24 right, 62%) would have dropped to 24/41 (59%), below the 60% bar. Keep the rule.
+
+The "run-up into an event, then fade" pattern has now been seen twice, both times as up signals just before a Fed decision. Sage to add it to card 7 as a candidate rule: up fires within 24h before a Fed decision are always shadows (already true under the event rule). The open question is whether the 24h after the decision should also be treated with caution.
+
+**Open:** the BTC down event shadow (CPI) is scored 11 Dec 04:15. It is currently about +2.6% in its favour.
