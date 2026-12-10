@@ -13,20 +13,20 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 51160,
-   "note": "9 Dec 20:15: 50,960 wicked (high 51,100, close 50,919 below); 24h top (+2.3 pct) -> just above (leader applied Hawk's method; Hawk to confirm)"
+   "level": 50700,
+   "note": "10 Dec 04:15: 51,160 sat 4.8 pct away; 24h/12h top >4 pct, 6h top 50,642 (+3.7 pct) -> just above (6h) (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 49070,
-   "note": "10 Dec 00:15: 48,080 sat 4.4 pct away; 24h low >4 pct, 12h low 49,123 (-2.3 pct) -> just below (leader applied Hawk's method; Hawk to confirm)"
+   "level": 47380,
+   "note": "10 Dec 04:15: 49,070 used (fired, event shadow); 24h low 47,433 (-2.8 pct) -> just below (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1545,
-   "note": "9 Dec 16:15: 1,470 used (fired, event shadow); 24h top 1,541.74 (+1.0 pct) -> just above (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1521,
+   "note": "10 Dec 04:15: 1,545 sat 4.5 pct away; 24h top >4 pct, 12h top 1,517.78 (+2.6 pct) -> just above (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -3053,6 +3053,27 @@
    "level": 1432,
    "note": "9 Dec 20:15: 1,437 sat 3.8 pct away; 24h low >4 pct, 12h low 1,435 (-3.9 pct) -> just below (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-10 00:15"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 51160,
+   "note": "9 Dec 20:15: 50,960 wicked (high 51,100, close 50,919 below); 24h top (+2.3 pct) -> just above (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-10 04:15"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 49070,
+   "note": "10 Dec 00:15: 48,080 sat 4.4 pct away; 24h low >4 pct, 12h low 49,123 (-2.3 pct) -> just below (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-10 04:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1545,
+   "note": "9 Dec 16:15: 1,470 used (fired, event shadow); 24h top 1,541.74 (+1.0 pct) -> just above (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-10 04:15"
   }
  ],
  "shadow": [
@@ -3235,6 +3256,14 @@
    "start_utc": "2026-12-09 16:15",
    "score_utc": "2026-12-10 16:15",
    "note": "up 1,470 fired (closes 1,522.6/1,527.06, margin +3.9 pct live) but FOMC decision 9 Dec 19:00 and CPI 10 Dec 13:30 inside 24h -> event skip, shadow only"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 48815.29,
+   "start_utc": "2026-12-10 04:15",
+   "score_utc": "2026-12-11 04:15",
+   "note": "down 49,070 fired (closes 48,930.19/48,896.06, margin -0.5 pct live) but CPI 10 Dec 13:30 UTC inside 24h -> event skip, shadow only"
   }
  ]
 }
