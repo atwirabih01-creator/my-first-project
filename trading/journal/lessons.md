@@ -390,3 +390,11 @@ changes until they are scored.
 The "run-up into an event, then fade" pattern has now been seen twice, both times as up signals just before a Fed decision. Sage to add it to card 7 as a candidate rule: up fires within 24h before a Fed decision are always shadows (already true under the event rule). The open question is whether the 24h after the decision should also be treated with caution.
 
 **Open:** the BTC down event shadow (CPI) is scored 11 Dec 04:15. It is currently about +2.6% in its favour.
+
+## Review — BTC down CPI event shadow scored (11 Dec 04:15 UTC)
+
+**What happened:** BTC down fired at 48,815.29 on 10 Dec at 04:15, but CPI was due within 24h, so it was skipped and recorded as a shadow. On 11 Dec at 04:15 BTC was at 46,989.89, **+3.74% in its favour, so it would have been right**. The live margin was −0.5%, so the margin rule would have made it a shadow anyway.
+
+**Event-skip tally around the Fed and CPI:** 3 shadows. 2 would have been wrong (the up calls before the Fed) and 1 would have been right (this down call before CPI). Net, the rule protected the record (24/39 → 25/42 = 59.5% if all three had been called, below 60%).
+
+**Lesson:** the misses came from fires *against* the coming news (up into a rate rise). The right one went *with* the drift that was already under way. Sage to raise this at card 7. One idea: "during an event window, skip only fires that go against the direction of the move already under way". The sample is tiny (3), so no rule change yet; keep collecting.
