@@ -1,21 +1,6 @@
 {
- "scanned_utc": "2026-12-11 08:11:00+00:00",
+ "scanned_utc": "2026-12-11 12:10:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-11 08:11:00+00:00",
-   "bar_utc": "2026-12-11 04:00:00+00:00",
-   "symbol": "TRUMPUSDT",
-   "meme": true,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.718,
-   "atr4h_pct": 4.22,
-   "rsi4h": 39.1,
-   "buy_share_24h": 0.511,
-   "vol24h_musd": 5.9,
-   "versions_allowed": "D08"
-  }
- ]
+ "candidates": []
 }

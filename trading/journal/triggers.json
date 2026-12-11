@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 46650,
-   "note": "Refilled 11 Dec 00:15: used (fired, margin shadow); just beyond 24h low 46,693.00 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 46180,
+   "note": "Refilled 11 Dec 12:15: one close below (07:00) then back above, so no fire and the level was wicked through; just beyond 24h low 46,211.53 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,14 +31,14 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1435,
-   "note": "Refilled 11 Dec 00:15: wicked through (low 1,437.11, closes held above); just beyond 24h low 1,437.11 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1427,
+   "note": "Refilled 11 Dec 12:15: one close below (07:00) then back above, so no fire and the level was wicked through; just beyond 24h low 1,429.01 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.75e-06,
-   "note": "Refilled 11 Dec 08:15: wicked through (high 3.74e-06, no close above); just beyond 24h high 3.74e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.66e-06,
+   "note": "Refilled 11 Dec 12:15: old level >2% from price; 24h/12h high >4% away, just beyond 6h high 3.65e-06 (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -3228,6 +3228,27 @@
    "level": 3.73e-06,
    "note": "Refilled 10 Dec 16:15: old level >2% from price; just beyond 24h high 3.72e-06 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-11T08:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 46650,
+   "note": "Refilled 11 Dec 00:15: used (fired, margin shadow); just beyond 24h low 46,693.00 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-11T12:15Z"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1435,
+   "note": "Refilled 11 Dec 00:15: wicked through (low 1,437.11, closes held above); just beyond 24h low 1,437.11 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-11T12:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.75e-06,
+   "note": "Refilled 11 Dec 08:15: wicked through (high 3.74e-06, no close above); just beyond 24h high 3.74e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-11T12:15Z"
   }
  ],
  "shadow": [
