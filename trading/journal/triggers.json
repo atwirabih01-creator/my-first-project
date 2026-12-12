@@ -13,14 +13,14 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 47890,
-   "note": "Refilled 12 Dec 12:15: wicked through (high 47,857.14, closes below); just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
+   "level": 48320,
+   "note": "Refilled 12 Dec 16:15: used (fired, Atlas-veto shadow); just beyond 24h high 48,287.99 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 47100,
-   "note": "Refilled 12 Dec 12:15: old level >2% from price; 24h low >4% away, just beyond 12h low 47,143.15 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 46380,
+   "note": "Refilled 12 Dec 16:15: old level >2% from price; just beyond 24h low 46,407.29 (within 4%) (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1409,
-   "note": "Refilled 11 Dec 16:15: one close below (14:00, 1,414.84) then back above, so no fire and the level was wicked through; just beyond 24h low 1,411.77 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1431,
+   "note": "Refilled 12 Dec 16:15: old level >2% from price; just beyond 24h low 1,433.33 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -3375,6 +3375,27 @@
    "level": 1469,
    "note": "Refilled 11 Dec 20:15: old level >2% from price; just beyond 24h high 1,467.44 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-12T12:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 47890,
+   "note": "Refilled 12 Dec 12:15: wicked through (high 47,857.14, closes below); just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-12T16:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 47100,
+   "note": "Refilled 12 Dec 12:15: old level >2% from price; 24h low >4% away, just beyond 12h low 47,143.15 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-12T16:15Z"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1409,
+   "note": "Refilled 11 Dec 16:15: one close below (14:00, 1,414.84) then back above, so no fire and the level was wicked through; just beyond 24h low 1,411.77 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-12T16:15Z"
   }
  ],
  "shadow": [
@@ -3585,6 +3606,14 @@
    "end": 47143.12,
    "result_pct": -0.38,
    "right": false
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "start": 48168.2,
+   "start_utc": "2026-12-12 16:15",
+   "score_utc": "2026-12-13 16:15",
+   "note": "up 47,890 fired (closes 48,018.18/48,098.46, margin +0.58 pct live passes) but Atlas veto: sourced dated reason against up calls (Fed hike + more hikes signalled, 9 Dec, session 247) still standing; weekend no-news rally, thin margin -> Atlas-veto shadow, no call"
   }
  ]
 }

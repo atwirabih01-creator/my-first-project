@@ -406,3 +406,15 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 **Margin-rule tally since it started:** ETH 8 Dec wrong (+7.9% against), BTC 11 Dec wrong (−0.38%). Two of two margin shadows would have been wrong. This supports the rule; the sample is still small.
 
 **Lesson:** BTC fell to 45,649 in between, so the direction was right for a while. But the move came back, as the single-close dips this week did. Thin breaks in a choppy downtrend reverse more often than they run. For Sage's card 7: count how many "barely past the level" fires end up reversing.
+
+## Review — PEPE down call scored WRONG (12 Dec 16:00 UTC)
+
+**The call:** PEPE down over 24h from 3.53e-06 (11 Dec 15:00 close). The trigger fired with two closes below 3.55e-06 and a 1.4% margin. Tagged "news-backed (macro)" and, by Sage, "near the 3-day low, late in the drop".
+
+**Result:** 3.62e-06 after 24h, **−2.55%, wrong.** Tally: 24 right out of 40 (60%), right on the graduation line.
+
+**What went wrong:** PEPE bounced from 3.43e-06 at once, and the whole market lifted over the weekend: BTC rose from about 46,600 to 48,100. Sage's tag was the warning. We sold right after the first sharp drop, close to the 3-day low.
+
+**Lesson (the mirror of "late in the bounce is weaker"):** calls made late in a move, near the 3-day extreme, have now gone wrong both ways: the ETH up call on 7 Dec and this PEPE down call. Proposal for card 7: when the fire is within about 2% of the 3-day extreme in the same direction, record it as a "late-move shadow" instead of a call. Tested on paper first.
+
+**Also:** the "news-backed (macro)" tag did not help here. A 3-day-old macro reason is weak support for a meme coin. News-tag tally to update at card 7.
