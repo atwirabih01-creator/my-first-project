@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 45600,
-   "note": "Refilled 11 Dec 16:15: one close below (14:00, 45,721.52) then back above, so no fire and the level was wicked through; just beyond 24h low 45,649.23 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 46380,
+   "note": "Refilled 12 Dec 04:15: old level >2% from price; 24h low just over 4% away, just beyond 12h low 46,407.29 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -3319,6 +3319,13 @@
    "level": 3.42e-06,
    "note": "Refilled 11 Dec 16:15: used (fired, call recorded 16:00); just beyond 24h low 3.43e-06 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-12T00:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 45600,
+   "note": "Refilled 11 Dec 16:15: one close below (14:00, 45,721.52) then back above, so no fire and the level was wicked through; just beyond 24h low 45,649.23 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-12T04:15Z"
   }
  ],
  "shadow": [
