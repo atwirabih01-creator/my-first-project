@@ -398,3 +398,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 **Event-skip tally around the Fed and CPI:** 3 shadows. 2 would have been wrong (the up calls before the Fed) and 1 would have been right (this down call before CPI). Net, the rule protected the record (24/39 → 25/42 = 59.5% if all three had been called, below 60%).
 
 **Lesson:** the misses came from fires *against* the coming news (up into a rate rise). The right one went *with* the drift that was already under way. Sage to raise this at card 7. One idea: "during an event window, skip only fires that go against the direction of the move already under way". The sample is tiny (3), so no rule change yet; keep collecting.
+
+## Review — BTC down margin shadow scored (12 Dec 00:15 UTC)
+
+**What happened:** BTC down 47,150 fired on 11 Dec at 00:15, but the live price was only 0.39% beyond the level (under 0.5%), so it was recorded as a shadow. Start 46,966.66; 24h later 47,143.12, **−0.38%. It would have been wrong**, though only by a little.
+
+**Margin-rule tally since it started:** ETH 8 Dec wrong (+7.9% against), BTC 11 Dec wrong (−0.38%). Two of two margin shadows would have been wrong. This supports the rule; the sample is still small.
+
+**Lesson:** BTC fell to 45,649 in between, so the direction was right for a while. But the move came back, as the single-close dips this week did. Thin breaks in a choppy downtrend reverse more often than they run. For Sage's card 7: count how many "barely past the level" fires end up reversing.

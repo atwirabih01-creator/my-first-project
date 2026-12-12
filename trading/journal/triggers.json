@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.42e-06,
-   "note": "Refilled 11 Dec 16:15: used (fired, call recorded 16:00); just beyond 24h low 3.43e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.54e-06,
+   "note": "Refilled 12 Dec 00:15: old level >2% from price; 24h/12h lows >4% away, just beyond 6h low 3.55e-06 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -3312,6 +3312,13 @@
    "level": 3.64e-06,
    "note": "Refilled 11 Dec 16:15: old level >2% from price; 24h/12h highs >4% away, just beyond 6h high 3.63e-06 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-11T20:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.42e-06,
+   "note": "Refilled 11 Dec 16:15: used (fired, call recorded 16:00); just beyond 24h low 3.43e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-12T00:15Z"
   }
  ],
  "shadow": [
@@ -3518,7 +3525,10 @@
    "start": 46966.66,
    "start_utc": "2026-12-11 00:15",
    "score_utc": "2026-12-12 00:15",
-   "note": "down 47,150 fired (closes 46,972.14/46,920.25) but live 46,966.66 only 0.39 pct beyond level (<0.5) -> margin shadow, no call. Would have been news-backed (Fed hike 9 Dec)."
+   "note": "down 47,150 fired (closes 46,972.14/46,920.25) but live 46,966.66 only 0.39 pct beyond level (<0.5) -> margin shadow, no call. Would have been news-backed (Fed hike 9 Dec).",
+   "end": 47143.12,
+   "result_pct": -0.38,
+   "right": false
   }
  ]
 }

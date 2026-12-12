@@ -1,5 +1,5 @@
 {
- "scanned_utc": "2026-12-11 20:12:00+00:00",
+ "scanned_utc": "2026-12-12 00:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
@@ -16,77 +16,77 @@
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.1015,
+   "yearly_last9": 0.0954,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "PEOPLE",
    "venue": "HL",
-   "yearly_last9": 0.0964,
-   "last3_per8h": [
-    3.1e-05,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
-   "venue": "HL",
-   "yearly_last9": 0.0814,
+   "yearly_last9": 0.0903,
    "last3_per8h": [
     0.0001,
-    -3.2e-05,
-    5.9e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "WIF",
    "venue": "HL",
-   "yearly_last9": 0.0798,
+   "yearly_last9": 0.085,
    "last3_per8h": [
-    7.8e-05,
     0.0001,
-    6.3e-05
+    9.7e-05,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "BOME",
+   "venue": "HL",
+   "yearly_last9": 0.0796,
+   "last3_per8h": [
+    -3.2e-05,
+    7.5e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "FLOKI",
    "venue": "HL",
-   "yearly_last9": 0.0697,
+   "yearly_last9": 0.0605,
    "last3_per8h": [
-    5.5e-05,
     1.5e-05,
-    3.5e-05
+    4.7e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "JUP",
    "venue": "HL",
-   "yearly_last9": 0.0587,
+   "yearly_last9": 0.0604,
    "last3_per8h": [
-    -1e-06,
     3.9e-05,
-    5.8e-05
+    9.6e-05,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "PENGU",
    "venue": "OKX",
-   "yearly_last9": 0.055,
+   "yearly_last9": 0.054,
    "last3_per8h": [
-    0.0001,
     -1.4e-05,
-    9.5e-05
+    9.5e-05,
+    9.2e-05
    ],
    "versions": []
   }
