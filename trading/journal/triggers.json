@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.67e-06,
-   "note": "Refilled 12 Dec 20:15: old level >2% from price; 24h high >4% away, just beyond 12h high 3.66e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.73e-06,
+   "note": "Refilled 13 Dec 04:15: old level >2% from price; just beyond 24h high 3.72e-06 (within 4%) (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -3431,6 +3431,13 @@
    "level": 1431,
    "note": "Refilled 12 Dec 16:15: old level >2% from price; just beyond 24h low 1,433.33 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-13T00:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.67e-06,
+   "note": "Refilled 12 Dec 20:15: old level >2% from price; 24h high >4% away, just beyond 12h high 3.66e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-13T04:15Z"
   }
  ],
  "shadow": [
