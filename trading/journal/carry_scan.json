@@ -1,55 +1,11 @@
 {
- "scanned_utc": "2026-12-13 04:12:00+00:00",
+ "scanned_utc": "2026-12-13 08:13:00+00:00",
  "candidates": [],
  "hottest": [
   {
-   "coin": "PEOPLE",
-   "venue": "HL",
-   "yearly_last9": 0.0964,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "TURBO",
-   "venue": "HL",
-   "yearly_last9": 0.0902,
-   "last3_per8h": [
-    7e-06,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "JUP",
-   "venue": "HL",
-   "yearly_last9": 0.0829,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "SHIB",
-   "venue": "OKX",
-   "yearly_last9": 0.0777,
-   "last3_per8h": [
-    9.6e-05,
-    0.0001,
-    2e-06
-   ],
-   "versions": []
-  },
-  {
    "coin": "ORDI",
    "venue": "OKX",
-   "yearly_last9": 0.0758,
+   "yearly_last9": 0.1095,
    "last3_per8h": [
     0.0001,
     0.0001,
@@ -58,13 +14,46 @@
    "versions": []
   },
   {
-   "coin": "FLOKI",
+   "coin": "PEOPLE",
    "venue": "HL",
-   "yearly_last9": 0.0739,
+   "yearly_last9": 0.0903,
    "last3_per8h": [
     0.0001,
-    7.8e-05,
-    4e-05
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "TURBO",
+   "venue": "HL",
+   "yearly_last9": 0.0848,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "JUP",
+   "venue": "HL",
+   "yearly_last9": 0.078,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "SHIB",
+   "venue": "OKX",
+   "yearly_last9": 0.0777,
+   "last3_per8h": [
+    0.0001,
+    2e-06,
+    0.0001
    ],
    "versions": []
   },
@@ -74,19 +63,30 @@
    "yearly_last9": 0.0713,
    "last3_per8h": [
     0.0001,
-    0.0001,
-    -0.000145
+    -0.000145,
+    0.0001
    ],
    "versions": []
   },
   {
-   "coin": "BOME",
+   "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.067,
+   "yearly_last9": 0.0686,
+   "last3_per8h": [
+    7e-05,
+    6.9e-05,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "FLOKI",
+   "venue": "HL",
+   "yearly_last9": 0.0678,
    "last3_per8h": [
     7.8e-05,
-    5.7e-05,
-    5.1e-05
+    7.8e-05,
+    1.3e-05
    ],
    "versions": []
   }
