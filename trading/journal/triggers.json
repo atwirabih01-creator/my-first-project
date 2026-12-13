@@ -3683,7 +3683,10 @@
    "start": 48168.2,
    "start_utc": "2026-12-12 16:15",
    "score_utc": "2026-12-13 16:15",
-   "note": "up 47,890 fired (closes 48,018.18/48,098.46, margin +0.58 pct live passes) but Atlas veto: sourced dated reason against up calls (Fed hike + more hikes signalled, 9 Dec, session 247) still standing; weekend no-news rally, thin margin -> Atlas-veto shadow, no call"
+   "note": "up 47,890 fired (closes 48,018.18/48,098.46, margin +0.58 pct live passes) but Atlas veto: sourced dated reason against up calls (Fed hike + more hikes signalled, 9 Dec, session 247) still standing; weekend no-news rally, thin margin -> Atlas-veto shadow, no call",
+   "end": 47886.25,
+   "result_pct": -0.59,
+   "right": false
   },
   {
    "symbol": "BTCUSDT",

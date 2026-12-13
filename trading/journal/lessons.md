@@ -418,3 +418,28 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 **Lesson (the mirror of "late in the bounce is weaker"):** calls made late in a move, near the 3-day extreme, have now gone wrong both ways: the ETH up call on 7 Dec and this PEPE down call. Proposal for card 7: when the fire is within about 2% of the 3-day extreme in the same direction, record it as a "late-move shadow" instead of a call. Tested on paper first.
 
 **Also:** the "news-backed (macro)" tag did not help here. A 3-day-old macro reason is weak support for a meme coin. News-tag tally to update at card 7.
+
+## Review — BTC up Atlas-veto shadow scored (Sun 13 Dec 16:15 UTC)
+
+**The fire:**
+- BTC up 47,890 fired on 12 Dec 16:15.
+- The margin was +0.58%, which passes.
+- Atlas vetoed it on the standing reason: the Fed raised rates on 9 Dec and signalled more.
+
+**The result:**
+- Start 48,168.20, end 47,886.25: **−0.59%**.
+- The up call would have been **wrong**, so **the veto saved a loss**.
+
+**What happened in between:**
+- BTC rose to 48,745 overnight. The next up level fired at 08:15 and became a margin shadow.
+- It then slid back. This is the same "no-news weekend lift fades" pattern.
+
+**The lesson:**
+- The first Atlas-veto result goes for the veto: 1 of 1.
+- It is a small move, and only one case.
+- Under card 7 the macro reason has now lapsed, so later up fires need a *fresh* reason to be vetoed.
+- The two 13 Dec veto shadows are scored tomorrow 08:15.
+
+**Tally:**
+- Atlas-veto shadows: 1 scored, the veto right in 1.
+- Calls stay at 40 scored, 24 right. PEPE down is scored at 20:00.
