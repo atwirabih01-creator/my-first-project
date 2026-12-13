@@ -443,3 +443,25 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 **Tally:**
 - Atlas-veto shadows: 1 scored, the veto right in 1.
 - Calls stay at 40 scored, 24 right. PEPE down is scored at 20:00.
+
+## Review — PEPE down call scored wrong (Sun 13 Dec 20:00 UTC)
+
+**The call:**
+- PEPE down from 3.55e-06, recorded 12 Dec 20:00.
+- Fired on closes 3.53/3.55e-06. The live margin was 0.56%, which is thin but passes.
+- Tag: news-backed, but macro only (the Fed hike).
+
+**The result:** 3.65e-06, **+2.8% against, wrong**.
+
+**What went wrong:**
+- **Same setup, same miss.** It was the second PEPE down call in a row on the same macro-only tag. Both were wrong: 11 Dec at +2.6% and this one at +2.8%.
+  - Macro-only "news-backed" calls are now **0 of 2**.
+  - Coin- or market-news calls are 7 of 10.
+- **Card 7 would have changed the tag.** The call came 73h after the Fed decision (9 Dec 19:00). Under the 72h macro-expiry rule adopted today, it would have been tagged **no-news**.
+  - The tag is a count, not a block, so the call would still have been made.
+  - No new rule from one case. The split tag will show over time whether macro-only calls are a weak group.
+- **A thin margin again.** At 0.56% it only just passed the 0.5% line, and it reversed like the margin shadows did (0 of 4).
+  - Sage's note: track calls with a 0.5–1.0% margin as their own group. They are not a rule yet.
+- **PEPE followed BTC's weekend lift**, not its own chart. Hawk's 1h levels on PEPE were mid-range noise while BTC bounced.
+
+**The score:** calls 41 scored, 24 right (**59%**). This dips back under the 60% graduation line. 19 more scored calls are needed, at 60% or better.
