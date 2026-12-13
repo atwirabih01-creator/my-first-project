@@ -64,10 +64,15 @@ Run it even when the scanner has no candidate. This is the practice that builds 
     (5 of 9), but it tested overall call quality, not the filter; thin shadows were 0 of 2. Rule kept.
   - Test from 6 Dec (Sage's card of 6 Dec): keep the rule unless, after 6 or more margin shadows, the
     shadows are right as often as or more often than the calls that passed over the same weeks.
-    Check again on Sun 13 Dec.
+    Checked 13 Dec: shadows 0 of 4, calls 9 of 15; kept. Check again Sun 20 Dec.
   - Tag every call and shadow "news-backed" (a sourced, dated story for the move) or "no-news"
     (count only, from 6 Dec). If no-news calls are under 40% after 10 more, Sage proposes a rule on the
     next card.
+    Split news-backed into "(coin/market news)" and "(macro only)" (from 13 Dec). Also note each call's
+    distance from the 72h high (up) or low (down), count only.
+  - Macro vetoes expire (card 7, 13 Dec): an Atlas veto or "news-backed" tag built on a scheduled macro
+    event (FOMC, CPI, jobs, PCE) lasts 72h from the event. After that Atlas must renew it with a fresh,
+    dated story or it lapses. Sage checks Atlas-veto shadows against calls on card 8 (20 Dec).
 - **Exceptions:** skip the call when Atlas gives a sourced, dated reason against it, or when a major
   scheduled event falls inside the 24h.
 - **Trigger set:** frozen in `journal/triggers.json` (set "trial-1", 1 Nov).

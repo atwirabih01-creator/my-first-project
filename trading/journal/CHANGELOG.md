@@ -119,3 +119,15 @@
 - **Changed:** desk-training SKILL.md section 1 — the margin rule's drop test is replaced (the 29 Nov test was met, 5 of 9 passing calls, but it measured overall call quality; thin shadows were 0 of 2, so the rule is kept). New test: keep unless margin shadows are right as often as the passing calls after 6+ shadows. Every call and shadow is now tagged "news-backed" or "no-news" (count only; evidence so far news-backed 7/9, no-news up moves 1/9).
 - **Rejected:** the draft "too extended" rule (it would have skipped two right crash calls and saved none).
 - **Kept:** the event-skip rule (1 case against, 4 for); the 6h refill fallback (no 6h-level calls scored this week; re-check 13 Dec); one call per coin (opposite shadows 3 of 5 right).
+
+## 13 Dec 2026 — Sage's card 7 (journal/2026-12-13-week.md)
+- **Week:** no trades (account $493.77); 6 calls scored, 4 right; all calls 40 scored, 24 right (60%).
+- **Changed:** desk-training SKILL.md section 1:
+  - A macro veto or macro "news-backed" tag expires 72h after its event, unless Atlas renews it with fresh dated news.
+  - The news tag is split into coin/market and macro-only.
+  - The distance from the 72h extreme is noted on every call.
+- **Rejected:** the "late-move" rule as worded. Calls within 2% of the 72h extreme were 4/10, but the two calls that inspired it were outside the zone, and the rule would have blocked 4 right crash calls.
+- **Kept:**
+  - The margin rule: shadows 0/4 vs calls 9/15.
+  - The 6h fallback: 2/2.
+  - The event skip: shadows 2 saved, 2 missed. Idea to test: skip only against the prevailing drift.
