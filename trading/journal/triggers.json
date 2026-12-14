@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 47380,
-   "note": "Refilled 13 Dec 08:15: old level >2% from price; just beyond 24h low 47,405.13 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 47100,
+   "note": "Refilled 14 Dec 08:15: used (fired between runs 04:00/05:00); just beyond 24h low 47,127.43 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -3473,6 +3473,13 @@
    "level": 3.5e-06,
    "note": "Refilled 12 Dec 20:15: used (fired, call recorded 20:00); just beyond 24h low 3.51e-06 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-14T04:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 47380,
+   "note": "Refilled 13 Dec 08:15: old level >2% from price; just beyond 24h low 47,405.13 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-14T08:15Z"
   }
  ],
  "shadow": [
@@ -3701,7 +3708,10 @@
    "start": 48550.43,
    "start_utc": "2026-12-13 08:15",
    "score_utc": "2026-12-14 08:15",
-   "note": "up 48,320 fired (closes 48,364.11/48,656.86) but live 48,550.43 only +0.48 pct beyond (<0.5) -> margin shadow; Atlas veto (Fed hike 9 Dec) would also apply"
+   "note": "up 48,320 fired (closes 48,364.11/48,656.86) but live 48,550.43 only +0.48 pct beyond (<0.5) -> margin shadow; Atlas veto (Fed hike 9 Dec) would also apply",
+   "end": 47316.61,
+   "result_pct": -2.54,
+   "right": false
   },
   {
    "symbol": "ETHUSDT",
@@ -3709,7 +3719,18 @@
    "start": 1491.79,
    "start_utc": "2026-12-13 08:15",
    "score_utc": "2026-12-14 08:15",
-   "note": "up 1,482 fired (closes 1,486.48/1,493.07, margin +0.66 pct live passes) but Atlas veto: standing sourced reason against up calls (Fed hike + more hikes, 9 Dec, session 247), applied the same way as the BTC up fire on 12 Dec 16:15; weekend no-news rally -> Atlas-veto shadow, no call"
+   "note": "up 1,482 fired (closes 1,486.48/1,493.07, margin +0.66 pct live passes) but Atlas veto: standing sourced reason against up calls (Fed hike + more hikes, 9 Dec, session 247), applied the same way as the BTC up fire on 12 Dec 16:15; weekend no-news rally -> Atlas-veto shadow, no call",
+   "end": 1485.77,
+   "result_pct": -0.4,
+   "right": false
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 47316.61,
+   "start_utc": "2026-12-14 08:15",
+   "score_utc": "2026-12-15 08:15",
+   "note": "between-run fire: down 47,380 had two closes below at 04:00/05:00 (47,364.02/47,300.96) but price was back above by 06:00; at the 08:10 check the last two closes (47,470/47,338) do not count as a fire; live 47,337 only 0.09 pct beyond -> would be a margin shadow anyway; no-news; tracked to learn whether 4h checks miss real moves"
   }
  ]
 }

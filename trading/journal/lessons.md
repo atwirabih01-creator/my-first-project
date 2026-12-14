@@ -465,3 +465,25 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **PEPE followed BTC's weekend lift**, not its own chart. Hawk's 1h levels on PEPE were mid-range noise while BTC bounced.
 
 **The score:** calls 41 scored, 24 right (**59%**). This dips back under the 60% graduation line. 19 more scored calls are needed, at 60% or better.
+
+## Review — two 13 Dec up shadows scored (Mon 14 Dec 08:15 UTC)
+
+**The results:**
+- **BTC up margin shadow:** 48,550.43 → 47,316.61, **−2.54%**. The call would have been wrong, so the margin rule saved it.
+- **ETH up Atlas-veto shadow:** 1,491.79 → 1,485.77, **−0.40%**. The call would have been wrong, so the veto saved it.
+
+**Tallies:**
+- Margin shadows: **0 of 5 right**, so the rule has saved 5 times.
+- Atlas-veto shadows: **2 of 2 vetoes right**.
+  - Both were small moves (−0.6% and −0.4%) on the same macro reason, which has now lapsed.
+
+**The lesson:**
+- The weekend up-breaks after the Fed hike all faded. Every way we filtered them out was right.
+- That supports the margin rule. It does not yet show the veto is better than "no-news weekend lifts fade". The card-8 check (20 Dec) compares the two.
+
+**A new gap found: a fire between runs.**
+- BTC down 47,380 got two closes below the level at 04:00 and 05:00, which is a real fire.
+- By the 08:10 check, price was back above at 06:00–07:00. Because the script only looks at the last two closes, it saw no fire.
+- The live price was only 0.09% beyond the level, so it would have been a margin shadow anyway.
+- It is tracked as a "between-run" shadow, scored 15 Dec 08:15.
+- **For Sage on card 8:** count between-run fires. If they are common and good, consider checking the closes since the last run, not just the last two.
