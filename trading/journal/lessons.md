@@ -506,3 +506,22 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **For Sage on card 8:**
   - Between-run fires: 1 case, right.
   - Hold the "check every close since the last run" idea until 3 or more cases. It would also need a script change (triggers.py), which the leader would make only after Sage approves.
+
+## Review — BTC down call scored RIGHT (Tue 15 Dec 12:00 UTC)
+
+**The call:**
+- BTC down 24h from 46,892.9, recorded 14 Dec 12:00.
+- Fired on closes 46,889/46,893. The live margin was 0.65%, in the 0.5–1.0% watch group.
+- Tag: no-news. It was 2.45% from the 72h low.
+
+**The result:** 45,349.48, **−3.29%, right**.
+- It had been −6.9% at the 43,675 low overnight. It gave back half of that in the morning bounce.
+
+**What went right:**
+- **The first no-news call after the macro tag lapsed was right.** It counted on the breakdown from the weekend range (47,100–48,750), with no story behind it. The trend did the work.
+- **The 0.5–1.0% margin group: 1 right, 1 wrong** (PEPE 12 Dec was wrong). Too few cases to judge yet.
+- **Letting a call run its 24h:** this is again a call that was far more right mid-way than at the end. Card 6 already decided not to close calls early, because scoring is what counts.
+  - Note for Hawk's trade plans: on a sliding market, the first target sits within the first 12h move.
+
+**The score:** calls 42 scored, **25 right (59.5%; account.py shows it as 60%)**.
+- The ETH and PEPE down calls are scored 16 Dec 00:00. Both are slightly against now (+0.5% and +0.6%) after the bounce.
