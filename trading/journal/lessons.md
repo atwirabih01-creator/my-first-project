@@ -487,3 +487,22 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - The live price was only 0.09% beyond the level, so it would have been a margin shadow anyway.
 - It is tracked as a "between-run" shadow, scored 15 Dec 08:15.
 - **For Sage on card 8:** count between-run fires. If they are common and good, consider checking the closes since the last run, not just the last two.
+
+## Review — BTC "between-run" down shadow scored (Tue 15 Dec 08:15 UTC)
+
+**The shadow:**
+- BTC down 47,380 fired on the 04:00 and 05:00 closes on 14 Dec, then recovered before the 08:10 check.
+- It was tracked from 47,316.61.
+
+**The result:** 44,107.48, **−6.78%**. A down call would have been **right**, and by a lot.
+
+**What this means:**
+- **First between-run case: 1 of 1 right.** The 4h check missed a real breakdown. It recovered for three hours, then the slide began at 12:00.
+  - The desk caught the move anyway with the next level (BTC down 47,100 at 12:00, now −5.9%).
+  - So the miss cost only about 0.9% of entry, not the whole move.
+- **For the margin rule:** this fire would also have been a thin-margin shadow, since the live price was only 0.09% past the level.
+  - Thin shadows are now **1 of 6 right**, against the passing calls at 9 of 15.
+  - The rule is still kept, but its first exception is noted.
+- **For Sage on card 8:**
+  - Between-run fires: 1 case, right.
+  - Hold the "check every close since the last run" idea until 3 or more cases. It would also need a script change (triggers.py), which the leader would make only after Sage approves.
