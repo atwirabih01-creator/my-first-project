@@ -7,38 +7,38 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.56e-06,
-   "note": "Refilled 14 Dec 04:15: old level 4.4 pct from price; just beyond 24h low 3.57e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.44e-06,
+   "note": "Refilled 15 Dec 00:15: used (fired, PEPE down call); just beyond 24h low 3.45e-06 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 48200,
-   "note": "Refilled 14 Dec 12:15: old level 4.2 pct from price; just beyond 24h high 48,164.16 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 47330,
+   "note": "Refilled 15 Dec 00:15: old level 5.3 pct away; 24h high 4.9 pct >4 so 12h high 47,300.99 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 46440,
-   "note": "Refilled 14 Dec 20:15: old level wicked through (24h low 46,462.8); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 45020,
+   "note": "Refilled 15 Dec 00:15: used (fired, same direction as open BTC call, note only); just beyond 24h low 45,055 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1492,
-   "note": "Refilled 14 Dec 12:15: old level 3.4 pct from price; just beyond 24h high 1,490.31 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1452,
+   "note": "Refilled 15 Dec 00:15: old level 7.5 pct away; 24h/12h/6h edges all >4 pct, nearest (6h high 1,450.08) stands (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1432,
-   "note": "Refilled 14 Dec 20:15: old level wicked through (24h low 1,434.56); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1363,
+   "note": "Refilled 15 Dec 00:15: used (fired, ETH down call); just beyond 24h low 1,366.64 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.72e-06,
-   "note": "Refilled 14 Dec 12:15: old level wicked through (24h high 3.71e-06); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.61e-06,
+   "note": "Refilled 15 Dec 00:15: old level 6.9 pct away; 24h/12h >4 pct so 6h high 3.60e-06 (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -3536,6 +3536,48 @@
    "level": 1443,
    "note": "Refilled 14 Dec 16:35: old level wicked through (24h low 1,445.07); just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-14T20:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.56e-06,
+   "note": "Refilled 14 Dec 04:15: old level 4.4 pct from price; just beyond 24h low 3.57e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 48200,
+   "note": "Refilled 14 Dec 12:15: old level 4.2 pct from price; just beyond 24h high 48,164.16 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 46440,
+   "note": "Refilled 14 Dec 20:15: old level wicked through (24h low 46,462.8); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1492,
+   "note": "Refilled 14 Dec 12:15: old level 3.4 pct from price; just beyond 24h high 1,490.31 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1432,
+   "note": "Refilled 14 Dec 20:15: old level wicked through (24h low 1,434.56); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.72e-06,
+   "note": "Refilled 14 Dec 12:15: old level wicked through (24h high 3.71e-06); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-15T00:15Z"
   }
  ],
  "shadow": [
