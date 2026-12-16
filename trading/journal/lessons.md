@@ -525,3 +525,25 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 
 **The score:** calls 42 scored, **25 right (59.5%; account.py shows it as 60%)**.
 - The ETH and PEPE down calls are scored 16 Dec 00:00. Both are slightly against now (+0.5% and +0.6%) after the bounce.
+
+## Review — ETH and PEPE down calls scored RIGHT, narrowly (Wed 16 Dec 00:00 UTC)
+
+**The calls:** recorded 15 Dec 00:00, during the overnight slide. Both were tagged no-news, and both were within 2% of the 72h low.
+- ETH down from 1,384.6, margin 3.1%.
+- PEPE down from 3.50e-06, margin 2.2%.
+
+**The results:**
+- **ETH 1,381.24: −0.24%, right.**
+- **PEPE 3.47e-06: −0.86%, right.**
+- Both were 2–3% right at the 07:00 low, then went against us in the relief bounce (ETH +1.6% at 20:10). The last hour's drop saved them.
+
+**What this shows:**
+- **"No-news + near the 72h extreme" watch group: now 2 of 6** (0 of 4 before). Both wins were by under 1%, close to coin flips. That is no evidence for or against a rule yet, so keep counting.
+- **The trend-day bet as a whole (BTC, ETH and PEPE down, one bet): right on all three.**
+  - BTC: −3.3%.
+  - ETH: −0.2%.
+  - PEPE: −0.9%.
+  - Counted as one bet, it is one right bet.
+- **The bounce risk is real.** The relief bounce nearly turned two right calls wrong. In a sliding market, the 24h score can land on a bounce. No change: scoring stays at 24h.
+
+**The score:** calls **44 scored, 27 right (61.4%)**. That is above the 60% line again. 16 more scored calls are needed for the 60-call count.
