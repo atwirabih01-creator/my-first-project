@@ -547,3 +547,21 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **The bounce risk is real.** The relief bounce nearly turned two right calls wrong. In a sliding market, the 24h score can land on a bounce. No change: scoring stays at 24h.
 
 **The score:** calls **44 scored, 27 right (61.4%)**. That is above the 60% line again. 16 more scored calls are needed for the 60-call count.
+
+## Review — between-run up shadows (BTC, ETH) scored WRONG (Wed 16 Dec 16:15 UTC)
+
+**The shadows:** up fires that happened between checks, at 13:00/14:00 on 15 Dec. Price was back below the level by the next check.
+- BTC up from 45,009.31.
+- ETH up from 1,383.73.
+
+**The results:**
+- **BTC 42,799.03: −4.91%, wrong.**
+- **ETH 1,317.09: −4.82%, wrong.**
+- The relief bounce failed, and both coins made new 72h lows.
+
+**What this shows:**
+- **Between-run fires: now 1 of 3 right.** The one right case was the BTC down fire on 14 Dec, which was with the drift. Both wrong cases were up fires against the downtrend.
+- **This reaches the 3-case mark** set for Sage to decide whether the script should catch between-run fires. The evidence so far says catching them would have **added two wrong calls for one right one**. The 4-hourly check with the 2-close rule did not lose us anything here.
+- **The same pattern again:** up fires against a falling market faded. This matches the weekend margin and Atlas-veto shadows. It is input for card 8's "skip only against the prevailing drift" idea.
+
+**No change now.** This goes on card 8 (Sun 20 Dec) as a decision item: between-run fires, 1 of 3, and no script change recommended.
