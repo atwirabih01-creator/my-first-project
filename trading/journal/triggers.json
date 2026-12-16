@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.36e-06,
-   "note": "Refilled 15 Dec 08:20: used (fired, same direction as open PEPE call, note only); just beyond 24h low 3.37e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.41e-06,
+   "note": "Refilled 16 Dec 04:15: old level 4.3 pct away; 24h low 3.37e-06 just over 4 pct so 12h low 3.42e-06 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -3683,6 +3683,13 @@
    "level": 1452,
    "note": "Refilled 15 Dec 20:35: old level wicked through (12h high 1,422.93); 24h high 1,450.08 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-16T00:15Z"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.36e-06,
+   "note": "Refilled 15 Dec 08:20: used (fired, same direction as open PEPE call, note only); just beyond 24h low 3.37e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-16 04:15"
   }
  ],
  "shadow": [
