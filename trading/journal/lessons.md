@@ -565,3 +565,30 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **The same pattern again:** up fires against a falling market faded. This matches the weekend margin and Atlas-veto shadows. It is input for card 8's "skip only against the prevailing drift" idea.
 
 **No change now.** This goes on card 8 (Sun 20 Dec) as a decision item: between-run fires, 1 of 3, and no script change recommended.
+
+## Review — ETH down call scored WRONG, badly (Thu 17 Dec 16:00 UTC)
+
+**The call:** recorded 16 Dec 16:00, ETH down from 1,315.10.
+- The trigger fired on two closes below 1,350.
+- Margin was 2.5%.
+- Tagged **no-news**, and it sat **at the 72h low (0% from the extreme)**.
+
+**The result:** ETH **1,466.84, +11.5%, wrong.** This is the trial's biggest miss by size.
+- ETH bottomed at 1,304.55 within an hour of the call.
+- Then it bounced 12% in one day, alongside BTC and PEPE. Atlas found macro-only reasons for the bounce (stocks rebounding).
+
+**What went wrong:**
+- **This is the "no-news + at the 72h extreme" pattern again. The watch group is now 2 of 7.** The two wins were by under 1%. Most losses were full reversals.
+  - A move that breaks to a fresh multi-day low on no news is often the last flush, not the start of a new leg.
+- **The 2-close rule confirmed the break right at the low.** Waiting for two closes did not filter this case.
+- **The bounce-risk lesson from 15 Dec came true.** It nearly cost us then; this time it did.
+
+**What the rules said:** every rule was followed. Margin, events, exhaustion and the Atlas veto all passed. The failure is in the rules, not in how we followed them.
+
+**Proposal for card 8 (Sun 20 Dec). Sage to decide; not applied now:**
+- Turn the watch group into a rule. Skip a fire when **both** are true:
+  - it is no-news (no coin or market news, macro-only doesn't count), and
+  - price is within 1% of the 72h extreme in the direction of the fire.
+- Back-test this on all scored calls before adopting it. Expected effect: removes 5 losses and 2 small wins, so 3 net. That count needs checking.
+
+**The score:** calls **45 scored, 27 right (60.0%)**. This is exactly on the line. Calls open: BTC up, PEPE up, ETH up (one bet).
