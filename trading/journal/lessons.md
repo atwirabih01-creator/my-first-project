@@ -592,3 +592,17 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - Back-test this on all scored calls before adopting it. Expected effect: removes 5 losses and 2 small wins, so 3 net. That count needs checking.
 
 **The score:** calls **45 scored, 27 right (60.0%)**. This is exactly on the line. Calls open: BTC up, PEPE up, ETH up (one bet).
+
+## Review — BTC between-run down shadow scored WRONG (Thu 17 Dec 20:15 UTC)
+
+**The shadow:**
+- BTC down 43,380 had two closes below, at 16:00 and 17:00 on 16 Dec.
+- Price was back above the level by 19:00.
+- It is logged from 43,781.34, taken at 20:15.
+
+**The result:** BTC 45,902.63, **+4.85%. Wrong.** The same flush-then-bounce happened as on ETH.
+
+**What this shows:**
+- **Between-run fires are now 1 of 4 right.** Catching them in the script would have added three wrong calls for one right one.
+- This firms up card 8's recommendation: **no script change for between-run fires.**
+- This shadow was also at the 72h low with no news. That is the same pattern as the ETH down miss, so it supports the proposed skip rule.
