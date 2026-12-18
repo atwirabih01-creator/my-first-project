@@ -614,3 +614,9 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **ETH up shadow from 1,396.09 → 1,429.79 (+2.41%): right.** Opposite-direction shadow only, so it doesn't count.
 - **What we learned:** the two real calls were one bet on the market recovering, and it stalled within a day. The shadow that started lower, nearer the bottom of the bounce, did fine; the calls that fired late, near the top, did not. This is more input for card 8's "near the 72h extreme" rule: PEPE fired at 0% from the 72h high and lost.
 - **Calls tally:** 47 scored, 27 right (57.4%), below the 60% bar. The ETH up call is still open.
+
+## Review — Fri 18 Dec 12:20 UTC (session 294): ETH up shadow scored
+
+- **ETH up shadow from 1,437.41 → 1,440.56 (+0.22%): right, barely.** It was an opposite-direction shadow only, so it doesn't count.
+- Both ETH up shadows from the bounce were right (+2.41% and +0.22%). The real ETH up call from 1,466.84 is still open and below water (about 1,440); it scores at 16:00.
+- **What we learned:** the earlier, lower fires in the bounce worked best. Late fires near the top gave back their gains.

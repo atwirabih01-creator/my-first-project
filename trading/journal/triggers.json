@@ -4296,7 +4296,10 @@
    "start": 1437.41,
    "start_utc": "2026-12-17 12:20",
    "score_utc": "2026-12-18 12:20",
-   "note": "opposite-direction fire: ETH up 1,418 fired (closes 1,423.44 / 1,434.62) while ETH down call (from 1,315.10) is open; shadow only; second ETH up shadow of the bounce (first from 1,396.09)"
+   "note": "opposite-direction fire: ETH up 1,418 fired (closes 1,423.44 / 1,434.62) while ETH down call (from 1,315.10) is open; shadow only; second ETH up shadow of the bounce (first from 1,396.09)",
+   "end": 1440.56,
+   "result_pct": 0.22,
+   "right": true
   },
   {
    "symbol": "BTCUSDT",
