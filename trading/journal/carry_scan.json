@@ -1,15 +1,15 @@
 {
- "scanned_utc": "2026-12-18 16:12:00+00:00",
+ "scanned_utc": "2026-12-18 20:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.1239,
+   "yearly_last9": 0.13,
    "last3_per8h": [
     0.000168,
     0.000143,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
@@ -73,7 +73,7 @@
    "venue": "OKX",
    "yearly_last9": 0.1062,
    "last3_per8h": [
-    8.9e-05,
+    0.0001,
     0.0001,
     0.0001
    ],
@@ -81,12 +81,12 @@
   },
   {
    "coin": "BOME",
-   "venue": "OKX",
-   "yearly_last9": 0.1045,
+   "venue": "HL",
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    0.0001
+    6.3e-05
    ],
    "versions": []
   }
