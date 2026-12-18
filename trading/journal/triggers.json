@@ -19,26 +19,26 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 44760,
-   "note": "Refilled 17 Dec 16:15: old level 2.8 pct away; 24h low >4 pct so 12h low 44,795.89 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 44300,
+   "note": "Refilled 18 Dec 04:30: old level used (fired, margin shadow); 24h low 44,343.18 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1511,
-   "note": "Refilled 17 Dec 20:20: old level wicked through (24h high 1,508.54, no two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1477,
+   "note": "Refilled 18 Dec 04:30: old level 5.7 pct away; 24h/12h highs >4 pct so 6h high 1,474.64 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1450,
-   "note": "Refilled 17 Dec 20:20: old level 4.8 pct away; 24h/12h lows >4 pct so 6h low 1,452.02 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1393,
+   "note": "Refilled 18 Dec 04:30: old level used (fired, opposite shadow); 24h low 1,395.43 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.95e-06,
-   "note": "Refilled 17 Dec 16:15: old level wicked through (24h high 3.94e-06, never two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.87e-06,
+   "note": "Refilled 18 Dec 04:30: old level 5.6 pct away; 24h/12h highs >4 pct so 6h high 3.86e-06 (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -3963,6 +3963,34 @@
    "level": 1420,
    "note": "Refilled 17 Dec 16:15: old level 4.8 pct away; 24h/12h lows >4 pct so 6h low 1,423.45 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-17 20:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 44760,
+   "note": "Refilled 17 Dec 16:15: old level 2.8 pct away; 24h low >4 pct so 12h low 44,795.89 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 04:30"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1511,
+   "note": "Refilled 17 Dec 20:20: old level wicked through (24h high 1,508.54, no two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 04:30"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1450,
+   "note": "Refilled 17 Dec 20:20: old level 4.8 pct away; 24h/12h lows >4 pct so 6h low 1,452.02 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 04:30"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.95e-06,
+   "note": "Refilled 17 Dec 16:15: old level wicked through (24h high 3.94e-06, never two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 04:30"
   }
  ],
  "shadow": [
@@ -4257,7 +4285,10 @@
    "start": 1396.09,
    "start_utc": "2026-12-17 04:25",
    "score_utc": "2026-12-18 04:25",
-   "note": "opposite-direction fire: ETH up 1,385 fired (closes 1,391.66 / 1,397.23, live 0.7 pct beyond) while the ETH down call (from 1,315.10) is open; shadow only; macro only; 5-6 pct below 72h high"
+   "note": "opposite-direction fire: ETH up 1,385 fired (closes 1,391.66 / 1,397.23, live 0.7 pct beyond) while the ETH down call (from 1,315.10) is open; shadow only; macro only; 5-6 pct below 72h high",
+   "end": 1429.79,
+   "result_pct": 2.41,
+   "right": true
   },
   {
    "symbol": "ETHUSDT",
@@ -4266,6 +4297,22 @@
    "start_utc": "2026-12-17 12:20",
    "score_utc": "2026-12-18 12:20",
    "note": "opposite-direction fire: ETH up 1,418 fired (closes 1,423.44 / 1,434.62) while ETH down call (from 1,315.10) is open; shadow only; second ETH up shadow of the bounce (first from 1,396.09)"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 44790.12,
+   "start_utc": "2026-12-18 04:15",
+   "score_utc": "2026-12-19 04:15",
+   "note": "down 44,760 fired (closes 44,547.58 / 44,743.20) but live 44,790.12 is back above the level -> margin shadow, no call; no-news (no dated 17-18 Dec story found); 1.0 pct above 24h low, 5.4 pct above 72h low 42,507"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "start": 1430.0,
+   "start_utc": "2026-12-18 04:15",
+   "score_utc": "2026-12-19 04:15",
+   "note": "opposite-direction fire: ETH down 1,450 fired (closes 1,422.62 / 1,428.54, live 1.4 pct beyond) while the ETH up call (from 1,466.84) is open; shadow only; no-news; 9.6 pct above 72h low"
   }
  ]
 }

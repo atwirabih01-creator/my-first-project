@@ -1,15 +1,15 @@
 {
- "scanned_utc": "2026-12-18 00:12:00+00:00",
+ "scanned_utc": "2026-12-18 04:16:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.1144,
+   "yearly_last9": 0.1248,
    "last3_per8h": [
     0.0001,
     0.000196,
-    4.5e-05
+    0.00013
    ],
    "versions": []
   },
@@ -37,56 +37,56 @@
   },
   {
    "coin": "BOME",
-   "venue": "OKX",
-   "yearly_last9": 0.102,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "SEI",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "TURBO",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PEOPLE",
+   "venue": "HL",
+   "yearly_last9": 0.1038,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BNB",
-   "venue": "OKX",
-   "yearly_last9": 0.0983,
+   "venue": "HL",
+   "yearly_last9": 0.1021,
    "last3_per8h": [
+    9.7e-05,
     0.0001,
-    0.0001,
-    0.0001
+    6.3e-05
    ],
    "versions": []
   }

@@ -606,3 +606,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **Between-run fires are now 1 of 4 right.** Catching them in the script would have added three wrong calls for one right one.
 - This firms up card 8's recommendation: **no script change for between-run fires.**
 - This shadow was also at the 72h low with no news. That is the same pattern as the ETH down miss, so it supports the proposed skip rule.
+
+## Review — Fri 18 Dec 04:30 UTC (session 292): the bounce calls scored
+
+- **BTC up from 45,107.17 → 44,743.20 (−0.81%): WRONG.** Macro only, against the 72h down drift.
+- **PEPE up from 3.78e-06 → 3.74e-06 (−1.06%): WRONG.** Macro only, fired right at the 72h high.
+- **ETH up shadow from 1,396.09 → 1,429.79 (+2.41%): right.** Opposite-direction shadow only, so it doesn't count.
+- **What we learned:** the two real calls were one bet on the market recovering, and it stalled within a day. The shadow that started lower, nearer the bottom of the bounce, did fine; the calls that fired late, near the top, did not. This is more input for card 8's "near the 72h extreme" rule: PEPE fired at 0% from the 72h high and lost.
+- **Calls tally:** 47 scored, 27 right (57.4%), below the 60% bar. The ETH up call is still open.
