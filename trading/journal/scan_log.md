@@ -347,3 +347,5 @@
 - 2026-12-17 20:12 UTC — scan: 0 candidate(s), carry: 0 candidate(s)
 - 2026-12-18 00:12 UTC — scan: 1 candidate(s), carry: 0 candidate(s)
 - 2026-12-18 04:16 UTC — scan: 0 candidate(s), carry: 0 candidate(s)
+- 2026-12-18 08:12 UTC — scan: 1 candidate(s), carry: 0 candidate(s)
+- 2026-12-18 08:14 UTC — scan: 1 candidate(s), carry: 0 candidate(s)
