@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.77e-06,
-   "note": "Refilled 17 Dec 20:20: old level 6.1 pct away; 24h/12h lows >4 pct so 6h low 3.78e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.7e-06,
+   "note": "Refilled 18 Dec 16:20: old level wicked through (24h low 3.71e-06, no two closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 44300,
-   "note": "Refilled 18 Dec 04:30: old level used (fired, margin shadow); 24h low 44,343.18 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 43780,
+   "note": "Refilled 18 Dec 16:20: old level wicked through (24h low 43,817.80, no two closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1393,
-   "note": "Refilled 18 Dec 04:30: old level used (fired, opposite shadow); 24h low 1,395.43 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1418,
+   "note": "Refilled 18 Dec 16:20: old level 6.4 pct away; 24h/12h/6h lows all >4 pct, so nearest edge (12h/6h low 1,419.53) stands (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -3991,6 +3991,27 @@
    "level": 3.95e-06,
    "note": "Refilled 17 Dec 16:15: old level wicked through (24h high 3.94e-06, never two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-18 04:30"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.77e-06,
+   "note": "Refilled 17 Dec 20:20: old level 6.1 pct away; 24h/12h lows >4 pct so 6h low 3.78e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 16:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 44300,
+   "note": "Refilled 18 Dec 04:30: old level used (fired, margin shadow); 24h low 44,343.18 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 16:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1393,
+   "note": "Refilled 18 Dec 04:30: old level used (fired, opposite shadow); 24h low 1,395.43 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-18 16:20"
   }
  ],
  "shadow": [
