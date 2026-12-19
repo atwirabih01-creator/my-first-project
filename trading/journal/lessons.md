@@ -634,3 +634,9 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **ETH down opposite shadow from 1,430.00 → 1,558.96 (−9.02%): WRONG.** It was blocked by the one-call-per-coin rule. The open ETH up call was right instead.
 - **What we learned:** both filters did their job this time. The margin-shadow tally gets another case where skipping was right; this is input for card 8's margin re-check. The "down" fires came at the bottom of a range that then broke upward.
 - Calls are unchanged at 48 scored, 28 right. There are 3 open up calls (ETH, PEPE, BTC), counted as one market-up bet.
+
+## Review — Sat 19 Dec 20:15 UTC (session 302): ETH up call scored
+
+- **ETH up from 1,499.71 → 1,543.99 (+2.95%): RIGHT.** It was tagged no-news and fired 0.95% below the 72h high, so it was in the watch group, and it was right.
+- **The no-news + near-extreme watch group is now 3 of 8 right,** with 2 still open (PEPE, BTC). The proposed skip rule would have blocked this winner. Card 8 should weigh that before adopting the rule.
+- **Calls tally:** 49 scored, 29 right (59.2%). One more right call takes the desk past 60%.
