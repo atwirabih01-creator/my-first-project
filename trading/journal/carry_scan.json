@@ -1,15 +1,26 @@
 {
- "scanned_utc": "2026-12-18 20:12:00+00:00",
+ "scanned_utc": "2026-12-19 00:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.13,
+   "yearly_last9": 0.1239,
    "last3_per8h": [
-    0.000168,
     0.000143,
-    6.3e-05
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ADA",
+   "venue": "OKX",
+   "yearly_last9": 0.1095,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    0.0001
    ],
    "versions": []
   },
@@ -36,7 +47,7 @@
    "versions": []
   },
   {
-   "coin": "ORDI",
+   "coin": "SEI",
    "venue": "OKX",
    "yearly_last9": 0.1095,
    "last3_per8h": [
@@ -58,13 +69,13 @@
    "versions": []
   },
   {
-   "coin": "ADA",
+   "coin": "ORDI",
    "venue": "OKX",
-   "yearly_last9": 0.1094,
+   "yearly_last9": 0.1069,
    "last3_per8h": [
     0.0001,
     0.0001,
-    0.0001
+    7.9e-05
    ],
    "versions": []
   },
@@ -76,17 +87,6 @@
     0.0001,
     0.0001,
     0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
    ],
    "versions": []
   }
