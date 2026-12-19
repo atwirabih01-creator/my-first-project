@@ -627,3 +627,10 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **The recovery bet ends 1 of 3:** BTC up and PEPE up were wrong, ETH up was right. Counted as one bet, it was a loss on balance in direction, but ETH (the strongest of the three) carried it.
 - **What we learned:** of the three, the fire that was *not* at its 72h extreme worked. PEPE fired at 0% from its 72h high and lost. This adds one more case to card 8's near-extreme study.
 - **Calls tally:** 48 scored, 28 right (58.3%), with none open. It needs 60%+.
+
+## Review — Sat 19 Dec 04:20 UTC (session 298): two down shadows scored
+
+- **BTC down margin shadow from 44,790.12 → 47,019.18 (−4.98% for a short): WRONG.** The margin rule blocked this one because the price was already back above the level. The rule saved a 5% losing call.
+- **ETH down opposite shadow from 1,430.00 → 1,558.96 (−9.02%): WRONG.** It was blocked by the one-call-per-coin rule. The open ETH up call was right instead.
+- **What we learned:** both filters did their job this time. The margin-shadow tally gets another case where skipping was right; this is input for card 8's margin re-check. The "down" fires came at the bottom of a range that then broke upward.
+- Calls are unchanged at 48 scored, 28 right. There are 3 open up calls (ETH, PEPE, BTC), counted as one market-up bet.
