@@ -1,6 +1,21 @@
 {
- "scanned_utc": "2026-12-19 12:11:00+00:00",
+ "scanned_utc": "2026-12-19 16:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": []
+ "candidates": [
+  {
+   "scanned_utc": "2026-12-19 16:11:00+00:00",
+   "bar_utc": "2026-12-19 12:00:00+00:00",
+   "symbol": "SUIUSDT",
+   "meme": false,
+   "side": "short",
+   "situation": "dip",
+   "price": 0.6021,
+   "atr4h_pct": 2.49,
+   "rsi4h": 62.8,
+   "buy_share_24h": 0.435,
+   "vol24h_musd": 22.1,
+   "versions_allowed": "D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14"
+  }
+ ]
 }

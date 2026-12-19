@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 46150,
-   "note": "Refilled 19 Dec 12:15: old level 3.6 pct away; 24h low >4 pct so 12h low 46,194.05 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 46770,
+   "note": "Refilled 19 Dec 16:40: old level 2.3 pct away; 24h low >4 pct so 12h low 46,803.94 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -4152,6 +4152,13 @@
    "level": 45480,
    "note": "Refilled 19 Dec 08:15: old level 4.5 pct away; 24h low >4 pct so 12h low 45,513.53 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-19 12:15"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 46150,
+   "note": "Refilled 19 Dec 12:15: old level 3.6 pct away; 24h low >4 pct so 12h low 46,194.05 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-19 16:40"
   }
  ],
  "shadow": [
