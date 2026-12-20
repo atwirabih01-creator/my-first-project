@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 4.31e-06,
-   "note": "Refilled 19 Dec 08:15: old level wicked through (24h high 4.29e-06, no two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 4.23e-06,
+   "note": "Refilled 20 Dec 00:15: old level 4.4 pct away; 24h high >4 pct so 12h high 4.22e-06 (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -4159,6 +4159,13 @@
    "level": 46150,
    "note": "Refilled 19 Dec 12:15: old level 3.6 pct away; 24h low >4 pct so 12h low 46,194.05 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-19 16:40"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 4.31e-06,
+   "note": "Refilled 19 Dec 08:15: old level wicked through (24h high 4.29e-06, no two closes above); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-20 00:15"
   }
  ],
  "shadow": [
