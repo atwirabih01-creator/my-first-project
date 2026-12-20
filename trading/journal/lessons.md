@@ -646,3 +646,10 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **PEPE up from 3.96e-06 → 4.14e-06 (+4.55%): RIGHT.** It was tagged no-news and fired 1.0% below the 72h high, in the watch group.
 - **The no-news + near-extreme watch group is now 4 of 9 right** (BTC still open). Its last two calls were both right, during a trending market. That points to an exception the skip rule needs: when the broad market is trending the same way, near-extreme fires can follow through. Card 8 should test "skip only against the drift" rather than a flat skip.
 - **Calls tally: 50 scored, 30 right, exactly 60.0%.** The graduation bar needs 60+ scored calls at 60%+, so 10 more scored calls are needed while holding the rate.
+
+## Review — Sun 20 Dec 04:20 UTC (session 304): BTC up call scored
+
+- **BTC up from 46,934.93 → 46,503.28 (−0.92%): WRONG.** It was tagged no-news and fired 0.6% below the 72h high, in the watch group. It came last of the three up calls, after the move had mostly run.
+- **The no-news + near-extreme watch group finishes this run at 4 of 10.** All three calls in the up-move were in the group: ETH right, PEPE right, BTC wrong. The latest fire, the one furthest into the move, lost. This repeats the 17 Dec pattern, where late fires near the top failed.
+- **Card 8 idea:** rather than a flat skip, consider "skip the 3rd same-direction fire in a move" or "skip once the move is more than about 2 days old".
+- **Calls tally:** 51 scored, 30 right (58.8%). A new BTC down call is open.
