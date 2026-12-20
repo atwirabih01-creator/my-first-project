@@ -131,3 +131,16 @@
   - The margin rule: shadows 0/4 vs calls 9/15.
   - The 6h fallback: 2/2.
   - The event skip: shadows 2 saved, 2 missed. Idea to test: skip only against the prevailing drift.
+
+## 2026-12-20 — Card 8 (Sage)
+- **Added (1-week trial):** the near-extreme skip. A trigger fire tagged no-news and within 1% of the 72h extreme becomes a "near-extreme shadow", not a call. Card 8 data: the group went 4/10, against 26/41 (63%) for the other calls. Re-checked on card 9 (27 Dec); kept only if the shadows go 50% or worse.
+- **Kept:**
+  - The margin rule (shadows 0/6).
+  - The 72h macro-veto expiry (veto shadows 2/2 saved).
+  - The 4-hourly checks (between-run fires 1/4).
+- **To do (leader):**
+  - The scanner's "dip" label fires on post-spike coins (about 16 times in 3 days). Add a separate "spike-fade" setup with its own backtest, using Hawk's retest-and-fail entry.
+  - check_setup uses the meme peer set for non-meme coins. Fix this alongside the scanner change.
+- **Still open:**
+  - The D08 peer-count mismatch.
+  - The December jobs report date (Atlas, before 1 Jan).

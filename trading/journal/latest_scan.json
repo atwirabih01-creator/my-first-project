@@ -1,34 +1,20 @@
 {
- "scanned_utc": "2026-12-20 08:11:00+00:00",
+ "scanned_utc": "2026-12-20 12:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
  "candidates": [
   {
-   "scanned_utc": "2026-12-20 08:11:00+00:00",
-   "bar_utc": "2026-12-20 04:00:00+00:00",
-   "symbol": "AVAXUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "dip",
-   "price": 6.031,
-   "atr4h_pct": 1.76,
-   "rsi4h": 56.0,
-   "buy_share_24h": 0.427,
-   "vol24h_musd": 5.3,
-   "versions_allowed": "D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14"
-  },
-  {
-   "scanned_utc": "2026-12-20 08:11:00+00:00",
-   "bar_utc": "2026-12-20 04:00:00+00:00",
+   "scanned_utc": "2026-12-20 12:11:00+00:00",
+   "bar_utc": "2026-12-20 08:00:00+00:00",
    "symbol": "SUIUSDT",
    "meme": false,
    "side": "short",
    "situation": "dip",
-   "price": 0.5949,
-   "atr4h_pct": 2.43,
-   "rsi4h": 56.8,
-   "buy_share_24h": 0.39,
-   "vol24h_musd": 19.0,
+   "price": 0.5936,
+   "atr4h_pct": 2.33,
+   "rsi4h": 56.1,
+   "buy_share_24h": 0.396,
+   "vol24h_musd": 17.8,
    "versions_allowed": "D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14"
   }
  ]

@@ -73,6 +73,10 @@ Run it even when the scanner has no candidate. This is the practice that builds 
   - Macro vetoes expire (card 7, 13 Dec): an Atlas veto or "news-backed" tag built on a scheduled macro
     event (FOMC, CPI, jobs, PCE) lasts 72h from the event. After that Atlas must renew it with a fresh,
     dated story or it lapses. Sage checks Atlas-veto shadows against calls on card 8 (20 Dec).
+  - Near-extreme skip, 1-week trial (card 8, 20 Dec): if a fire is tagged "no-news" AND price is within
+    1% of the 72h extreme in the call's direction, record it as a "near-extreme shadow" in
+    triggers.json, not a call. Card 8 data: this group went 4/10 right; the other calls went 26/41 (63%).
+    Sage re-checks on card 9 (27 Dec): keep the rule only if the shadows go 50% or worse.
 - **Exceptions:** skip the call when Atlas gives a sourced, dated reason against it, or when a major
   scheduled event falls inside the 24h.
 - **Trigger set:** frozen in `journal/triggers.json` (set "trial-1", 1 Nov).
