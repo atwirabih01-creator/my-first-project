@@ -1,14 +1,14 @@
 {
- "scanned_utc": "2026-12-20 04:12:00+00:00",
+ "scanned_utc": "2026-12-20 08:12:00+00:00",
  "candidates": [
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.2066,
+   "yearly_last9": 0.2069,
    "last3_per8h": [
-    0.000225,
     0.000356,
-    0.00031
+    0.0004,
+    1.3e-05
    ],
    "versions": [
     "C1",
@@ -20,11 +20,11 @@
   {
    "coin": "FET",
    "venue": "HL",
-   "yearly_last9": 0.2066,
+   "yearly_last9": 0.2069,
    "last3_per8h": [
-    0.000225,
     0.000356,
-    0.00031
+    0.0004,
+    1.3e-05
    ],
    "versions": [
     "C1",
@@ -33,6 +33,17 @@
   },
   {
    "coin": "ADA",
+   "venue": "OKX",
+   "yearly_last9": 0.1095,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    0.0001
+   ],
+   "versions": []
+  },
+  {
+   "coin": "DOGE",
    "venue": "OKX",
    "yearly_last9": 0.1095,
    "last3_per8h": [
@@ -90,17 +101,6 @@
    "coin": "BNB",
    "venue": "OKX",
    "yearly_last9": 0.1072,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ORDI",
-   "venue": "OKX",
-   "yearly_last9": 0.1069,
    "last3_per8h": [
     0.0001,
     0.0001,
