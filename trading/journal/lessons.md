@@ -653,3 +653,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **The no-news + near-extreme watch group finishes this run at 4 of 10.** All three calls in the up-move were in the group: ETH right, PEPE right, BTC wrong. The latest fire, the one furthest into the move, lost. This repeats the 17 Dec pattern, where late fires near the top failed.
 - **Card 8 idea:** rather than a flat skip, consider "skip the 3rd same-direction fire in a move" or "skip once the move is more than about 2 days old".
 - **Calls tally:** 51 scored, 30 right (58.8%). A new BTC down call is open.
+
+## Review — Mon 21 Dec 04:20 UTC (session 310): BTC down call scored
+
+- **BTC down from 46,503.28 → 45,580.63 (−1.98%, a win for a down call): RIGHT.** It was tagged coin/market news (ETF outflows), 0.7% margin, 6% above the 72h low, and placed against the 72h up drift.
+- **What we learned:**
+  - A news-backed fire far from the 72h extreme worked, even against the recent drift. That fits the card 8 tally, where coin/market-news calls went 2/2.
+  - It is the first scored call from the 0.5–1.0% margin watch group, and it was right.
+- **Calls tally: 52 scored, 31 right (59.6%).** The ETH down call is still open and scores at 16:00.
