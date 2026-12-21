@@ -1,20 +1,9 @@
 {
- "scanned_utc": "2026-12-21 12:12:00+00:00",
+ "scanned_utc": "2026-12-21 16:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
-   "coin": "ADA",
-   "venue": "OKX",
-   "yearly_last9": 0.1095,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "SUI",
+   "coin": "LTC",
    "venue": "OKX",
    "yearly_last9": 0.1095,
    "last3_per8h": [
@@ -36,57 +25,68 @@
    "versions": []
   },
   {
-   "coin": "DOGE",
+   "coin": "SUI",
    "venue": "OKX",
-   "yearly_last9": 0.109,
+   "yearly_last9": 0.1084,
    "last3_per8h": [
     0.0001,
     0.0001,
-    9.6e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "LTC",
-   "venue": "OKX",
-   "yearly_last9": 0.1051,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    0.0001
-   ],
-   "versions": []
-  },
-  {
-   "coin": "BOME",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ENA",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
+    9.1e-05
    ],
    "versions": []
   },
   {
    "coin": "ORDI",
    "venue": "OKX",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.1035,
+   "last3_per8h": [
+    9.4e-05,
+    0.0001,
+    8.9e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "DOGE",
+   "venue": "OKX",
+   "yearly_last9": 0.0998,
    "last3_per8h": [
     0.0001,
-    9.4e-05,
-    0.0001
+    9.6e-05,
+    2.4e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "BOME",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ENA",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "HBAR",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   }

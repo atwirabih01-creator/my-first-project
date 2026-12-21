@@ -661,3 +661,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - A news-backed fire far from the 72h extreme worked, even against the recent drift. That fits the card 8 tally, where coin/market-news calls went 2/2.
   - It is the first scored call from the 0.5–1.0% margin watch group, and it was right.
 - **Calls tally: 52 scored, 31 right (59.6%).** The ETH down call is still open and scores at 16:00.
+
+## Review — Mon 21 Dec 16:20 UTC (session 313): ETH down call scored
+
+- **ETH down from 1,533.93 → 1,481.84 (−3.40%, a win for a down call): RIGHT.** It was tagged no-news, with a 0.51% margin (the 0.5–1.0% watch group), and fired 8.6% above the 72h low, so it was not near the extreme.
+- **What we learned:**
+  - Both calls in this down move (BTC, ETH) fired far from the 72h extreme, and both were right. That is the mirror of the late, near-extreme fires that kept losing.
+  - The 0.5–1.0% margin group is now 2 of 2 right. That is still too few to change the margin rule.
+- **Calls tally: 53 scored, 32 right (60.4%).** Back above the 60% bar. The graduation bar needs 60+ scored calls, so 7 more.
