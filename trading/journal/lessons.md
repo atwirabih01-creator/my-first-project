@@ -669,3 +669,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - Both calls in this down move (BTC, ETH) fired far from the 72h extreme, and both were right. That is the mirror of the late, near-extreme fires that kept losing.
   - The 0.5–1.0% margin group is now 2 of 2 right. That is still too few to change the margin rule.
 - **Calls tally: 53 scored, 32 right (60.4%).** Back above the 60% bar. The graduation bar needs 60+ scored calls, so 7 more.
+
+## Review — Tue 22 Dec 04:25 UTC (session 316): BTC margin shadow scored
+
+- **BTC down margin shadow from 45,549.66 → 45,877.58 (−0.72% for a down call): WRONG.** The margin rule blocked it: the price was only 0.33% beyond the level.
+- **What we learned:**
+  - Margin shadows have now been wrong 7 times out of 7, so the 0.5% margin rule keeps saving losing calls.
+  - BTC did fall further in between: the BTC down call that fired at 45,350 is still open and currently against us. The calls that passed the margin did better than the one that did not.
+- Calls are unchanged at 53 scored, 32 right (60.4%).
