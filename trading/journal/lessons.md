@@ -677,3 +677,13 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - Margin shadows have now been wrong 7 times out of 7, so the 0.5% margin rule keeps saving losing calls.
   - BTC did fall further in between: the BTC down call that fired at 45,350 is still open and currently against us. The calls that passed the margin did better than the one that did not.
 - Calls are unchanged at 53 scored, 32 right (60.4%).
+
+## Review — Tue 22 Dec 12:20 UTC (session 318): BTC down call scored
+
+- **BTC down from 45,159.03 → 45,277.53 (+0.26%, against a down call): WRONG.** It was tagged no-news, with a 0.74% margin (the 0.5–1.0% watch group), and fired 2.74% above the 72h low.
+- **What we learned:**
+  - This was the third down fire in this move (after the BTC and ETH calls of 20 Dec). It came about 1.5 days into the fall, and it was the first of the three to lose.
+  - That matches the card 8 idea: "skip the 3rd same-direction fire in a move". It is the second time this has shown up, after the late BTC up call on 19 Dec. Card 9 should test the rule on the data.
+  - The 0.5–1.0% margin group is now 2 of 3 right.
+  - The price did dip as far as 44,468 in between, but the call is scored only on the 24h close.
+- **Calls tally: 54 scored, 32 right (59.3%).** The PEPE down call scores at 16:00.

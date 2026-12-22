@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1455,
-   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 1,458.39, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1443,
+   "note": "Refilled 22 Dec 12:20: old level wicked through (24h low 1,446.31; one close below then back above); just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -4460,6 +4460,13 @@
    "level": 4.05e-06,
    "note": "Refilled 22 Dec 04:20: old level used (fired, opposite-direction shadow); 24h high 4.04e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-22 08:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1455,
+   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 1,458.39, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-22 12:20"
   }
  ],
  "shadow": [
