@@ -687,3 +687,12 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - The 0.5–1.0% margin group is now 2 of 3 right.
   - The price did dip as far as 44,468 in between, but the call is scored only on the 24h close.
 - **Calls tally: 54 scored, 32 right (59.3%).** The PEPE down call scores at 16:00.
+
+## Review — Tue 22 Dec 16:20 UTC (session 319): PEPE down call scored
+
+- **PEPE down from 3.89e-06 → 3.90e-06 (+0.26%, against a down call): WRONG.** It was tagged no-news, with a 1.8% margin, and fired 2.65% above the 72h low.
+- **What we learned:**
+  - This was the fourth down fire in this move, and the second late one in a row to lose. Calls 1 and 2 of the move (BTC and ETH on 20 Dec) were right; calls 3 and 4 (BTC 21 Dec 12:00, PEPE 21 Dec 16:00) were wrong.
+  - That is now two moves in a row (the 18–19 Dec up move and this down move) where late fires lost. "Skip the 3rd and later same-direction fire in a move" is the main item for card 9.
+  - The miss was a single price step (0.01e-06). PEPE's coarse price steps make tiny moves look like clear results, which is a possible scoring note for card 9.
+- **Calls tally: 55 scored, 32 right (58.2%).** No calls are open.
