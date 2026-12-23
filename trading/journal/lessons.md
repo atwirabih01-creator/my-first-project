@@ -696,3 +696,10 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - That is now two moves in a row (the 18–19 Dec up move and this down move) where late fires lost. "Skip the 3rd and later same-direction fire in a move" is the main item for card 9.
   - The miss was a single price step (0.01e-06). PEPE's coarse price steps make tiny moves look like clear results, which is a possible scoring note for card 9.
 - **Calls tally: 55 scored, 32 right (58.2%).** No calls are open.
+
+## Review — Wed 23 Dec 04:15 UTC (session 322): PEPE up opposite shadow scored
+
+- **PEPE up from 3.94e-06 → 3.87e-06 (−1.78%): WRONG.** It was blocked by the one-call-per-coin rule (the PEPE down call was open) and by the margin rule (0.25% beyond the level).
+- **What we learned:** both filters were right to block it. But the open PEPE down call it gave way to also lost, by one price step. PEPE whipsawed inside a 3.82–4.16e-06 range all week, so fires there were close to coin flips.
+- **Card 9 idea:** consider a "range filter" that skips a fire when the coin's 72h range is narrower than about 2× its daily ATR.
+- Calls are unchanged at 55 scored, 32 right (58.2%).

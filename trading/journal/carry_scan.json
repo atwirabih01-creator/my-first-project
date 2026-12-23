@@ -1,5 +1,5 @@
 {
- "scanned_utc": "2026-12-23 00:12:00+00:00",
+ "scanned_utc": "2026-12-23 04:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
@@ -38,55 +38,55 @@
   {
    "coin": "TURBO",
    "venue": "OKX",
-   "yearly_last9": 0.1041,
+   "yearly_last9": 0.1064,
    "last3_per8h": [
     0.0001,
-    0.0001,
-    7.5e-05
+    7.5e-05,
+    0.0001
    ],
    "versions": []
   },
   {
    "coin": "ORDI",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "PEOPLE",
    "venue": "HL",
-   "yearly_last9": 0.0989,
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ENA",
    "venue": "HL",
-   "yearly_last9": 0.0977,
+   "yearly_last9": 0.1038,
    "last3_per8h": [
     9.1e-05,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   },
   {
    "coin": "BOME",
    "venue": "HL",
-   "yearly_last9": 0.0964,
+   "yearly_last9": 0.1025,
    "last3_per8h": [
     8e-05,
     0.0001,
-    1.3e-05
+    6.3e-05
    ],
    "versions": []
   }
