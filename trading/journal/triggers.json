@@ -7,38 +7,38 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.81e-06,
-   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 3.82e-06, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.84e-06,
+   "note": "Refilled 23 Dec 00:20: old level 5.0 pct away; 24h low 3.85e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 46020,
-   "note": "Refilled 22 Dec 08:20: old level 3.6 pct away; 24h high 45,983.57 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 49640,
+   "note": "Refilled 23 Dec 00:20: old level used (fired, event shadow); 24h high 49,588 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 44430,
-   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 44,468, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 44960,
+   "note": "Refilled 23 Dec 00:20: old level 7.1 pct away; 24h/12h/6h lows all over 4 pct away, so just beyond the nearest edge 45,002.94 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1517,
-   "note": "Refilled 22 Dec 08:20: old level 5.3 pct away; 24h/12h/6h highs all over 4 pct away, so just beyond the nearest edge 1,515 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1588,
+   "note": "Refilled 23 Dec 00:20: old level used (fired, event shadow); 24h high 1,584.57 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1443,
-   "note": "Refilled 22 Dec 12:20: old level wicked through (24h low 1,446.31; one close below then back above); just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1457,
+   "note": "Refilled 23 Dec 00:20: old level 6.4 pct away; 24h/12h/6h lows all over 4 pct away, so just beyond the nearest edge 1,460.01 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.97e-06,
-   "note": "Refilled 22 Dec 08:20: old level 4.9 pct away; 24h high over 4 pct away, so just beyond 12h high 3.96e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 4.17e-06,
+   "note": "Refilled 23 Dec 00:20: old level used (fired, event shadow); 24h high 4.16e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -4467,6 +4467,48 @@
    "level": 1455,
    "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 1,458.39, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-22 12:20"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.81e-06,
+   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 3.82e-06, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 46020,
+   "note": "Refilled 22 Dec 08:20: old level 3.6 pct away; 24h high 45,983.57 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 44430,
+   "note": "Refilled 22 Dec 00:20: old level wicked through (24h low 44,468, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1517,
+   "note": "Refilled 22 Dec 08:20: old level 5.3 pct away; 24h/12h/6h highs all over 4 pct away, so just beyond the nearest edge 1,515 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1443,
+   "note": "Refilled 22 Dec 12:20: old level wicked through (24h low 1,446.31; one close below then back above); just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.97e-06,
+   "note": "Refilled 22 Dec 08:20: old level 4.9 pct away; 24h high over 4 pct away, so just beyond 12h high 3.96e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 00:20"
   }
  ],
  "shadow": [
@@ -4817,6 +4859,30 @@
    "start_utc": "2026-12-22 04:15",
    "score_utc": "2026-12-23 04:15",
    "note": "opposite-direction fire: PEPE up 3.93e-06 fired (closes 3.94e-06 / 3.95e-06) while the PEPE down call (from 3.89e-06) is open; also live 3.94e-06 only 0.25 pct beyond (margin fail); shadow only; no-news; 0.5 pct below 12h high"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "start": 47850.0,
+   "start_utc": "2026-12-23 00:15",
+   "score_utc": "2026-12-24 00:15",
+   "note": "event shadow: BTC up 46,020 fired between runs on 2 closes above (20:00/21:00 UTC 22 Dec), still beyond at 00:00 (48,033.77); skipped because PCE is 23 Dec 13:30 UTC (within 24h); sharp 3-hour spike (+3.55/+2.10/+1.48 pct 1h); tag no-news (no dated 22 Dec story found); near 72h/24h high"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "start": 1541.77,
+   "start_utc": "2026-12-23 00:15",
+   "score_utc": "2026-12-24 00:15",
+   "note": "event shadow: ETH up 1,517 fired between runs on 2 closes above (20:00/21:00 UTC 22 Dec), still beyond at 00:00 (1,546.79); skipped because PCE is 23 Dec 13:30 UTC (within 24h); sharp 3-hour spike (+2.90/+1.63/+1.03 pct 1h); tag no-news (no dated 22 Dec story found); near 72h/24h high"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "start": 4.01e-06,
+   "start_utc": "2026-12-23 00:15",
+   "score_utc": "2026-12-24 00:15",
+   "note": "event shadow: PEPE up 3.97e-06 fired between runs on 2 closes above (20:00/21:00 UTC 22 Dec), still beyond at 00:00 (4.02e-06); skipped because PCE is 23 Dec 13:30 UTC (within 24h); sharp 3-hour spike (+3.32 pct 1h); tag no-news (no dated 22 Dec story found); near 72h/24h high"
   }
  ]
 }
