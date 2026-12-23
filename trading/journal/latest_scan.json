@@ -1,21 +1,6 @@
 {
- "scanned_utc": "2026-12-23 08:10:00+00:00",
+ "scanned_utc": "2026-12-23 12:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-23 08:10:00+00:00",
-   "bar_utc": "2026-12-23 04:00:00+00:00",
-   "symbol": "MEMEUSDT",
-   "meme": true,
-   "side": "short",
-   "situation": "dip",
-   "price": 0.000355,
-   "atr4h_pct": 5.15,
-   "rsi4h": 53.6,
-   "buy_share_24h": 0.473,
-   "vol24h_musd": 8.5,
-   "versions_allowed": "D01 D02 D03 D04 D05 D06 D08 D09 D10 D12 D13"
-  }
- ]
+ "candidates": []
 }
