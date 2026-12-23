@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.84e-06,
-   "note": "Refilled 23 Dec 00:20: old level 5.0 pct away; 24h low 3.85e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.8e-06,
+   "note": "Refilled 23 Dec 08:20: old level wicked through (24h low 3.81e-06, no two closes below); just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -4523,6 +4523,13 @@
    "level": 1457,
    "note": "Refilled 23 Dec 00:20: old level 6.4 pct away; 24h/12h/6h lows all over 4 pct away, so just beyond the nearest edge 1,460.01 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-23 04:25"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.84e-06,
+   "note": "Refilled 23 Dec 00:20: old level 5.0 pct away; 24h low 3.85e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-23 08:20"
   }
  ],
  "shadow": [
