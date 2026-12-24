@@ -703,3 +703,18 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **What we learned:** both filters were right to block it. But the open PEPE down call it gave way to also lost, by one price step. PEPE whipsawed inside a 3.82–4.16e-06 range all week, so fires there were close to coin flips.
 - **Card 9 idea:** consider a "range filter" that skips a fire when the coin's 72h range is narrower than about 2× its daily ATR.
 - Calls are unchanged at 55 scored, 32 right (58.2%).
+
+## Review — Thu 24 Dec 00:20 UTC (session 327): three PCE event shadows scored
+
+| Shadow | Move | Result |
+|---|---|---|
+| BTC up from 47,850 | to 47,049.02 (−1.67%) | WRONG |
+| ETH up from 1,541.77 | to 1,528.48 (−0.86%) | WRONG |
+| PEPE up from 4.01e-06 | to 3.90e-06 (−2.74%) | WRONG |
+
+- **What we learned:**
+  - The event skip blocked three calls before PCE, and all three would have lost.
+  - These were also a late, no-news spike fired between runs, near the 24h high. That is the same group that keeps failing (near-extreme, no-news, late in a move), so more than one rule would have blocked them.
+  - Card 9 tally for the event skip: 3 of 3 saved.
+  - For the near-extreme skip trial: had these not been event-skipped, BTC and ETH were within about 1–2% of the 72h high. Card 9 should record whether they were within the 1% line.
+- Calls are unchanged at 55 scored, 32 right (58.2%).
