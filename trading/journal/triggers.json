@@ -13,8 +13,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 50020,
-   "note": "Refilled 24 Dec 20:20: old level wicked through (high 49,964.84, no closes above); 24h high within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 50310,
+   "note": "Refilled 25 Dec 08:25: old level wicked through (high 50,261.71, no closes above); 24h high within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -4712,6 +4712,13 @@
    "level": 1519,
    "note": "Refilled 25 Dec 00:20: old level 2.2 pct away; 24h low 1,521.53 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-25 04:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 50020,
+   "note": "Refilled 24 Dec 20:20: old level wicked through (high 49,964.84, no closes above); 24h high within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-25 08:25"
   }
  ],
  "shadow": [

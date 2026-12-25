@@ -718,3 +718,15 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - Card 9 tally for the event skip: 3 of 3 saved.
   - For the near-extreme skip trial: had these not been event-skipped, BTC and ETH were within about 1–2% of the 72h high. Card 9 should record whether they were within the 1% line.
 - Calls are unchanged at 55 scored, 32 right (58.2%).
+
+## Review — Fri 25 Dec 08:25 UTC (session 335): BTC up call scored RIGHT
+
+**BTC up from 47,820.59 (24 Dec 08:00) to 49,836.98: +4.22%, RIGHT.**
+
+- **Setup:** the first up fire after the 23 Dec post-PCE low. Margin 0.92% (the 0.5–1.0% watch group, now 3 of 4 right). No-news tag with weak ETF-flow support. 3.2% below the 72h high.
+- **What happened:** price ground higher through thin Christmas trading, faded −3.4% in the evening (to 48,201), then recovered and set a new 72h high (50,261.71).
+- **What we learned:**
+  - The "first fire in a new move" keeps working: in the 20–21 Dec and now the 24 Dec moves, the first fire was right. Later same-direction fires in this move (12:00 and 16:00) were notes only, so we did not need the proposed "skip the 3rd+ fire" rule here.
+  - The large intraday fade did not matter over a 24h hold. Being 3%+ from the extreme at entry gave room.
+  - Card 9 should check "first fire after an event low" as a positive filter.
+- **Calls:** 56 scored, 33 right (58.9%). ETH up (linked cluster) scores at 12:00.
