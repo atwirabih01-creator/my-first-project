@@ -1,21 +1,6 @@
 {
- "scanned_utc": "2026-12-25 08:15:00+00:00",
+ "scanned_utc": "2026-12-25 12:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-25 08:15:00+00:00",
-   "bar_utc": "2026-12-25 04:00:00+00:00",
-   "symbol": "TRXUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "dip",
-   "price": 0.2858,
-   "atr4h_pct": 0.52,
-   "rsi4h": 63.5,
-   "buy_share_24h": 0.569,
-   "vol24h_musd": 13.2,
-   "versions_allowed": "D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14"
-  }
- ]
+ "candidates": []
 }

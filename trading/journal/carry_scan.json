@@ -1,5 +1,5 @@
 {
- "scanned_utc": "2026-12-25 08:17:00+00:00",
+ "scanned_utc": "2026-12-25 12:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
@@ -62,31 +62,31 @@
    "venue": "OKX",
    "yearly_last9": 0.1071,
    "last3_per8h": [
-    8e-05,
+    0.0001,
     0.0001,
     0.0001
    ],
    "versions": []
   },
   {
-   "coin": "LTC",
-   "venue": "OKX",
-   "yearly_last9": 0.1034,
+   "coin": "ENA",
+   "venue": "HL",
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
-    6e-05,
-    9e-05
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   },
   {
-   "coin": "NEAR",
-   "venue": "OKX",
-   "yearly_last9": 0.0996,
+   "coin": "ORDI",
+   "venue": "HL",
+   "yearly_last9": 0.1049,
    "last3_per8h": [
     0.0001,
-    6.7e-05,
-    0.0001
+    0.0001,
+    6.3e-05
    ],
    "versions": []
   }

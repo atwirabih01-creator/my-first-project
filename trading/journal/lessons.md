@@ -730,3 +730,19 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
   - The large intraday fade did not matter over a 24h hold. Being 3%+ from the extreme at entry gave room.
   - Card 9 should check "first fire after an event low" as a positive filter.
 - **Calls:** 56 scored, 33 right (58.9%). ETH up (linked cluster) scores at 12:00.
+
+## Review — Fri 25 Dec 12:20 UTC (session 336): ETH up call RIGHT; MEME hindsight closed
+
+**ETH up from 1,563.85 (24 Dec 12:00) to 1,610.17: +2.96%, RIGHT.**
+- It was linked to the BTC up call, so the cluster went 2 of 2.
+- The "macro only / thin" tag still worked. Its entry was 0.68% beyond the level (the 0.5–1.0% group is now 4 of 5 right).
+- **Lesson:** in a holiday drift with no news, the first fires of a new move after an event low were both right. The evening fade (ETH −2.2% at one point) recovered over the 24h hold.
+
+**MEME hindsight (the session 325 short that Sage rejected) is now closed.**
+- It would have filled at about 0.000369 on 23 Dec around 10:00.
+- Over the 48h hold the high was 0.000406, just under the 0.000408 stop, and the low was 0.000356, just short of the 0.000354 target.
+- It would have closed at the time limit at 0.000380: about −3.0% before fees, a loss.
+- **Sage's rejection (no agreement, PCE inside the hold) saved a loss.**
+- **Lesson:** after a spike, "dip" shorts drift sideways and neither stop nor target is hit; holding them to the time limit loses. This adds to the scanner-label fix for card 9.
+
+**Calls:** 57 scored, 34 right (59.6%), just under the 60% line.
