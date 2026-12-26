@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 49050,
-   "note": "Refilled 25 Dec 12:20: old level 4.3 pct away; 24h low 4.3 pct away, 12h low 49,100 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 48690,
+   "note": "Refilled 26 Dec 08:20: used (between-run fire, margin shadow); 24h low 48,741.45 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1553,
-   "note": "Refilled 26 Dec 00:20: old level 2.1 pct away; 24h low 1,555.47 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1549,
+   "note": "Refilled 26 Dec 08:20: old level wicked through (low 1,552.07, no closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -4782,6 +4782,20 @@
    "level": 4.08e-06,
    "note": "Refilled 25 Dec 12:20: used (margin shadow); 24h high 4.07e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-26 04:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 49050,
+   "note": "Refilled 25 Dec 12:20: old level 4.3 pct away; 24h low 4.3 pct away, 12h low 49,100 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-26 08:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1553,
+   "note": "Refilled 26 Dec 00:20: old level 2.1 pct away; 24h low 1,555.47 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-26 08:20"
   }
  ],
  "shadow": [
@@ -5192,6 +5206,14 @@
    "start_utc": "2026-12-25 12:15",
    "score_utc": "2026-12-26 12:15",
    "note": "Margin shadow: up level fired on 2 closes but live price under 0.5 pct beyond the level (BTC 0.05, ETH 0.34, PEPE 0.25 pct). Also near-extreme (BTC/ETH within 1 pct of 72h high) and a late fire in the move; no-news/holiday"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 49247.44,
+   "start_utc": "2026-12-26 08:15",
+   "score_utc": "2026-12-27 08:15",
+   "note": "Between-run fire treated as margin shadow: BTC down 49,050 confirmed on 2 closes (49,002.79 / 48,976.05, ~05:00-06:00) between runs; by 08:15 live 49,247 was back above the level (not 0.5 pct beyond), so no call"
   }
  ]
 }
