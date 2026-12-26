@@ -746,3 +746,22 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **Lesson:** after a spike, "dip" shorts drift sideways and neither stop nor target is hit; holding them to the time limit loses. This adds to the scanner-label fix for card 9.
 
 **Calls:** 57 scored, 34 right (59.6%), just under the 60% line.
+
+## Review — Sat 26 Dec 12:20 UTC (session 342): three margin shadows scored, all WRONG
+
+| Shadow | Move | Result |
+|---|---|---|
+| BTC up from 50,335.74 | to 49,227.21 (−2.20%) | WRONG |
+| ETH up from 1,612.46 | to 1,573.19 (−2.44%) | WRONG |
+| PEPE up from 4.02e-06 | to 3.89e-06 (−3.23%) | WRONG |
+
+- **Margin shadows are now 0 of 10.** The 0.5% margin rule has blocked 10 losers out of 10. This is strong enough to recommend keeping it as a permanent rule on card 9.
+- **These fires had every warning sign at once:**
+  - less than 0.5% beyond the level;
+  - within 1% of the 72h high;
+  - a late (3rd–4th) fire in the move;
+  - no news, during the holidays.
+- **Contrast:** the first fires of the same move (BTC and ETH up on 24 Dec, 0.68–0.92% beyond and 1.4–3.2% from the 72h high) were both right.
+- **Lesson:** "early in the move, with room to the extreme" wins; "late, at the extreme, barely through the level" loses. Card 9 should turn this into one combined filter.
+
+Calls are unchanged at 57 scored, 34 right (59.6%).
