@@ -1,20 +1,20 @@
 {
- "scanned_utc": "2026-12-26 12:11:00+00:00",
+ "scanned_utc": "2026-12-26 16:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
  "candidates": [
   {
-   "scanned_utc": "2026-12-26 12:11:00+00:00",
-   "bar_utc": "2026-12-26 08:00:00+00:00",
+   "scanned_utc": "2026-12-26 16:11:00+00:00",
+   "bar_utc": "2026-12-26 12:00:00+00:00",
    "symbol": "NEARUSDT",
    "meme": false,
    "side": "short",
    "situation": "hold",
-   "price": 2.23,
-   "atr4h_pct": 2.73,
-   "rsi4h": 49.1,
-   "buy_share_24h": 0.468,
-   "vol24h_musd": 18.9,
+   "price": 2.218,
+   "atr4h_pct": 2.65,
+   "rsi4h": 47.5,
+   "buy_share_24h": 0.464,
+   "vol24h_musd": 17.3,
    "versions_allowed": "D08"
   }
  ]
