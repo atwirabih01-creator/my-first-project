@@ -144,3 +144,14 @@
 - **Still open:**
   - The D08 peer-count mismatch.
   - The December jobs report date (Atlas, before 1 Jan).
+
+## 27 Dec 2026 — Sage's card 9 (journal/2026-12-27-week.md)
+- **Week:** no trades (account $493.77); 6 calls scored, 4 right; all calls 57 scored, 34 right (59.6%).
+- **Changed (trial, from 27 Dec 16:10 run):** desk-training SKILL.md, refill rule. Levels are refilled only when (a) used, (b) wicked through, or (c) more than 4% from price; a refill may not move a level farther from price unless it was used or wicked through; each refill names its reason. Check on card 10 (3 Jan), with a drop condition in SKILL.md.
+- **Kept:**
+  - Margin rule: shadows 0/11 against calls 34/57; now standing.
+  - Event skip: 3/3 PCE shadows saved.
+  - One call per coin: the opposite PEPE shadow lost.
+  - Near-extreme trial: kept with no data until 3 Jan. The two near-extreme fires on 25 Dec were caught first by the margin rule.
+- **To do (leader, carried from card 8):** spike-fade setup and check_setup peer-set fix; D08 peer-count mismatch.
+- **Done:** December jobs report date confirmed as 8 Jan 13:30 UTC (BLS).

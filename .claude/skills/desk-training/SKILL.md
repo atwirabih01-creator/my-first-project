@@ -65,6 +65,7 @@ Run it even when the scanner has no candidate. This is the practice that builds 
   - Test from 6 Dec (Sage's card of 6 Dec): keep the rule unless, after 6 or more margin shadows, the
     shadows are right as often as or more often than the calls that passed over the same weeks.
     Checked 13 Dec: shadows 0 of 4, calls 9 of 15; kept. Check again Sun 20 Dec.
+    Checked 27 Dec (card 9): shadows 0 of 11, calls 34 of 57; kept. The rule is now standing.
   - Tag every call and shadow "news-backed" (a sourced, dated story for the move) or "no-news"
     (count only, from 6 Dec). If no-news calls are under 40% after 10 more, Sage proposes a rule on the
     next card.
@@ -95,6 +96,14 @@ Run it even when the scanner has no candidate. This is the practice that builds 
   than 4% from price, use the last 6h range instead (from 23 Nov, Sage's card of 22 Nov); mark these
   levels "6h" in the note. Refill even while a call on that coin is open; a trigger that fires then is a
   shadow under the one-call-per-coin rule.
+  - **Refill stability (card 9, 27 Dec; trial):** a trigger level is refilled only when (a) it was used,
+    (b) price wicked through it without a fire, or (c) it sits more than 4% from price. A level 2-4% from
+    price is kept. A refill uses the same edge order as now (24h, then 12h, then 6h), but the new level may
+    never sit farther from price than the level it replaces, unless that level was used or wicked through.
+    Every refill line in the study file names its reason: (a), (b) or (c). Check on card 10 (Sun 3 Jan):
+    count back-and-forth moves (a level going back to a value it held in the past 24h) and levels kept
+    "by judgement"; target zero of each. Drop if any back-and-forth or judgement override still happens,
+    or if a BTC or ETH direction has no live trigger within 4% of price at 2 or more sessions.
   - Check on Sun 22 Nov (done, not met: up levels sat 4-10% away for 5 sessions after the 20 Nov flush).
   - Check on Sun 29 Nov (done, not met but improved: 3 sessions, 2 fixed by the next run, 1 missed
     refill; 6h levels 1 call, right). The 6h fallback is kept; the same check runs again on Sun 6 Dec:
