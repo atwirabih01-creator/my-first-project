@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.86e-06,
-   "note": "Refilled 25 Dec 12:20: old level 4.7 pct away; 24h low 4.5 pct away, 12h low 3.87e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.81e-06,
+   "note": "Refilled 27 Dec 00:20: used (margin shadow); 24h low 3.82e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -4817,6 +4817,13 @@
    "level": 50490,
    "note": "Refilled 26 Dec 12:20: old level 3.0 pct away; 24h high 50,435.00 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-26 16:20"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.86e-06,
+   "note": "Refilled 25 Dec 12:20: old level 4.7 pct away; 24h low 4.5 pct away, 12h low 3.87e-06 within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-27 00:20"
   }
  ],
  "shadow": [
@@ -5244,6 +5251,14 @@
    "start_utc": "2026-12-26 08:15",
    "score_utc": "2026-12-27 08:15",
    "note": "Between-run fire treated as margin shadow: BTC down 49,050 confirmed on 2 closes (49,002.79 / 48,976.05, ~05:00-06:00) between runs; by 08:15 live 49,247 was back above the level (not 0.5 pct beyond), so no call"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.86e-06,
+   "start_utc": "2026-12-27 00:15",
+   "score_utc": "2026-12-28 00:15",
+   "note": "Margin shadow: PEPE down 3.86e-06 fired on 2 closes (3.84e-06 / 3.85e-06) but live 3.86e-06 is at the level (0 pct beyond, under 0.5 pct). PEPE coarse price step; no-news weekend"
   }
  ]
 }
