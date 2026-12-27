@@ -1,34 +1,20 @@
 {
- "scanned_utc": "2026-12-27 16:11:00+00:00",
+ "scanned_utc": "2026-12-27 20:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
  "candidates": [
   {
-   "scanned_utc": "2026-12-27 16:11:00+00:00",
-   "bar_utc": "2026-12-27 12:00:00+00:00",
+   "scanned_utc": "2026-12-27 20:11:00+00:00",
+   "bar_utc": "2026-12-27 16:00:00+00:00",
    "symbol": "ADAUSDT",
    "meme": false,
    "side": "short",
    "situation": "hold",
    "price": 0.1266,
-   "atr4h_pct": 2.13,
+   "atr4h_pct": 2.09,
    "rsi4h": 44.5,
-   "buy_share_24h": 0.512,
-   "vol24h_musd": 6.5,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-27 16:11:00+00:00",
-   "bar_utc": "2026-12-27 12:00:00+00:00",
-   "symbol": "NEARUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 2.193,
-   "atr4h_pct": 2.39,
-   "rsi4h": 43.2,
-   "buy_share_24h": 0.476,
-   "vol24h_musd": 17.0,
+   "buy_share_24h": 0.483,
+   "vol24h_musd": 7.9,
    "versions_allowed": "D08"
   }
  ]
