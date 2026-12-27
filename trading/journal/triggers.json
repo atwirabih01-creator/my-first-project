@@ -5257,7 +5257,10 @@
    "start": 49247.44,
    "start_utc": "2026-12-26 08:15",
    "score_utc": "2026-12-27 08:15",
-   "note": "Between-run fire treated as margin shadow: BTC down 49,050 confirmed on 2 closes (49,002.79 / 48,976.05, ~05:00-06:00) between runs; by 08:15 live 49,247 was back above the level (not 0.5 pct beyond), so no call"
+   "note": "Between-run fire treated as margin shadow: BTC down 49,050 confirmed on 2 closes (49,002.79 / 48,976.05, ~05:00-06:00) between runs; by 08:15 live 49,247 was back above the level (not 0.5 pct beyond), so no call",
+   "end": 49661.54,
+   "result_pct": -0.84,
+   "right": false
   },
   {
    "symbol": "PEPEUSDT",

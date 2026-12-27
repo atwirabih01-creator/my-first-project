@@ -765,3 +765,11 @@ The "run-up into an event, then fade" pattern has now been seen twice, both time
 - **Lesson:** "early in the move, with room to the extreme" wins; "late, at the extreme, barely through the level" loses. Card 9 should turn this into one combined filter.
 
 Calls are unchanged at 57 scored, 34 right (59.6%).
+
+## Review — Sun 27 Dec 08:20 UTC (session 347): BTC down margin shadow WRONG
+
+**BTC down from 49,247.44 (26 Dec 08:15) to 49,661.54: −0.84% for the down direction, WRONG.**
+
+- This was the between-run fire that confirmed at about 05:00–06:00 on 26 Dec. By run time price was already back above the level, so it was blocked as a margin shadow.
+- **Margin shadows are now 0 of 11.**
+- **Lesson:** when a level confirms between runs and price is back through it by the next run, there was no real follow-through. Skipping it was correct. For card 9: keep treating between-run fires with the same margin test at run time; no extra machinery is needed.
