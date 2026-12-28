@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.69e-06,
-   "note": "Refilled 28 Dec 04:20, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a 2-close fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.66e-06,
+   "note": "Refilled 28 Dec 16:15, reason (b): wicked through 3.69e-06 (low 3.67e-06, close 3.70e-06) without a fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -4873,6 +4873,13 @@
    "level": 1549,
    "note": "Refilled 26 Dec 08:20: old level wicked through (low 1,552.07, no closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-28 12:20"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.69e-06,
+   "note": "Refilled 28 Dec 04:20, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a 2-close fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-28 16:15"
   }
  ],
  "shadow": [
