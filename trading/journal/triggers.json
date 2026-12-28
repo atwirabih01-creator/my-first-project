@@ -5282,7 +5282,10 @@
    "start": 3.86e-06,
    "start_utc": "2026-12-27 00:15",
    "score_utc": "2026-12-28 00:15",
-   "note": "Margin shadow: PEPE down 3.86e-06 fired on 2 closes (3.84e-06 / 3.85e-06) but live 3.86e-06 is at the level (0 pct beyond, under 0.5 pct). PEPE coarse price step; no-news weekend"
+   "note": "Margin shadow: PEPE down 3.86e-06 fired on 2 closes (3.84e-06 / 3.85e-06) but live 3.86e-06 is at the level (0 pct beyond, under 0.5 pct). PEPE coarse price step; no-news weekend",
+   "end": 3.76e-06,
+   "result_pct": 2.59,
+   "right": true
   }
  ]
 }

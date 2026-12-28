@@ -773,3 +773,11 @@ Calls are unchanged at 57 scored, 34 right (59.6%).
 - This was the between-run fire that confirmed at about 05:00–06:00 on 26 Dec. By run time price was already back above the level, so it was blocked as a margin shadow.
 - **Margin shadows are now 0 of 11.**
 - **Lesson:** when a level confirms between runs and price is back through it by the next run, there was no real follow-through. Skipping it was correct. For card 9: keep treating between-run fires with the same margin test at run time; no extra machinery is needed.
+
+## Review — Mon 28 Dec 00:20 UTC (session 351): PEPE down margin shadow RIGHT
+
+**PEPE down from 3.86e-06 (27 Dec 00:15) to 3.76e-06: +2.59% for the down direction, RIGHT.** This is the first margin shadow to win: **margin shadows are now 1 of 12**, against 34 of 57 for calls. The margin rule stays.
+
+- **Why it won:** a sector slide in meme coins (PEPE the weakest), with room to the 72h low (3.72) and no news. PEPE's coarse price step (1 tick is about 0.26%) meant "under 0.5% beyond" was only 1 tick through the level.
+- **Lesson (proposal for card 10):** on coins with coarse price steps, the 0.5% margin is about 2 ticks. Count margin shadows separately on coarse-step coins (PEPE) versus fine-step coins (BTC, ETH). If coarse-step shadows keep winning, Sage can consider a tick-based margin for PEPE. One case is not proof.
+- **Same move, recorded as a call:** the PEPE down call recorded at 04:00 from 3.77e-06 is now roughly flat. It scores at 04:00.
