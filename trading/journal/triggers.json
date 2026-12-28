@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 48250,
-   "note": "Refilled 28 Dec 04:20, reason (a): used (near-extreme shadow); price at a new low, so just beyond the current bar low 48,345.67 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 47600,
+   "note": "Refilled 28 Dec 12:20, reason (a): used (margin shadow); just beyond 24h low 47,676.34 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1549,
-   "note": "Refilled 26 Dec 08:20: old level wicked through (low 1,552.07, no closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1519,
+   "note": "Refilled 28 Dec 12:20, reason (a): used (near-extreme shadow); just beyond 24h low 1,521.8 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -4859,6 +4859,20 @@
    "level": 48640,
    "note": "Refilled 26 Dec 12:20: old level wicked through (low 48,688.00, no closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-28 04:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 48250,
+   "note": "Refilled 28 Dec 04:20, reason (a): used (near-extreme shadow); price at a new low, so just beyond the current bar low 48,345.67 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-28 12:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1549,
+   "note": "Refilled 26 Dec 08:20: old level wicked through (low 1,552.07, no closes below); 24h low within 4 pct, just beyond it (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-28 12:20"
   }
  ],
  "shadow": [
@@ -5308,6 +5322,22 @@
    "start_utc": "2026-12-28 04:15",
    "score_utc": "2026-12-29 04:15",
    "note": "Near-extreme shadow (card 8 trial): BTC down 48,640 fired on 2 closes (48,519.63 / 48,596.84); live 48,395.82 is 0.50 pct beyond (margin just ok) but AT a new 72h low (prior 48,433.73) and Atlas tag no-news -> near-extreme shadow, not a call. 4 Dec low ~48,394 (one source) right here; ~-4 pct in 8h; US trade balance 13:30 UTC (minor). First near-extreme shadow of the trial."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 48203.16,
+   "start_utc": "2026-12-28 12:15",
+   "score_utc": "2026-12-29 12:15",
+   "note": "Margin shadow (between-run fire): BTC down 48,250 fired on 08:00/09:00 closes (48,008.42 / 48,222.83); live 48,203.16 only 0.10 pct beyond -> margin shadow. Also near-extreme (0.55 pct above 72h low 47,676) and no-news."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "start": 1533.37,
+   "start_utc": "2026-12-28 12:15",
+   "score_utc": "2026-12-29 12:15",
+   "note": "Near-extreme shadow (card 8 trial; Sage): ETH down 1,549 fired between runs (1,531.21 / 1,534.16); live 1,533.37 is 1.01 pct beyond (margin ok) but 0.76 pct above 72h low 1,521.8; Atlas tag macro only but undated/unverified (Cuba strike reports, firm dollar) -> counted as no-news per card 7. ETH -5.3 pct in 16h. Second near-extreme shadow of the trial."
   }
  ]
 }
