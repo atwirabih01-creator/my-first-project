@@ -781,3 +781,11 @@ Calls are unchanged at 57 scored, 34 right (59.6%).
 - **Why it won:** a sector slide in meme coins (PEPE the weakest), with room to the 72h low (3.72) and no news. PEPE's coarse price step (1 tick is about 0.26%) meant "under 0.5% beyond" was only 1 tick through the level.
 - **Lesson (proposal for card 10):** on coins with coarse price steps, the 0.5% margin is about 2 ticks. Count margin shadows separately on coarse-step coins (PEPE) versus fine-step coins (BTC, ETH). If coarse-step shadows keep winning, Sage can consider a tick-based margin for PEPE. One case is not proof.
 - **Same move, recorded as a call:** the PEPE down call recorded at 04:00 from 3.77e-06 is now roughly flat. It scores at 04:00.
+
+## Review — Mon 28 Dec 04:20 UTC (session 352): PEPE down call RIGHT
+
+**PEPE down from 3.77e-06 (27 Dec 04:00) to 3.73e-06: −1.06% (a fall), RIGHT.** Calls are now **35 of 58 (60.3%)**, back above the 60% line. Two more scored calls are needed to reach the 60-call count.
+
+- **What happened:** price bounced to 3.84e-06 (−1.9% against the call) on 27 Dec, then the meme-coin slide resumed together with BTC's drop overnight.
+- **Sage's caveat** (no news, 2nd fire, near the 72h low) did not cost us this time. The call won because the sector slide was real (Atlas's LunarCrush sector data). The same slide also made the 00:15 margin shadow right.
+- **Lesson:** a no-news fire is not automatically weak when Atlas shows the whole sector moving the same way. For card 10, tag no-news calls as "sector-confirmed" or "lone", and count each separately.
