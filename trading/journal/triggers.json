@@ -25,8 +25,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1620,
-   "note": "Refilled 27 Dec 20:15, reason (b): wicked through 1,608 (high 1,617.99, one close above) without a 2-close fire; just beyond 24h high 1,617.99 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1566,
+   "note": "Refilled 28 Dec 16:20, reason (c): 1,620 sat 5.2 pct from price; 24h high 1,617.99 also >4 pct, so just beyond 12h high 1,564.82 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -4880,6 +4880,13 @@
    "level": 3.69e-06,
    "note": "Refilled 28 Dec 04:20, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a 2-close fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-28 16:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1620,
+   "note": "Refilled 27 Dec 20:15, reason (b): wicked through 1,608 (high 1,617.99, one close above) without a 2-close fire; just beyond 24h high 1,617.99 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-28 16:20"
   }
  ],
  "shadow": [
