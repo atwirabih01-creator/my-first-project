@@ -797,3 +797,16 @@ Calls are unchanged at 57 scored, 34 right (59.6%).
 - **The trial so far:** 1 shadow scored, 1 saved. The other near-extreme shadow (ETH down, 28 Dec 12:15) scores at 12:15 today and is now well against the down direction.
 - **What happened:** price fell to a new 72h low with no news, right on an older low (the 4 Dec low of about 48,394, one source). It then bounced 3.5%. This is the same pattern as the margin-shadow losers: late fires at the extreme fade.
 - **Lesson:** a fire at the extreme with no news has now lost twice, once caught by the margin rule and once by the near-extreme skip. Evidence for card 10: keep the near-extreme skip. The 3 Jan test needs the shadows to go 50% or worse, and so far they are 0 of 1.
+
+## Review — Tue 29 Dec 12:20 UTC (session 360): two more shadows WRONG (skips right)
+
+Both down shadows from 28 Dec 12:15 scored wrong:
+
+| Shadow | Start | End | Result |
+|---|---|---|---|
+| BTC margin | 48,203.16 | 48,324.97 | −0.25%, WRONG |
+| ETH near-extreme | 1,533.37 | 1,548.61 | −0.99%, WRONG |
+
+- **Margin shadows are now 1 of 13.** **Near-extreme shadows are now 0 of 2**, so both skips were right.
+- **What happened:** both were between-run fires at the 72h low after a 5% slide. The bounce came first, then price drifted back down, but not far enough.
+- **Lesson:** for card 10, the near-extreme trial meets its keep test (shadows at 50% or worse; so far 0 of 2). Recommend making it standing if the 3 Jan count holds.

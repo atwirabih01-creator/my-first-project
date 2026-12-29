@@ -5360,7 +5360,10 @@
    "start": 48203.16,
    "start_utc": "2026-12-28 12:15",
    "score_utc": "2026-12-29 12:15",
-   "note": "Margin shadow (between-run fire): BTC down 48,250 fired on 08:00/09:00 closes (48,008.42 / 48,222.83); live 48,203.16 only 0.10 pct beyond -> margin shadow. Also near-extreme (0.55 pct above 72h low 47,676) and no-news."
+   "note": "Margin shadow (between-run fire): BTC down 48,250 fired on 08:00/09:00 closes (48,008.42 / 48,222.83); live 48,203.16 only 0.10 pct beyond -> margin shadow. Also near-extreme (0.55 pct above 72h low 47,676) and no-news.",
+   "end": 48324.97,
+   "result_pct": -0.25,
+   "right": false
   },
   {
    "symbol": "ETHUSDT",
@@ -5368,7 +5371,10 @@
    "start": 1533.37,
    "start_utc": "2026-12-28 12:15",
    "score_utc": "2026-12-29 12:15",
-   "note": "Near-extreme shadow (card 8 trial; Sage): ETH down 1,549 fired between runs (1,531.21 / 1,534.16); live 1,533.37 is 1.01 pct beyond (margin ok) but 0.76 pct above 72h low 1,521.8; Atlas tag macro only but undated/unverified (Cuba strike reports, firm dollar) -> counted as no-news per card 7. ETH -5.3 pct in 16h. Second near-extreme shadow of the trial."
+   "note": "Near-extreme shadow (card 8 trial; Sage): ETH down 1,549 fired between runs (1,531.21 / 1,534.16); live 1,533.37 is 1.01 pct beyond (margin ok) but 0.76 pct above 72h low 1,521.8; Atlas tag macro only but undated/unverified (Cuba strike reports, firm dollar) -> counted as no-news per card 7. ETH -5.3 pct in 16h. Second near-extreme shadow of the trial.",
+   "end": 1548.61,
+   "result_pct": -0.99,
+   "right": false
   },
   {
    "symbol": "ETHUSDT",
