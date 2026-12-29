@@ -789,3 +789,11 @@ Calls are unchanged at 57 scored, 34 right (59.6%).
 - **What happened:** price bounced to 3.84e-06 (−1.9% against the call) on 27 Dec, then the meme-coin slide resumed together with BTC's drop overnight.
 - **Sage's caveat** (no news, 2nd fire, near the 72h low) did not cost us this time. The call won because the sector slide was real (Atlas's LunarCrush sector data). The same slide also made the 00:15 margin shadow right.
 - **Lesson:** a no-news fire is not automatically weak when Atlas shows the whole sector moving the same way. For card 10, tag no-news calls as "sector-confirmed" or "lone", and count each separately.
+
+## Review — Tue 29 Dec 04:25 UTC (session 358): first near-extreme shadow WRONG
+
+**BTC down from 48,395.82 (28 Dec 04:15) to 49,279.98: −1.83% for the down direction, WRONG.** So the near-extreme skip was right to block it.
+
+- **The trial so far:** 1 shadow scored, 1 saved. The other near-extreme shadow (ETH down, 28 Dec 12:15) scores at 12:15 today and is now well against the down direction.
+- **What happened:** price fell to a new 72h low with no news, right on an older low (the 4 Dec low of about 48,394, one source). It then bounced 3.5%. This is the same pattern as the margin-shadow losers: late fires at the extreme fade.
+- **Lesson:** a fire at the extreme with no news has now lost twice, once caught by the margin rule and once by the near-extreme skip. Evidence for card 10: keep the near-extreme skip. The 3 Jan test needs the shadows to go 50% or worse, and so far they are 0 of 1.
