@@ -1,5 +1,5 @@
 {
- "scanned_utc": "2026-12-28 20:12:00+00:00",
+ "scanned_utc": "2026-12-29 00:12:00+00:00",
  "candidates": [],
  "hottest": [
   {
@@ -14,42 +14,9 @@
    "versions": []
   },
   {
-   "coin": "ENA",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "ORDI",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
-   "coin": "PEOPLE",
-   "venue": "HL",
-   "yearly_last9": 0.1049,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
-  {
    "coin": "WIF",
    "venue": "OKX",
-   "yearly_last9": 0.1021,
+   "yearly_last9": 0.1095,
    "last3_per8h": [
     0.0001,
     0.0001,
@@ -58,35 +25,68 @@
    "versions": []
   },
   {
-   "coin": "NEAR",
+   "coin": "ENA",
    "venue": "HL",
-   "yearly_last9": 0.1,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "ORDI",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PEOPLE",
+   "venue": "HL",
+   "yearly_last9": 0.0989,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "NEAR",
+   "venue": "HL",
+   "yearly_last9": 0.0939,
+   "last3_per8h": [
     5.9e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "LINK",
    "venue": "HL",
-   "yearly_last9": 0.0995,
+   "yearly_last9": 0.0935,
    "last3_per8h": [
-    8.7e-05,
     6.9e-05,
-    6.3e-05
+    0.0001,
+    1.3e-05
    ],
    "versions": []
   },
   {
-   "coin": "SHIB",
+   "coin": "BTC",
    "venue": "HL",
-   "yearly_last9": 0.0928,
+   "yearly_last9": 0.0926,
    "last3_per8h": [
-    5.7e-05,
-    0.0001,
-    6.3e-05
+    7.9e-05,
+    9.8e-05,
+    1.3e-05
    ],
    "versions": []
   }
