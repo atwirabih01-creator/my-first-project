@@ -810,3 +810,12 @@ Both down shadows from 28 Dec 12:15 scored wrong:
 - **Margin shadows are now 1 of 13.** **Near-extreme shadows are now 0 of 2**, so both skips were right.
 - **What happened:** both were between-run fires at the 72h low after a 5% slide. The bounce came first, then price drifted back down, but not far enough.
 - **Lesson:** for card 10, the near-extreme trial meets its keep test (shadows at 50% or worse; so far 0 of 2). Recommend making it standing if the 3 Jan count holds.
+
+## Review — Wed 30 Dec 04:25 UTC (session 364): the Sage-veto ETH up shadow WRONG (veto right)
+
+**ETH up from 1,581.8 (29 Dec 04:20) to 1,544.7: −2.35%, WRONG.** Sage's veto was right.
+
+- **What it tested:** the chart shape (first up fire after the low, 2.3% below the 72h high, margin 1.01%) against the news (macro only, thin). The news lesson won.
+- **The card 6 lesson holds:** no-news and macro-only UP calls have now gone 1 of 10.
+- **Pattern from this week's slide:** every fire without coin or market news, up or down, has faded within 24h. That covers margin shadows (1 of 13), near-extreme shadows (0 of 2) and this veto. The only calls that won this week had a real story behind them (the BTC/ETH up calls on 24 Dec, after the PCE data) or a confirmed slide across the whole sector (PEPE down, 27 Dec).
+- **Proposal for card 10:** count the "no-news up" filter as proven. For a trigger UP call, require a coin/market news tag; a macro-only tag counts only if it is sourced and dated and points up.

@@ -5382,7 +5382,10 @@
    "start": 1581.8,
    "start_utc": "2026-12-29 04:20",
    "score_utc": "2026-12-30 04:20",
-   "note": "Sage-veto shadow: ETH up 1,566 fired between runs (01:00/02:00 closes 1,574.69 / 1,569.31); live 1,581.8 is 1.01 pct beyond; 2.3 pct below 72h high; first up fire after 28 Dec low (chart shape like 24 Dec winners). Atlas tag macro only, thin (Asian stocks up shrugging off Cuba strikes, 29 Dec). Sage: no call - card 6 no-news/macro up calls 1/9. Tests chart-shape vs news lesson. FOMC minutes 30 Dec 19:00 UTC outside window."
+   "note": "Sage-veto shadow: ETH up 1,566 fired between runs (01:00/02:00 closes 1,574.69 / 1,569.31); live 1,581.8 is 1.01 pct beyond; 2.3 pct below 72h high; first up fire after 28 Dec low (chart shape like 24 Dec winners). Atlas tag macro only, thin (Asian stocks up shrugging off Cuba strikes, 29 Dec). Sage: no call - card 6 no-news/macro up calls 1/9. Tests chart-shape vs news lesson. FOMC minutes 30 Dec 19:00 UTC outside window.",
+   "end": 1544.7,
+   "result_pct": -2.35,
+   "right": false
   }
  ]
 }
