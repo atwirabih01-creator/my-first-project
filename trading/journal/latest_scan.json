@@ -1,48 +1,20 @@
 {
- "scanned_utc": "2026-12-29 20:11:00+00:00",
+ "scanned_utc": "2026-12-30 00:11:00+00:00",
  "coins_checked": 40,
  "market_tide": "down",
  "candidates": [
   {
-   "scanned_utc": "2026-12-29 20:11:00+00:00",
-   "bar_utc": "2026-12-29 16:00:00+00:00",
+   "scanned_utc": "2026-12-30 00:11:00+00:00",
+   "bar_utc": "2026-12-29 20:00:00+00:00",
    "symbol": "PEPEUSDT",
    "meme": true,
    "side": "short",
    "situation": "hold",
-   "price": 3.72e-06,
-   "atr4h_pct": 2.11,
-   "rsi4h": 41.1,
-   "buy_share_24h": 0.491,
-   "vol24h_musd": 8.6,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-29 20:11:00+00:00",
-   "bar_utc": "2026-12-29 16:00:00+00:00",
-   "symbol": "PENGUUSDT",
-   "meme": true,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.003229,
-   "atr4h_pct": 3.39,
-   "rsi4h": 48.3,
+   "price": 3.77e-06,
+   "atr4h_pct": 2.05,
+   "rsi4h": 47.3,
    "buy_share_24h": 0.505,
-   "vol24h_musd": 5.1,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-29 20:11:00+00:00",
-   "bar_utc": "2026-12-29 16:00:00+00:00",
-   "symbol": "SUIUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.5465,
-   "atr4h_pct": 2.11,
-   "rsi4h": 38.6,
-   "buy_share_24h": 0.535,
-   "vol24h_musd": 13.3,
+   "vol24h_musd": 8.8,
    "versions_allowed": "D08"
   }
  ]
