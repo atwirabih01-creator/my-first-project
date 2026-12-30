@@ -25,8 +25,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1593,
-   "note": "Refilled 30 Dec 12:15, reason (b): wicked through 1,590 (high 1,590.61) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1601,
+   "note": "Refilled 30 Dec 20:15, reason (b): wicked through 1,593 (high 1,598.48) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.88e-06,
-   "note": "Refilled 30 Dec 12:15, reason (b): wicked through 3.86e-06 (high 3.87e-06) without a fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.94e-06,
+   "note": "Refilled 30 Dec 20:15, reason (b): wicked through 3.88e-06 (high 3.92e-06) without a fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -4915,6 +4915,20 @@
    "level": 3.86e-06,
    "note": "Refilled 28 Dec 20:15, reason (c): 3.99e-06 sat 7.3 pct from price; just beyond 24h high 3.85e-06 (3.5 pct away) (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-30 12:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1593,
+   "note": "Refilled 30 Dec 12:15, reason (b): wicked through 1,590 (high 1,590.61) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-30 20:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.88e-06,
+   "note": "Refilled 30 Dec 12:15, reason (b): wicked through 3.86e-06 (high 3.87e-06) without a fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-30 20:15"
   }
  ],
  "shadow": [
