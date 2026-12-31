@@ -5508,6 +5508,14 @@
    "start_utc": "2026-12-31 04:30",
    "score_utc": "2027-01-01 04:30",
    "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook down (volume below avg, social -56 pct wk; spillover only); no unanimous call. Fired between runs at 00:00 close (3.98e-06 / 4.05e-06); margin 1.52 pct; 2.7 pct below 72h high 4.10e-06. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.77e-06,
+   "start_utc": "2026-12-31 16:45",
+   "score_utc": "2027-01-01 16:45",
+   "note": "Atlas/Hawk-unclear shadow: PEPE down 3.83e-06 fired (1h closes 3.82/3.78 at 14:00/15:00); margin ~1.6 pct; 2.7 pct above 72h low 3.67 (not near-extreme). Atlas tag macro only (S&P 4th down day, CNBC 31 Dec), sector NOT confirming (unusual volume in FARTCOIN/PENGU not PEPE); bias unclear-lean-down. Hawk unclear: back at top of 3.69-3.75 floor, only 2.7 pct to 3.67; DOWN only on 4h close <3.72. No unanimous call. Tests 'lone macro-only down' vs sector-confirmed tag idea."
   }
  ]
 }

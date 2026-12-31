@@ -1,18 +1,7 @@
 {
- "scanned_utc": "2026-12-31 12:12:00+00:00",
+ "scanned_utc": "2026-12-31 16:12:00+00:00",
  "candidates": [],
  "hottest": [
-  {
-   "coin": "NEAR",
-   "venue": "HL",
-   "yearly_last9": 0.1144,
-   "last3_per8h": [
-    0.0001,
-    0.0001,
-    6.3e-05
-   ],
-   "versions": []
-  },
   {
    "coin": "FLOKI",
    "venue": "OKX",
@@ -58,35 +47,46 @@
    "versions": []
   },
   {
-   "coin": "LINK",
+   "coin": "NEAR",
    "venue": "HL",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.1083,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
+   ],
+   "versions": []
+  },
+  {
+   "coin": "PENGU",
+   "venue": "OKX",
+   "yearly_last9": 0.0998,
+   "last3_per8h": [
+    0.0001,
+    0.0001,
+    2e-05
    ],
    "versions": []
   },
   {
    "coin": "LTC",
    "venue": "HL",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   },
   {
    "coin": "ORDI",
    "venue": "HL",
-   "yearly_last9": 0.1049,
+   "yearly_last9": 0.0989,
    "last3_per8h": [
     0.0001,
     0.0001,
-    6.3e-05
+    1.3e-05
    ],
    "versions": []
   }
