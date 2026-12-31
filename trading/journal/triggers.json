@@ -7,38 +7,38 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.66e-06,
-   "note": "Refilled 28 Dec 16:15, reason (b): wicked through 3.69e-06 (low 3.67e-06, close 3.70e-06) without a fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.83e-06,
+   "note": "Refilled 31 Dec 04:30, reason (c) >4 pct away; 6h low 3.84e-06; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 50430,
-   "note": "Refilled 27 Dec 20:15, reason (b): wicked through 50,350 (high 50,419) without a 2-close fire; just beyond 24h high 50,419 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 51750,
+   "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 47600,
-   "note": "Refilled 28 Dec 12:20, reason (a): used (margin shadow); just beyond 24h low 47,676.34 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 48780,
+   "note": "Refilled 31 Dec 04:30, reason (c) >4 pct away; nearest edge (6h low 48,805) still 4.8 pct away; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1607,
-   "note": "Refilled 31 Dec 00:15, reason (b): wicked through 1,601 (high 1,603.3) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1663,
+   "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1519,
-   "note": "Refilled 28 Dec 12:20, reason (a): used (near-extreme shadow); just beyond 24h low 1,521.8 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1565,
+   "note": "Refilled 31 Dec 04:30, reason (c) >4 pct away; nearest edge (6h low 1,566.9) 4.9 pct away; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.94e-06,
-   "note": "Refilled 30 Dec 20:15, reason (b): wicked through 3.88e-06 (high 3.92e-06) without a fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)"
+   "level": 4.12e-06,
+   "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -4936,6 +4936,48 @@
    "level": 1601,
    "note": "Refilled 30 Dec 20:15, reason (b): wicked through 1,593 (high 1,598.48) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2026-12-31 00:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.66e-06,
+   "note": "Refilled 28 Dec 16:15, reason (b): wicked through 3.69e-06 (low 3.67e-06, close 3.70e-06) without a fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 50430,
+   "note": "Refilled 27 Dec 20:15, reason (b): wicked through 50,350 (high 50,419) without a 2-close fire; just beyond 24h high 50,419 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 47600,
+   "note": "Refilled 28 Dec 12:20, reason (a): used (margin shadow); just beyond 24h low 47,676.34 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1607,
+   "note": "Refilled 31 Dec 00:15, reason (b): wicked through 1,601 (high 1,603.3) without a 2-close fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1519,
+   "note": "Refilled 28 Dec 12:20, reason (a): used (near-extreme shadow); just beyond 24h low 1,521.8 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.94e-06,
+   "note": "Refilled 30 Dec 20:15, reason (b): wicked through 3.88e-06 (high 3.92e-06) without a fire; just beyond 24h high (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2026-12-31 04:30"
   }
  ],
  "shadow": [
@@ -5421,6 +5463,30 @@
    "end": 1544.7,
    "result_pct": -2.35,
    "right": false
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "start": 51220.92,
+   "start_utc": "2026-12-31 04:30",
+   "score_utc": "2027-01-01 04:30",
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (Fed/stocks headwind, thin holiday); no unanimous call. Fired between runs at 01:00 close (51,037.86 / 50,855.01); margin 1.57 pct; 0.8 pct below 72h high 51,691. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "start": 1646.87,
+   "start_utc": "2026-12-31 04:30",
+   "score_utc": "2027-01-01 04:30",
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (weaker than BTC, spillover); no unanimous call. Fired between runs at 01:00 close (1,636.48 / 1,641.48); margin 2.48 pct; 0.7 pct below 72h high 1,659.9. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "start": 4e-06,
+   "start_utc": "2026-12-31 04:30",
+   "score_utc": "2027-01-01 04:30",
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook down (volume below avg, social -56 pct wk; spillover only); no unanimous call. Fired between runs at 00:00 close (3.98e-06 / 4.05e-06); margin 1.52 pct; 2.7 pct below 72h high 4.10e-06. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
   }
  ]
 }

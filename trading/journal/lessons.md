@@ -819,3 +819,10 @@ Both down shadows from 28 Dec 12:15 scored wrong:
 - **The card 6 lesson holds:** no-news and macro-only UP calls have now gone 1 of 10.
 - **Pattern from this week's slide:** every fire without coin or market news, up or down, has faded within 24h. That covers margin shadows (1 of 13), near-extreme shadows (0 of 2) and this veto. The only calls that won this week had a real story behind them (the BTC/ETH up calls on 24 Dec, after the PCE data) or a confirmed slide across the whole sector (PEPE down, 27 Dec).
 - **Proposal for card 10:** count the "no-news up" filter as proven. For a trigger UP call, require a coin/market news tag; a macro-only tag counts only if it is sourced and dated and points up.
+
+## Review — Thu 31 Dec 04:30 UTC (session 370): PEPE D08 short hindsight STOPPED (rejection right)
+
+- **Sage's rejection on 29 Dec 12:10:** the short would have filled at about 3.77e-06 with stop 4.00e-06. A sudden rally on 30–31 Dec (the quantum-upgrade deal plus a short squeeze) took PEPE to 4.10e-06, so the stop would have been hit. The target of 3.66 was never reached (the low was 3.72).
+- **Lesson confirmed:** do not short a meme coin near its floor with thin research and an event in the hold. "Hold" shorts in a down-tide can be wiped out by one market-wide squeeze. The 4.00 stop was a real "idea wrong" level, and it was hit, not skimmed.
+- **This week:** 3 of 3 rejected trades would have lost (ARB, PENGU, PEPE).
+- **Proposal for card 10:** after a hawkish macro event, be wary of "hold" shorts, because crowded shorts get squeezed.

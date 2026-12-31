@@ -1,63 +1,6 @@
 {
- "scanned_utc": "2026-12-31 00:11:00+00:00",
+ "scanned_utc": "2026-12-31 04:11:00+00:00",
  "coins_checked": 40,
- "market_tide": "down",
- "candidates": [
-  {
-   "scanned_utc": "2026-12-31 00:11:00+00:00",
-   "bar_utc": "2026-12-30 20:00:00+00:00",
-   "symbol": "XRPUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.7571,
-   "atr4h_pct": 1.61,
-   "rsi4h": 43.3,
-   "buy_share_24h": 0.546,
-   "vol24h_musd": 67.3,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-31 00:11:00+00:00",
-   "bar_utc": "2026-12-30 20:00:00+00:00",
-   "symbol": "LTCUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 40.19,
-   "atr4h_pct": 1.86,
-   "rsi4h": 47.2,
-   "buy_share_24h": 0.489,
-   "vol24h_musd": 9.8,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-31 00:11:00+00:00",
-   "bar_utc": "2026-12-30 20:00:00+00:00",
-   "symbol": "ARBUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.0977,
-   "atr4h_pct": 2.82,
-   "rsi4h": 46.8,
-   "buy_share_24h": 0.532,
-   "vol24h_musd": 5.8,
-   "versions_allowed": "D08"
-  },
-  {
-   "scanned_utc": "2026-12-31 00:11:00+00:00",
-   "bar_utc": "2026-12-30 20:00:00+00:00",
-   "symbol": "HBARUSDT",
-   "meme": false,
-   "side": "short",
-   "situation": "hold",
-   "price": 0.0452,
-   "atr4h_pct": 2.18,
-   "rsi4h": 47.5,
-   "buy_share_24h": 0.535,
-   "vol24h_musd": 6.0,
-   "versions_allowed": "D08"
-  }
- ]
+ "market_tide": "up",
+ "candidates": []
 }
