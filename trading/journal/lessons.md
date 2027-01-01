@@ -841,3 +841,19 @@ Both down shadows from 28 Dec 12:15 scored wrong:
   - UP fires without a backing outlook: 1 of 13 (card 6's 1 of 10, plus these 3).
   - Sage's and Atlas's vetoes this week: 4 of 4 right.
 - **Proposal for card 10:** make Atlas's 24h outlook a required part of every trigger call, not only the tag. Record "squeeze-driven" as a separate tag that counts like no-news for UP calls.
+
+## Review — Fri 1 Jan 12:20 UTC (session 378): HWK NEAR short STOPPED (−$4.94, −1R)
+
+- **What we expected and why:** a failed bounce after a no-news rally with crowded longs (Hyperliquid funding +11%/yr) would fade. The plan: sell 2.58–2.60, stop 2.705 just above the 2.701 rally high, target 2.500, hold 48h. The D02 peer set backed it: 331 trades, 74.3% wins.
+- **What happened:** the order filled at 2.592 (price entered the range at about 08:25). NEAR then climbed steadily to 2.706 at 11:10 and spiked to 2.732 at 11:15, hitting the stop at 2.705. It was back at 2.67–2.69 by 12:10. We lost $4.94, and the account is now $488.84. No 4h candle closed above 2.701. The stop was taken out by a wick that poked just past the high: a classic "stop run" (price briefly spikes through an obvious level, triggering stops, then falls back).
+- **Good decision, unlucky result, or a bad decision?** Mostly a bad decision in the **chart plan**, approved by the **final check**. Two mistakes:
+  1. The stop was 0.1% above an obvious swing high, exactly where stops cluster and get hunted.
+  2. The plan's stop was **tighter than the tested D02 shape**. D02 uses a stop 2 ATR away, about 2.77 from a 2.592 entry, and 2.732 would NOT have hit it.
+
+  Both Sage and Hawk flagged these deviations ("expect fewer wins") and still went ahead. The **research** was also stale: Atlas's brief was 16 hours old when the trigger came, with no refresh at entry. Shorting the day after a fresh daily breakout on 2.5× volume went against the daily trend, as Hawk had warned on 31 Dec.
+- **Lesson (rule):**
+  1. Never use a stop tighter than the tested version's stop. If the "idea wrong" level is closer than the tested stop, use the tested stop and reduce position size, or skip the trade.
+  2. Never place a stop within 0.5 ATR above or below an obvious swing high or low. Place it beyond the level plus a wick allowance (at least 0.5 ATR).
+  3. A conditional plan that triggers more than 8h after the research needs a fresh Atlas check before the order is placed.
+
+  These go to card 10 (3 Jan) for Sage to adopt.
