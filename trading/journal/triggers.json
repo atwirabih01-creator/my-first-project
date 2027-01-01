@@ -5519,7 +5519,10 @@
    "start": 51220.92,
    "start_utc": "2026-12-31 04:30",
    "score_utc": "2027-01-01 04:30",
-   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (Fed/stocks headwind, thin holiday); no unanimous call. Fired between runs at 01:00 close (51,037.86 / 50,855.01); margin 1.57 pct; 0.8 pct below 72h high 51,691. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (Fed/stocks headwind, thin holiday); no unanimous call. Fired between runs at 01:00 close (51,037.86 / 50,855.01); margin 1.57 pct; 0.8 pct below 72h high 51,691. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?",
+   "end": 49218.38,
+   "result_pct": -3.91,
+   "right": false
   },
   {
    "symbol": "ETHUSDT",
@@ -5527,7 +5530,10 @@
    "start": 1646.87,
    "start_utc": "2026-12-31 04:30",
    "score_utc": "2027-01-01 04:30",
-   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (weaker than BTC, spillover); no unanimous call. Fired between runs at 01:00 close (1,636.48 / 1,641.48); margin 2.48 pct; 0.7 pct below 72h high 1,659.9. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook unclear (weaker than BTC, spillover); no unanimous call. Fired between runs at 01:00 close (1,636.48 / 1,641.48); margin 2.48 pct; 0.7 pct below 72h high 1,659.9. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?",
+   "end": 1592.31,
+   "result_pct": -3.31,
+   "right": false
   },
   {
    "symbol": "PEPEUSDT",
@@ -5535,7 +5541,10 @@
    "start": 4e-06,
    "start_utc": "2026-12-31 04:30",
    "score_utc": "2027-01-01 04:30",
-   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook down (volume below avg, social -56 pct wk; spillover only); no unanimous call. Fired between runs at 00:00 close (3.98e-06 / 4.05e-06); margin 1.52 pct; 2.7 pct below 72h high 4.10e-06. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?"
+   "note": "Atlas-unclear shadow: Atlas tag coin/market news (Waystone/Hashstone quantum-upgrade compromise 30 Dec + ~$777M liquidations short squeeze; Benzinga/Stocktwits/FX Leaders) but Atlas 24h outlook down (volume below avg, social -56 pct wk; spillover only); no unanimous call. Fired between runs at 00:00 close (3.98e-06 / 4.05e-06); margin 1.52 pct; 2.7 pct below 72h high 4.10e-06. Tests: does a real-news squeeze fire keep going (vs card 6 no-news lesson)?",
+   "end": 3.74e-06,
+   "result_pct": -6.5,
+   "right": false
   },
   {
    "symbol": "PEPEUSDT",

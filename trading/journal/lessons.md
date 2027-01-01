@@ -826,3 +826,18 @@ Both down shadows from 28 Dec 12:15 scored wrong:
 - **Lesson confirmed:** do not short a meme coin near its floor with thin research and an event in the hold. "Hold" shorts in a down-tide can be wiped out by one market-wide squeeze. The 4.00 stop was a real "idea wrong" level, and it was hit, not skimmed.
 - **This week:** 3 of 3 rejected trades would have lost (ARB, PENGU, PEPE).
 - **Proposal for card 10:** after a hawkish macro event, be wary of "hold" shorts, because crowded shorts get squeezed.
+
+## Review — Fri 1 Jan 04:35 UTC (session 376): 3 Atlas-unclear UP shadows all WRONG (Atlas right)
+
+| Coin | From | To | Result |
+|---|---|---|---|
+| BTC up | 51,221 | 49,218 | −3.91% |
+| ETH up | 1,646.9 | 1,592.3 | −3.31% |
+| PEPE up | 4.00e-06 | 3.74e-06 | −6.50% (Atlas had said DOWN) |
+
+- **All three fired on a REAL news tag:** the quantum-upgrade compromise plus about $777M of short liquidations. Atlas judged the 24h outlook "unclear" (hawkish Fed, falling stocks, thin holiday trading, squeeze-driven). All three gave the rally back within 12h.
+- **Lesson:** a news tag alone is not enough. An up fire driven by a **short squeeze**, against a **down macro backdrop**, in **thin holiday** trading, faded just like the no-news fires. Atlas's 24h outlook, not only the tag, is the filter that worked.
+- **Running tallies:**
+  - UP fires without a backing outlook: 1 of 13 (card 6's 1 of 10, plus these 3).
+  - Sage's and Atlas's vetoes this week: 4 of 4 right.
+- **Proposal for card 10:** make Atlas's 24h outlook a required part of every trigger call, not only the tag. Record "squeeze-driven" as a separate tag that counts like no-news for UP calls.
