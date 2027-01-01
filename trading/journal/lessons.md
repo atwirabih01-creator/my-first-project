@@ -857,3 +857,10 @@ Both down shadows from 28 Dec 12:15 scored wrong:
   3. A conditional plan that triggers more than 8h after the research needs a fresh Atlas check before the order is placed.
 
   These go to card 10 (3 Jan) for Sage to adopt.
+
+## Review — Fri 1 Jan 16:50 UTC (session 379): PEPE down Atlas/Hawk-unclear shadow RIGHT (+2.39%)
+
+- **Expected:** PEPE down 3.83e-06 fired with a macro-only tag, not confirmed by the sector. Atlas was unclear, leaning down. Hawk was unclear because price sat on the 3.69–3.75 floor. No call was made.
+- **Happened:** 3.77 → 3.68e-06 (+2.39% for down). The floor broke to a 3.61 low.
+- **Good decision, unlucky result, or a bad decision?** A missed win, but the rules worked as written: no unanimous call. Hawk's "into a floor" worry was wrong this time. The floor gave way once the failed squeeze left late buyers trapped.
+- **Lesson:** after a failed squeeze (a big rally fully given back within 24h), a down fire back at the old floor has the trapped buyers behind it. Tally idea for card 10: "post-squeeze floor break" down fires (1 of 1 so far). Don't make it a rule until there are 5 or more cases.
