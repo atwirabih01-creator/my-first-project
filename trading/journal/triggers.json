@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.68e-06,
-   "note": "Refilled 1 Jan 00:15, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a fire; just beyond 72h low 3.69e-06 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.6e-06,
+   "note": "Refilled 1 Jan 20:30, reason (a) used; just under 24h/12h/6h low 3.61e-06, 1.6 pct away (Hawk proposed, session 380)"
   },
   {
    "symbol": "BTCUSDT",
@@ -5041,6 +5041,13 @@
    "level": 4.12e-06,
    "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2027-01-01 08:20"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.68e-06,
+   "note": "Refilled 1 Jan 00:15, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a fire; just beyond 72h low 3.69e-06 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-01 20:30"
   }
  ],
  "shadow": [
@@ -5577,7 +5584,10 @@
    "start": 49255.01,
    "start_utc": "2026-12-31 20:40",
    "score_utc": "2027-01-01 20:40",
-   "note": "Atlas-unclear shadow: BTC down 50,650 fired between runs (15:00/16:00 closes 49,647/49,167); margin ~2.7 pct; 3.3 pct above 72h low 47,703 (not near-extreme). Atlas tag macro only (Dow -500, copper tariffs, S&P year-end; CNBC/NBC via Co-Invest), sector NOT confirmed (LunarCrush 24h BTC/ETH +1.6-1.7, memes mixed); bias unclear. Hawk DOWN low confidence (failed squeeze daily tail; floor 47,700). No unanimous call."
+   "note": "Atlas-unclear shadow: BTC down 50,650 fired between runs (15:00/16:00 closes 49,647/49,167); margin ~2.7 pct; 3.3 pct above 72h low 47,703 (not near-extreme). Atlas tag macro only (Dow -500, copper tariffs, S&P year-end; CNBC/NBC via Co-Invest), sector NOT confirmed (LunarCrush 24h BTC/ETH +1.6-1.7, memes mixed); bias unclear. Hawk DOWN low confidence (failed squeeze daily tail; floor 47,700). No unanimous call.",
+   "end": 48916.21,
+   "result_pct": 0.69,
+   "right": true
   },
   {
    "symbol": "ETHUSDT",
@@ -5585,7 +5595,18 @@
    "start": 1587.34,
    "start_utc": "2026-12-31 20:40",
    "score_utc": "2027-01-01 20:40",
-   "note": "Margin shadow: ETH down 1,594 fired between runs (16:00/17:00 closes 1,587.51/1,583.14); live only ~0.3 pct beyond (<0.5 pct margin rule). Macro only, sector not confirmed."
+   "note": "Margin shadow: ETH down 1,594 fired between runs (16:00/17:00 closes 1,587.51/1,583.14); live only ~0.3 pct beyond (<0.5 pct margin rule). Macro only, sector not confirmed.",
+   "end": 1607.1,
+   "result_pct": -1.24,
+   "right": false
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.67e-06,
+   "start_utc": "2027-01-01 20:30",
+   "score_utc": "2027-01-02 20:30",
+   "note": "Atlas-unclear shadow: PEPE down 3.68e-06 fired (1h closes 3.67/3.67 at 18:00/19:00); margin ~0.5 pct (2 price ticks); 1.4 pct above 72h low 3.61. Atlas no-news, sector NOT confirming (memes up: FARTCOIN +18.6, POPCAT +19.6; PEPE weakest - rotation out); bias unclear. Hawk DOWN moderate: broken 27-29 Dec floor acting as ceiling, lower highs, heavy break volume; cancel on 1h close >3.72. No unanimous call. Tests post-squeeze floor break (1/1 so far) vs lone no-news."
   }
  ]
 }
