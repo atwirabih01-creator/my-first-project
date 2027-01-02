@@ -7,26 +7,26 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.6e-06,
-   "note": "Refilled 1 Jan 20:30, reason (a) used; just under 24h/12h/6h low 3.61e-06, 1.6 pct away (Hawk proposed, session 380)"
+   "level": 3.44e-06,
+   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond low 3.46e-06 (Hawk proposed, session 381)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 51350,
-   "note": "Refilled 1 Jan 08:20, reason (c) 4.7 pct away; just beyond 24h high 51,305 (3.9 pct) (leader applied Hawk's method; Hawk to confirm)"
+   "level": 49000,
+   "note": "Refilled 2 Jan 00:35, reason (c) 9 pct away; all edges >4 pct so capped at 4 pct (Hawk proposed, session 381)"
   },
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 48200,
-   "note": "Refilled 31 Dec 20:40, reason (a) used; just under 24h low 48,226.85 (Hawk proposed, session 374)"
+   "level": 46900,
+   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond 24h/12h/6h low 47,021 (Hawk proposed, session 381)"
   },
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1663,
-   "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1600,
+   "note": "Refilled 2 Jan 00:35, reason (c) 7.8 pct away; edges >4 pct so capped ~3.75 pct (Hawk proposed, session 381)"
   },
   {
    "symbol": "ETHUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.96e-06,
-   "note": "Refilled 1 Jan 08:20, reason (c) 9 pct away; just beyond 24h high 3.95e-06 (5 pct; 12h/6h high is at price) (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.6e-06,
+   "note": "Refilled 2 Jan 00:35, reason (c) 14 pct away; capped 3.7 pct at the broken old floor (now ceiling) (Hawk proposed, session 381)"
   }
  ],
  "history": [
@@ -5048,6 +5048,41 @@
    "level": 3.68e-06,
    "note": "Refilled 1 Jan 00:15, reason (b): wicked through 3.71e-06 (low 3.70e-06) without a fire; just beyond 72h low 3.69e-06 (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2027-01-01 20:30"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.6e-06,
+   "note": "Refilled 1 Jan 20:30, reason (a) used; just under 24h/12h/6h low 3.61e-06, 1.6 pct away (Hawk proposed, session 380)",
+   "retired_utc": "2027-01-02 00:35"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 51350,
+   "note": "Refilled 1 Jan 08:20, reason (c) 4.7 pct away; just beyond 24h high 51,305 (3.9 pct) (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-02 00:35"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 48200,
+   "note": "Refilled 31 Dec 20:40, reason (a) used; just under 24h low 48,226.85 (Hawk proposed, session 374)",
+   "retired_utc": "2027-01-02 00:35"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1663,
+   "note": "Refilled 31 Dec 04:30, reason (a) used; just beyond edge (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-02 00:35"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.96e-06,
+   "note": "Refilled 1 Jan 08:20, reason (c) 9 pct away; just beyond 24h high 3.95e-06 (5 pct; 12h/6h high is at price) (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-02 00:35"
   }
  ],
  "shadow": [
@@ -5607,6 +5642,22 @@
    "start_utc": "2027-01-01 20:30",
    "score_utc": "2027-01-02 20:30",
    "note": "Atlas-unclear shadow: PEPE down 3.68e-06 fired (1h closes 3.67/3.67 at 18:00/19:00); margin ~0.5 pct (2 price ticks); 1.4 pct above 72h low 3.61. Atlas no-news, sector NOT confirming (memes up: FARTCOIN +18.6, POPCAT +19.6; PEPE weakest - rotation out); bias unclear. Hawk DOWN moderate: broken 27-29 Dec floor acting as ceiling, lower highs, heavy break volume; cancel on 1h close >3.72. No unanimous call. Tests post-squeeze floor break (1/1 so far) vs lone no-news."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "start": 46818.05,
+   "start_utc": "2027-01-02 00:35",
+   "score_utc": "2027-01-03 00:35",
+   "note": "Near-extreme + Atlas-unclear shadow: BTC down 48,200 fired between runs (21:00/22:00 closes 47,847/47,582); margin ~2.2 pct; live ~0.2 pct above new 72h low 47,021 (within 1 pct = near-extreme). Atlas macro only (weak: background slide, ~$180-260M long liqs untimed, Cuba/Fed; no headline for the drop itself), sector confirmed down (ETH -4.3, XRP/DOGE -7); bias unclear (fear 15/100, thin holiday). Hawk DOWN moderate (broke 47,700 floor on 3.4x volume, but drops shrinking, last hour 0.43x vol). No unanimous call."
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "start": 3.43e-06,
+   "start_utc": "2027-01-02 00:35",
+   "score_utc": "2027-01-03 00:35",
+   "note": "Near-extreme shadow: PEPE down 3.60e-06 fired between runs (21:00/22:00 closes 3.55/3.50); margin ~3.6 pct; ~0.3 pct above new low 3.46 (near-extreme). Atlas no-news (follows BTC), bias unclear; Hawk unclear (break on 5.5x vol then fading to 0.38x, stalled at low). Near-extreme skip applies (no-news)."
   }
  ]
 }
