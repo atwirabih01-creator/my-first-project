@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.41e-06,
-   "note": "Refilled 2 Jan 04:20, reason (b) wicked through 3.44e-06 (low 3.42) with only one close beyond; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
+   "level": 3.33e-06,
+   "note": "Refilled 2 Jan 12:15, reason (b) wicked through 3.41e-06 (low 3.34) with only one close beyond; just beyond 24h low, 3.8 pct away (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1523,
-   "note": "Refilled 2 Jan 04:20, reason (a) used; just beyond 24h low 1,525.45 (leader applied Hawk's method; Hawk to confirm)"
+   "level": 1511,
+   "note": "Refilled 2 Jan 12:15, reason (b) wicked through 1,523 (low 1,513.6) with only one close beyond; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -5125,6 +5125,20 @@
    "level": 3.6e-06,
    "note": "Refilled 2 Jan 00:35, reason (c) 14 pct away; capped 3.7 pct at the broken old floor (now ceiling) (Hawk proposed, session 381)",
    "retired_utc": "2027-01-02 08:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.41e-06,
+   "note": "Refilled 2 Jan 04:20, reason (b) wicked through 3.44e-06 (low 3.42) with only one close beyond; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-02 12:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1523,
+   "note": "Refilled 2 Jan 04:20, reason (a) used; just beyond 24h low 1,525.45 (leader applied Hawk's method; Hawk to confirm)",
+   "retired_utc": "2027-01-02 12:15"
   }
  ],
  "shadow": [
