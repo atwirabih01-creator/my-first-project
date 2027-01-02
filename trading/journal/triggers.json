@@ -13,8 +13,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "up",
-   "level": 49000,
-   "note": "Refilled 2 Jan 00:35, reason (c) 9 pct away; all edges >4 pct so capped at 4 pct (Hawk proposed, session 381)"
+   "level": 47450,
+   "note": "Refilled 2 Jan 08:15, reason (c) 4.3 pct away; 24h/12h highs >4 pct, just beyond 6h high 47,405.6 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -25,8 +25,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "up",
-   "level": 1600,
-   "note": "Refilled 2 Jan 00:35, reason (c) 7.8 pct away; edges >4 pct so capped ~3.75 pct (Hawk proposed, session 381)"
+   "level": 1554,
+   "note": "Refilled 2 Jan 08:15, reason (c) 4.9 pct away; 24h/12h highs >4 pct, just beyond 6h high 1,551.98 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -37,8 +37,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "up",
-   "level": 3.6e-06,
-   "note": "Refilled 2 Jan 00:35, reason (c) 14 pct away; capped 3.7 pct at the broken old floor (now ceiling) (Hawk proposed, session 381)"
+   "level": 3.49e-06,
+   "note": "Refilled 2 Jan 08:15, reason (c) 6.2 pct away; 24h/12h highs >4 pct, just beyond 6h high 3.48e-06 (leader applied Hawk's method; Hawk to confirm)"
   }
  ],
  "history": [
@@ -5104,6 +5104,27 @@
    "level": 1555,
    "note": "Refilled 31 Dec 20:40, reason (a) used; just under 24h low 1,556.05 (Hawk proposed, session 374)",
    "retired_utc": "2027-01-02 04:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "up",
+   "level": 49000,
+   "note": "Refilled 2 Jan 00:35, reason (c) 9 pct away; all edges >4 pct so capped at 4 pct (Hawk proposed, session 381)",
+   "retired_utc": "2027-01-02 08:15"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "up",
+   "level": 1600,
+   "note": "Refilled 2 Jan 00:35, reason (c) 7.8 pct away; edges >4 pct so capped ~3.75 pct (Hawk proposed, session 381)",
+   "retired_utc": "2027-01-02 08:15"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "up",
+   "level": 3.6e-06,
+   "note": "Refilled 2 Jan 00:35, reason (c) 14 pct away; capped 3.7 pct at the broken old floor (now ceiling) (Hawk proposed, session 381)",
+   "retired_utc": "2027-01-02 08:15"
   }
  ],
  "shadow": [
