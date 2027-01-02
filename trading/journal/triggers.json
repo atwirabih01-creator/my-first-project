@@ -7,8 +7,8 @@
   {
    "symbol": "PEPEUSDT",
    "dir": "down",
-   "level": 3.44e-06,
-   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond low 3.46e-06 (Hawk proposed, session 381)"
+   "level": 3.41e-06,
+   "note": "Refilled 2 Jan 04:20, reason (b) wicked through 3.44e-06 (low 3.42) with only one close beyond; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "BTCUSDT",
@@ -19,8 +19,8 @@
   {
    "symbol": "BTCUSDT",
    "dir": "down",
-   "level": 46900,
-   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond 24h/12h/6h low 47,021 (Hawk proposed, session 381)"
+   "level": 46350,
+   "note": "Refilled 2 Jan 04:20, reason (b) wicked through 46,900 (low 46,411) without a 2-close fire; just beyond 24h low (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "ETHUSDT",
@@ -31,8 +31,8 @@
   {
    "symbol": "ETHUSDT",
    "dir": "down",
-   "level": 1555,
-   "note": "Refilled 31 Dec 20:40, reason (a) used; just under 24h low 1,556.05 (Hawk proposed, session 374)"
+   "level": 1523,
+   "note": "Refilled 2 Jan 04:20, reason (a) used; just beyond 24h low 1,525.45 (leader applied Hawk's method; Hawk to confirm)"
   },
   {
    "symbol": "PEPEUSDT",
@@ -5083,6 +5083,27 @@
    "level": 3.96e-06,
    "note": "Refilled 1 Jan 08:20, reason (c) 9 pct away; just beyond 24h high 3.95e-06 (5 pct; 12h/6h high is at price) (leader applied Hawk's method; Hawk to confirm)",
    "retired_utc": "2027-01-02 00:35"
+  },
+  {
+   "symbol": "PEPEUSDT",
+   "dir": "down",
+   "level": 3.44e-06,
+   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond low 3.46e-06 (Hawk proposed, session 381)",
+   "retired_utc": "2027-01-02 04:20"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "dir": "down",
+   "level": 46900,
+   "note": "Refilled 2 Jan 00:35, reason (a) used; just beyond 24h/12h/6h low 47,021 (Hawk proposed, session 381)",
+   "retired_utc": "2027-01-02 04:20"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "level": 1555,
+   "note": "Refilled 31 Dec 20:40, reason (a) used; just under 24h low 1,556.05 (Hawk proposed, session 374)",
+   "retired_utc": "2027-01-02 04:20"
   }
  ],
  "shadow": [
@@ -5658,6 +5679,14 @@
    "start_utc": "2027-01-02 00:35",
    "score_utc": "2027-01-03 00:35",
    "note": "Near-extreme shadow: PEPE down 3.60e-06 fired between runs (21:00/22:00 closes 3.55/3.50); margin ~3.6 pct; ~0.3 pct above new low 3.46 (near-extreme). Atlas no-news (follows BTC), bias unclear; Hawk unclear (break on 5.5x vol then fading to 0.38x, stalled at low). Near-extreme skip applies (no-news)."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "dir": "down",
+   "start": 1540.48,
+   "start_utc": "2027-01-02 04:20",
+   "score_utc": "2027-01-03 04:20",
+   "note": "Near-extreme shadow: ETH down 1,555 fired between runs (22:00/23:00 closes 1,550.28/1,535.12); margin ~1.0 pct; ~1.0 pct above 72h low 1,525.45 (near-extreme). News context from session 381 Atlas (4h old): no headline for the drop, macro weak -> counts as no-news (card 7). Near-extreme skip applies; no meeting (same context)."
   }
  ]
 }
